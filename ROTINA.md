@@ -25,29 +25,13 @@ Trabalhe sozinho, sem perguntar nada. Não instale nada.
 
 ## Passo 2 — shorts: `roteiros/dia-XX.json`
 `XX` = número do último `roteiros/dia-*.json` + 1 (dois dígitos). Siga exatamente a estrutura de `roteiros/dia-01.json`:
-- **Quantidade e horários vêm de `config.json`** (`shorts_por_dia`, `horas_shorts`, `hora_longo`). Hoje são **5 shorts** + 1 longo.
+- **Quantidade e horários vêm de `config.json`** (`shorts_por_dia`, `horas_shorts`). Hoje são **6 shorts**. **NÃO existe mais vídeo longo (desligado em 28/11): não escreva a chave `longo` nem o arquivo `longo/roteiros/longo-dia-XX.json`.**
 - `data` (AAAA-MM-DD de hoje), `fonte` ("MARCA, AS, Mundo Deportivo" + link do Cracks se usou), `shorts`: `shorts_por_dia` itens, ids "01","02",…, com as horas de `horas_shorts` na ordem.
 - As notícias mais fortes do dia, na ordem de força (a mais forte no primeiro horário). Sempre faça a quantidade do config: há notícias de sobra nas fontes; nunca complete inventando.
 - Cada short: `tag` ("Selección · España", "Mercado · Barça", "Premier League"…), `titulo` (até ~60 caracteres, com UMA `*palavra*` de destaque), `texto` (45–70 palavras, nomes em `**negrito**`), `foto_busca` (lista em ordem: nome completo da pessoa principal como está na Wikipedia; depois `"#Nome oficial do clube"` para o escudo; e SEMPRE termine com um `"~cenário"`, ex. `"~Estadio Santiago Bernabéu"`, como última opção), `contexto` ("selecao" se é notícia de seleção, senão "clube"), `titulo_yt` (chamativo, até 90 caracteres, 1 emoji), `descricao` (1–2 frases + pergunta pro público + "Fuente: …"), `fonte` (link da matéria), `hashtags` (5).
-- Acrescente no fim: `"longo": {"hora": <hora_longo do config>, "titulo_yt": ..., "descricao": ..., "tags": [...até 12], "thumb": {...}}`:
-  - **`titulo_yt` no estilo do Cracks** (até 100 caracteres, SEM data e SEM "Resumen del día"): 4 ou 5 ganchos curtos separados por ` | `, do mais forte pro menos forte. O primeiro, se houver, é uma **frase literal forte entre aspas** (ou uma revelação); misture **pergunta** (`¿…?`), **exclamação** (`¡…!`), **número/valor** (`¡100M por…!`), nomes de estrelas e verbos fortes (*frenó, explota, rechaza, humilla, señala, vuelve*). Exemplos reais do formato: `"Zidane frenó a Mbappe" | Roma no quiere a Balde | Carrick fuera, Poch listo | ¿Cabezazo peligroso?` · `Lamine supera a todos | Vini es "uno más" para Mou | ¿Salvan a Carrick? | Bayern exige a Musiala`. Tudo verdadeiro e das fontes: chamativo, nunca enganoso.
-  - `descricao`: 1 linha por assunto do vídeo (bloco 1 e 2) + convite pra se inscrever + "Fuentes: MARCA, AS, Mundo Deportivo".
-  - **`thumb`** (a thumbnail é o que faz clicar): `{"grandes": [2 nomes], "circulos": [2 ou 3 nomes], "escudos": [{"clube": "<nome oficial>", "marca": "x"|"v"|""}], "alerta": true|false}`. `grandes` = os 2 protagonistas mais famosos/quentes (o 1º fica no centro); `circulos` = outros envolvidos; `escudos` = 1 clube ou seleção central do dia (as pinceladas do fundo saem nas cores dele; seleção usa as cores da bandeira), `"x"` se a notícia é de rejeição/saída/derrota, `"v"` se é de acerto/chegada, `""` se neutro; `alerta: true` (placa ⚠️ + seta pro círculo) só quando há polêmica, lesão, crise ou bronca. Nomes exatamente como na Wikipedia (ex.: "Selección de fútbol de Francia", "FC Barcelona", "Real Madrid Club de Fútbol").
-
-## Passo 3 — vídeo longo: `longo/roteiros/longo-dia-XX.json` (6 a 10 minutos)
-Siga a estrutura de `longo/roteiros/prototipo.json`. O longo é o **resumo completo do dia**, bem maior que os shorts:
-- **Duração: 6 a 10 minutos** = a soma das `voz` deve ter **1.000 a 1.500 palavras** (conte com `python3 -c` antes de salvar; se ficar abaixo de 1.000, acrescente notícias, não encha linguiça).
-- `"dia": "dia-XX"`, `"data": "13 de noviembre"` (hoje por extenso), `"voz": "es-ES-AlvaroNeural"`.
-- Cena `abertura` (tag "Resumen del día", titulo "Las noticias *de hoy*", sub = data). Voz da abertura cita 3 assuntos que vêm aí.
-- **Bloco 1 — as notícias dos shorts, na mesma ordem, mais completas:** para cada NN, uma cena `{"tipo": "card", "card": "NN", "voz": "<transição + manchete>"}`; depois **3 a 5 cenas** `foto` com mais detalhes da MESMA matéria (contexto, números, o que vem depois), cada uma com `voz` de 1–3 frases, `tag`, `titulo` curto com `*destaque*` e foto por `"short": "NN"` ou `"pessoa": "<Nome>"` (+ `"contexto"`). Use `cita` (frase literal entre aspas na fonte: `titulo`, `autor`, `sub`) e `numero` (só número que está na fonte) quando houver.
-- **Bloco 2 — "Más noticias del día": mais 5 a 8 assuntos quentes** das fontes que NÃO viraram short (outros clubes grandes, seleções, Premier/Serie A, mercado, frases fortes, resultados de ontem). Para cada um: 2 a 3 cenas `foto` (a primeira com `tag` do assunto e `titulo` de manchete) com `"pessoa"` = protagonista (nome como na Wikipedia) e `contexto`; `cita`/`numero` se houver. Sem pessoa clara → cena `foto` com `"pessoa"` do técnico/craque do clube citado na matéria; se nem isso, `"tipo": "fotoless"` com `titulo`.
-- Cena `cierre` (tag "Área Pequeña FC", titulo "Noticias *cada día*", voz convidando a se inscrever, ativar a campanita e comentar).
-- Narração de apresentador: transições curtas e variadas ("Pasamos a…", "Y ojo con esto…", "Mientras tanto en Inglaterra…"). Números por extenso na `voz`. **Tudo das fontes, nada inventado.**
-- Confira se o `longo.titulo_yt`, a `descricao` e o `thumb` do dia-XX.json cobrem os assuntos mais fortes do vídeo (inclusive os do bloco 2).
-
 ## Passo 4 — validar
 ```bash
-python3 -c "import json,sys; [json.load(open(f)) for f in sys.argv[1:]]; print('json ok')" roteiros/dia-XX.json longo/roteiros/longo-dia-XX.json
+python3 -c "import json,sys; [json.load(open(f)) for f in sys.argv[1:]]; print('json ok')" roteiros/dia-XX.json
 ```
 
 ## Passo 5 — salvar e disparar os vídeos

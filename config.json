@@ -1,14 +1,14 @@
 {
-  "_explicacao": "Quantos shorts por dia e em que horários (Roma). O primeiro vai ao ar às 10:00 (o robô termina por volta das 09:00). Enquanto o Google não aprovar a auditoria, a cota dá ~6 envios: 5 shorts + 1 longo. Depois da aprovação, troque para 8 shorts: 10:00,11:30,13:00,14:30,16:00,18:00,20:00,22:00.",
-  "shorts_por_dia": 5,
+  "_explicacao": "Quantos shorts por dia e em que horários (Roma). Desde 28/11 SEM vídeo longo (dava ~40 views): a cota de ~6 envios vira 6 shorts. Depois da aprovação da auditoria, dá pra subir para 8.",
+  "shorts_por_dia": 6,
   "horas_shorts": [
     "09:00",
     "12:00",
     "15:00",
     "17:00",
+    "18:30",
     "20:00"
   ],
-  "hora_longo": "18:30",
   "instagram": {
     "conta_pc": "areapequena",
     "user_id": "17841455484603994",
