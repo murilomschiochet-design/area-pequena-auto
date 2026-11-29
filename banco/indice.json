@@ -147,8 +147,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-187.jpg",
      "nota": 5.31,
-     "ultimo_uso": "2026-11-23 08:02",
-     "usos": 7,
+     "ultimo_uso": "2026-11-29 05:12",
+     "usos": 8,
      "adicionada": "2026-11-12 12:01"
     },
     {
@@ -459,8 +459,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190626.jpg",
      "nota": 5.8,
-     "ultimo_uso": "2026-11-25 07:36",
-     "usos": 2,
+     "ultimo_uso": "2026-11-29 05:12",
+     "usos": 3,
      "adicionada": "2026-11-12 12:07"
     }
    ],
@@ -1273,8 +1273,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-11-26 07:50",
-     "usos": 16,
+     "ultimo_uso": "2026-11-29 05:12",
+     "usos": 17,
      "adicionada": "2026-11-12 17:30"
     }
    ],
@@ -3379,8 +3379,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg",
      "nota": 6.86,
-     "ultimo_uso": "2026-11-28 05:34",
-     "usos": 8,
+     "ultimo_uso": "2026-11-29 05:12",
+     "usos": 9,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -3401,8 +3401,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(3).jpg",
      "nota": 5.64,
-     "ultimo_uso": "2026-11-27 09:01",
-     "usos": 7,
+     "ultimo_uso": "2026-11-29 05:12",
+     "usos": 8,
      "adicionada": "2026-11-14 08:14"
     }
    ],
@@ -12391,6 +12391,100 @@
      "atual": false,
      "selecao": false,
      "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Fernando Muslera": {
+   "fotos": [
+    {
+     "arquivo": "Fernando Muslera/Fernando Muslera - Selección de Uruguay - 1.jpg",
+     "contexto": "Selección de Uruguay",
+     "tipo": "selecao",
+     "credito": "Jimmy Baikovicius from Montevideo, Uruguay / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Uruguay_4_-_Bolivia_2_-_Camino_a_Rusia!_-_171011-0269-jikatu_(37580552676).jpg",
+     "nota": 4.26,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-11-29 05:13"
+    },
+    {
+     "arquivo": "Fernando Muslera/Fernando Muslera - Club Estudiantes de La Plata - 1.jpg",
+     "contexto": "Club Estudiantes de La Plata",
+     "tipo": "clube",
+     "credito": "Samuel Said S.S / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Fernando_Muslera_en_Estudiantes_de_la_Plata..png",
+     "nota": 5.04,
+     "ultimo_uso": "2026-11-29 05:13",
+     "usos": 1,
+     "adicionada": "2026-11-29 05:13"
+    }
+   ],
+   "abastecido": "2026-11-29 05:13",
+   "wikidata": "Q203749",
+   "times": [
+    {
+     "id": "Q134916",
+     "nome": "Selección de Uruguay",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q214940",
+     "nome": "Club Estudiantes de La Plata",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "Estudiantes de la Plata crest (2025).svg"
+    },
+    {
+     "id": "Q499616",
+     "nome": "Club Nacional de Football",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Club Nacional de Football logo.svg"
+    },
+    {
+     "id": "Q2609",
+     "nome": "Società Sportiva Lazio",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "S.S. Lazio logo.svg"
+    },
+    {
+     "id": "Q872702",
+     "nome": "Montevideo Wanderers Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo Montevideo Wanderers.jpg"
+    },
+    {
+     "id": "Q495299",
+     "nome": "Galatasaray Spor Kulübü",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Galatasaray Sports Club Logo.svg"
+    },
+    {
+     "id": "Q3589858",
+     "nome": "Selección sub-17 de Uruguay",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2442864",
+     "nome": "Selección sub-20 de Uruguay",
+     "atual": false,
+     "selecao": true,
+     "base": true,
      "logo": null
     }
    ]

@@ -1,0 +1,25 @@
+
+== dia-18: 6 shorts
+ 01 El Madrid *cae* ante el Alavés en el Bernabéu
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 3.jpg
+    ok
+ 02 Salen los *audios del VAR* de Bellingham
+    foto: Jude Bellingham/Jude Bellingham - Geral - 3.jpg
+    ok
+ 03 Mourinho *explota* con el árbitro: "A ver si la próxima es C
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 1.jpg
+    ok
+ 04 Lamine *vuelve* en el Barça ante el Depor
+    foto: Lamine Yamal/Lamine Yamal - Selección de España - 2.jpg
+    ok
+ 05 El United *se hunde*: 0-4 ante el Brentford
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ 06 Palmeiras *campeón* y Muslera se retira
+[ WARN:0@61.490] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@61.631] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Fernando Muslera - Selección de Uruguay - 1.jpg
+    banco + Fernando Muslera - Club Estudiantes de La Plata - 1.jpg
+    foto: Fernando Muslera/Fernando Muslera - Club Estudiantes de La Plata - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-18/painel.html
