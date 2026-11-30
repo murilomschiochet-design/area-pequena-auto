@@ -1,28 +1,15 @@
 
 == dia-19: 6 shorts
  01 *Raphinha* firma un triplete y el Barça golea
-    foto: Raphinha/Raphinha - Geral - 1.jpg
     ok
  02 Bellingham: "*Seguro* que hubo contacto"
-    foto: Jude Bellingham/Jude Bellingham - Geral - 1.jpg
     ok
  03 El *City* estalla contra el arbitraje ante el Arsenal
-[ WARN:0@28.126] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
-[ WARN:0@28.242] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
-    banco + Enzo Maresca - Chelsea Football Club - 1.jpg
-    banco + Enzo Maresca - Leicester City Football Club - 1.jpg
-    foto: Enzo Maresca/Enzo Maresca - Chelsea Football Club - 1.jpg
     ok
  04 El Atlético viaja al *Camp Nou* sin presión
-    foto: Diego Simeone/Diego Simeone - Geral - 1.jpg
     ok
  05 *Nico Paz* manda en la goleada del Como a la Juve
-    foto: Nico Paz/Nico Paz - Geral - 1.jpg
     ok
  06 *Neymar* supera los 500 goles en su carrera
-    banco + Neymar - Geral - 1.jpg
-    banco + Neymar - Geral - 2.jpg
-    banco + Neymar - Geral - 3.jpg
-    foto: Neymar/Neymar - Geral - 1.jpg
     ok
  painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-19/painel.html
