@@ -274,8 +274,8 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-11-22 07:28",
-     "usos": 1,
+     "ultimo_uso": "2026-11-30 05:12",
+     "usos": 2,
      "adicionada": "2026-11-12 12:03"
     }
    ],
@@ -437,8 +437,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190626-2.jpg",
      "nota": 5.81,
-     "ultimo_uso": "2026-11-25 07:37",
-     "usos": 3,
+     "ultimo_uso": "2026-11-30 05:12",
+     "usos": 4,
      "adicionada": "2026-11-12 12:07"
     },
     {
@@ -4769,8 +4769,8 @@
      "credito": "HGranger18 / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Paz_(Nico)_-_18-11-2026.jpg",
      "nota": 4.88,
-     "ultimo_uso": "2026-11-21 07:45",
-     "usos": 1,
+     "ultimo_uso": "2026-11-30 05:13",
+     "usos": 2,
      "adicionada": "2026-11-21 07:45"
     }
    ],
@@ -6535,8 +6535,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Cholo_Simeone_-_240422_192621-2.jpg",
      "nota": 6.2,
-     "ultimo_uso": "2026-11-28 05:41",
-     "usos": 4,
+     "ultimo_uso": "2026-11-30 05:13",
+     "usos": 5,
      "adicionada": "2026-11-20 07:52"
     },
     {
@@ -12486,6 +12486,317 @@
      "selecao": true,
      "base": true,
      "logo": null
+    }
+   ]
+  },
+  "Enzo Maresca": {
+   "fotos": [
+    {
+     "arquivo": "Enzo Maresca/Enzo Maresca - Chelsea Football Club - 1.jpg",
+     "contexto": "Chelsea Football Club",
+     "tipo": "clube",
+     "credito": "Oscar0123 / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024.jpg",
+     "nota": 4.3,
+     "ultimo_uso": "2026-11-30 05:13",
+     "usos": 1,
+     "adicionada": "2026-11-30 05:13"
+    },
+    {
+     "arquivo": "Enzo Maresca/Enzo Maresca - Leicester City Football Club - 1.jpg",
+     "contexto": "Leicester City Football Club",
+     "tipo": "clube",
+     "credito": "Timfilbert / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Maresca_Championship_trophy_Leicester.jpg",
+     "nota": 4.96,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-11-30 05:13"
+    }
+   ],
+   "abastecido": "2026-11-30 05:13",
+   "wikidata": "Q317282",
+   "times": [
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1422",
+     "nome": "Juventus",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Juventus FC - logo black (Italy, 2020).svg"
+    },
+    {
+     "id": "Q2052",
+     "nome": "ACF Fiorentina",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "ACF Fiorentina - logo (Italy, 2022).svg"
+    },
+    {
+     "id": "Q1457",
+     "nome": "Unione Calcio Sampdoria",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Flag of Sampdoria.svg"
+    },
+    {
+     "id": "Q459794",
+     "nome": "Piacenza Calcio",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8857",
+     "nome": "Málaga Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10329",
+     "nome": "Sevilla Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18744",
+     "nome": "West Bromwich Albion Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2674",
+     "nome": "Palermo FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1893",
+     "nome": "Bologna Football Club 1909",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Bologna F.C. 1909 logo.svg"
+    },
+    {
+     "id": "Q8639",
+     "nome": "Hellas Verona Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2693",
+     "nome": "Parma Calcio 1913",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Parma Calcio 1913 (adozione 2016).svg"
+    },
+    {
+     "id": "Q19481",
+     "nome": "Leicester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19628",
+     "nome": "Olympiacos Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2331232",
+     "nome": "Selección sub-17 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q2266580",
+     "nome": "Selección sub-19 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q3873548",
+     "nome": "Selección sub-20 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q922698",
+     "nome": "Selección sub-21 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q14753120",
+     "nome": "Selección sub-15 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3873502",
+     "nome": "Selección sub-16 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3873513",
+     "nome": "Selección sub-18 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Neymar": {
+   "fotos": [
+    {
+     "arquivo": "Neymar/Neymar - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Tonnyking Lima / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Neymar_e_Tonny.jpg",
+     "nota": 5.17,
+     "ultimo_uso": "2026-11-30 05:15",
+     "usos": 1,
+     "adicionada": "2026-11-30 05:13"
+    },
+    {
+     "arquivo": "Neymar/Neymar - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Alex Fau / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Neymar_(16245492137).jpg",
+     "nota": 5.12,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-11-30 05:14"
+    },
+    {
+     "arquivo": "Neymar/Neymar - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Doha Stadium Plus Qatar / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Neymar_-_17145642931.jpg",
+     "nota": 5.75,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-11-30 05:14"
+    }
+   ],
+   "abastecido": "2026-11-30 05:15",
+   "wikidata": "Q142794",
+   "times": [
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q80955",
+     "nome": "Santos Futebol Clube",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Santos Futebol Clube logo (with stars and crown).png"
+    },
+    {
+     "id": "Q83459",
+     "nome": "Selección de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Brazilian Football Confederation logo.svg"
+    },
+    {
+     "id": "Q483020",
+     "nome": "Paris Saint-Germain FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q73965",
+     "nome": "Al-Hilal",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Al Hilal SFC Logo.svg"
+    },
+    {
+     "id": "Q2402747",
+     "nome": "Selección sub-17 de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2308235",
+     "nome": "Selección sub-20 del Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q899189",
+     "nome": "Selección olímpica de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Brasil Olympic Committee crest.svg"
     }
    ]
   }
