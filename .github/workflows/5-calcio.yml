@@ -1,0 +1,76 @@
+# 5) Radar Calcio (@radar_calcio, a conta do Instagram que era do Área Pequeña): quando a rotina do Claude manda uma notícia
+# nova (calcio/itens/*.json), gera as artes e publica na hora no Instagram. Mesmo robô do Radar Mondo.
+# Usa os Secrets que já existem aqui: IG_TOKEN, IG_USER_ID (esta conta) e CLOUDFLARE_API_TOKEN (imagens em radar-calcio-midia.pages.dev).
+name: 5 - Radar Calcio
+
+on:
+  push:
+    branches: [main]
+    paths: ["calcio/itens/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calcio
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: calcio
+    env:
+      PYTHONIOENCODING: utf-8
+      USAR_PLAYWRIGHT: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ffmpeg, fontes e navegador
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          python -m pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium >/dev/null
+      - name: Quais noticias ainda nao foram publicadas
+        id: novos
+        run: |
+          python pendentes.py >> "$GITHUB_OUTPUT"
+      - name: Gerar artes
+        run: |
+          for id in ${{ steps.novos.outputs.ids }}; do python gerar.py $id; done
+      - name: Publicar imagens (endereco publico)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 52b6bb474d2f430ceddd01ef2a1ccf32
+        run: |
+          [ -z "${{ steps.novos.outputs.ids }}" ] && exit 0
+          mkdir -p site
+          printf '/*\n  X-Robots-Tag: noindex\n' > site/_headers
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+          for id in ${{ steps.novos.outputs.ids }}; do mkdir -p site/$id; cp saida/$id/*.jpg site/$id/ 2>/dev/null || true; done
+          npx -y wrangler@4.40.0 pages deploy site --project-name radar-calcio-midia --branch main --commit-dirty=true
+          sleep 5
+      - name: Publicar no Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          for id in ${{ steps.novos.outputs.ids }}; do
+            for t in 1 2 3; do python publicar.py $id && break; echo "falhou ($t/3): $id"; sleep $((t*45)); done
+          done
+      - name: Salvar registro
+        if: always()
+        run: |
+          git config user.name "calcio-bot"
+          git config user.email "calcio-bot@users.noreply.github.com"
+          git add publicados.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "calcio: publicados"
+          git pull --rebase -q
+          git push

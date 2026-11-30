@@ -12,3 +12,9 @@ canal/_*.jpg
 # fundo antigo, não usado
 assets/fundo futebol es.mp4
 site-legendas/
+# Radar Calcio (pasta calcio/)
+calcio/saida/
+calcio/site/
+calcio/manchetes.json
+calcio/videos/*-folha.jpg
+calcio/__pycache__/
