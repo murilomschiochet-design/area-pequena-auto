@@ -31,6 +31,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
           if [ -z "$IG_TOKEN" ]; then echo "Sem chave do Instagram."; exit 0; fi
+          python -c "import json,sys;sys.exit(0 if json.load(open('config.json',encoding='utf-8')).get('instagram_espanhol',True) else 1)" || { echo "Instagram em espanhol DESLIGADO (desde 30/11 a conta virou o Radar Calcio, em italiano)."; exit 0; }
           python instagram.py publicar
       - name: Salvar registro
         run: |
