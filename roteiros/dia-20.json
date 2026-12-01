@@ -1,0 +1,145 @@
+{
+  "data": "2026-12-01",
+  "fonte": "MARCA, AS, Mundo Deportivo",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "LaLiga · Real Madrid",
+      "titulo": "*Mbappé* ya suma 20 goles en 19 partidos",
+      "texto": "**Kylian Mbappé** marcó ante el **Alavés** y llegó a 20 goles en 19 partidos: es el primer jugador de las cinco grandes ligas que alcanza esa cifra. **MARCA** lo compara con **Cristiano Ronaldo**, porque le asegura un gol por partido incluso en noches discretas. Un día después, **Raphinha** también llegó a 22, con **Haaland** en 14 y **Kane** en 10.",
+      "foto_busca": [
+        "Kylian Mbappé",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "MBAPPÉ llega a 20 goles en 19 partidos y ya lo comparan con CRISTIANO 🔥",
+      "descricao": "Mbappé es el primer jugador de las cinco grandes ligas en llegar a 20 goles, con una media superior a un gol por partido. ¿Es el mejor delantero del mundo hoy? Fuente: MARCA",
+      "fonte": "https://www.marca.com/futbol/real-madrid/2026/11/30/republica-independiente-mbappe.html",
+      "hashtags": [
+        "#Mbappé",
+        "#RealMadrid",
+        "#LaLiga",
+        "#futbol",
+        "#noticiasdefutbol"
+      ]
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "LaLiga · Real Madrid",
+      "titulo": "El Madrid *recurre* la roja a Bellingham",
+      "texto": "El **Real Madrid** presentó alegaciones por la sanción a **Bellingham**, expulsado por doble amarilla ante el **Alavés**. El acta dice que se dejó caer \"simulando haber sido objeto de penal\". El club aportó una toma que, según él, muestra contacto y que no se enseñó a **Soto Grado** en el VAR. Aun así, asume que acabará en Apelación. **Bellingham** se pierde el partido ante la **Real Sociedad**.",
+      "foto_busca": [
+        "Jude Bellingham",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "El MADRID recurre la roja a BELLINGHAM con una imagen que el VAR no vio 😤",
+      "descricao": "El Madrid aportó una toma en la que, según el club, hay contacto sobre Bellingham y que no se mostró al árbitro en el VAR. El propio club asume que irá a Apelación. ¿Fue penalti? Fuente: AS, Mundo Deportivo",
+      "fonte": "https://as.com/futbol/el-madrid-recurre-con-la-imagen-no-ensenada-en-el-var-y-pocas-esperanzas-f202611-n/",
+      "hashtags": [
+        "#Bellingham",
+        "#RealMadrid",
+        "#VAR",
+        "#LaLiga",
+        "#futbol"
+      ]
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "LaLiga · Barça",
+      "titulo": "*Raphinha* manda en la Bota de Oro",
+      "texto": "**Raphinha** lidera la clasificación de la **Bota de Oro** con 18 goles en LaLiga, que valen 36 puntos. Supera a **Ede Oloko**, de la liga de Letonia, que suma 31. El mejor de las grandes ligas tras él es **Mbappé**, con 14 goles y 28 puntos. El **Barça** de **Flick** ya lleva 56 goles en 14 jornadas y es líder con 39 puntos de 42 posibles.",
+      "foto_busca": [
+        "Raphinha",
+        "#FC Barcelona",
+        "~Spotify Camp Nou"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "RAPHINHA lidera la BOTA DE ORO a ritmo de Messi y Cristiano 🥇",
+      "descricao": "Raphinha suma 36 puntos en la Bota de Oro con 18 goles en LaLiga y el Barça ya lleva 56 goles en 14 jornadas. ¿Merece el Balón de Oro? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html",
+      "hashtags": [
+        "#Raphinha",
+        "#FCBarcelona",
+        "#BotaDeOro",
+        "#LaLiga",
+        "#futbol"
+      ]
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Barça · Declaraciones",
+      "titulo": "Gavi: \"Mi *mentalidad* es única\"",
+      "texto": "Tras jugar de titular ante el **Sabah**, **Gavi** habló con total sinceridad: \"Nunca he sido una estrella, soy un jugador de equipo\". Añadió que la mentalidad de un jugador \"es más importante que su calidad\". Y fue más allá: \"Considero que mi mentalidad es única, y puede parecer poco humilde, pero es la verdad\". **Flick** le dio la titularidad después de que jugara poco esta temporada.",
+      "foto_busca": [
+        "Gavi (footballer)",
+        "#FC Barcelona",
+        "~Spotify Camp Nou"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "GAVI sin filtros: \"Mi mentalidad es única\" 💪",
+      "descricao": "Gavi, titular ante el Sabah tras jugar poco este curso, dijo que la mentalidad pesa más que la calidad. ¿Tiene razón? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257401/no-mentalidad-gavi-decisiva.html",
+      "hashtags": [
+        "#Gavi",
+        "#FCBarcelona",
+        "#Flick",
+        "#futbol",
+        "#noticiasdefutbol"
+      ]
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Arabia Saudí · Al Nassr",
+      "titulo": "*Cristiano Jr.* entrena con el primer equipo",
+      "texto": "**Cristiano Ronaldo Jr.**, de 16 años, entrenó por primera vez con el primer equipo del **Al Nassr**. Lo convocó el entrenador **Ange Postecoglou** para la sesión de la mañana, después de la victoria ante el **Al Hazem**. Pero no coincidió con su padre, porque **Cristiano Ronaldo** trabajó en el gimnasio. El club compartió fotos de ambos, pero por separado.",
+      "foto_busca": [
+        "Cristiano Ronaldo Jr.",
+        "Cristiano Ronaldo",
+        "#Al-Nassr FC",
+        "~Estadio Al-Awwal Park"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "CRISTIANO JR. entrena con el primer equipo del Al Nassr, pero sin su padre 👀",
+      "descricao": "Cristiano Jr., de 16 años, fue convocado por Postecoglou, pero CR7 se ejercitó en el gimnasio y no coincidieron. ¿Cuándo los veremos juntos? Fuente: MARCA",
+      "fonte": "https://www.marca.com/futbol/liga-arabia-saudi/2026/11/30/cristiano-ronaldo-jr-entrena-primera-vez-primer-equipo-nassr.html",
+      "hashtags": [
+        "#CristianoRonaldo",
+        "#CristianoJr",
+        "#AlNassr",
+        "#CR7",
+        "#futbol"
+      ]
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "LaLiga · Deportivo",
+      "titulo": "Aubameyang: \"Nada de *hipocresía*\"",
+      "texto": "**Aubameyang** explicó por qué celebró su gol contra el **Barcelona**, club en el que jugó siete meses en 2022. Respondió en Snapchat: \"Si te disculpas por marcar un gol, entonces mejor no juegues el partido\". Y agregó: \"Cuando juegas contra tu ex, lo único que quieres es marcar; nada de hipocresía\". Dijo que eso no quita el respeto que siente por el club. Fue su sexto gol en LaLiga con el **Deportivo**.",
+      "foto_busca": [
+        "Pierre-Emerick Aubameyang",
+        "#RC Deportivo de La Coruña",
+        "~Estadio de Riazor"
+      ],
+      "contexto": "clube",
+      "titulo_yt": "AUBAMEYANG explica por qué celebró su gol al Barça: \"Nada de hipocresía\" 😮",
+      "descricao": "Aubameyang respondió en Snapchat por qué celebró el 1-1 ante el Barcelona, su ex equipo. ¿Hizo bien en celebrarlo? Fuente: MARCA",
+      "fonte": "https://www.marca.com/futbol/deportivo/2026/11/30/aubameyang-explica-celebro-gol-barcelona.html",
+      "hashtags": [
+        "#Aubameyang",
+        "#Deportivo",
+        "#FCBarcelona",
+        "#LaLiga",
+        "#futbol"
+      ]
+    }
+  ]
+}
