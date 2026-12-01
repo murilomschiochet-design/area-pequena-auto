@@ -274,8 +274,8 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-11-30 05:12",
-     "usos": 2,
+     "ultimo_uso": "2026-12-01 05:12",
+     "usos": 3,
      "adicionada": "2026-11-12 12:03"
     }
    ],
@@ -448,8 +448,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham,_Usain_Bolt_-_240422_190740.jpg",
      "nota": 5.76,
-     "ultimo_uso": "2026-11-26 07:38",
-     "usos": 3,
+     "ultimo_uso": "2026-12-01 05:12",
+     "usos": 4,
      "adicionada": "2026-11-12 12:07"
     },
     {
@@ -1027,8 +1027,8 @@
      "credito": "Эдгар Брещанов / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_and_Luka_Modri%C4%87_receive_the_award_for_the_best_young_player_and_best_player_in_the_2018_World_Cup_respectively.jpg",
      "nota": 4.96,
-     "ultimo_uso": "2026-11-15 08:56",
-     "usos": 1,
+     "ultimo_uso": "2026-12-01 05:12",
+     "usos": 2,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -1871,8 +1871,8 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
      "nota": 6.0,
-     "ultimo_uso": "2026-11-27 08:41",
-     "usos": 5,
+     "ultimo_uso": "2026-12-01 05:15",
+     "usos": 6,
      "adicionada": "2026-11-14 07:13"
     }
    ],
@@ -12797,6 +12797,151 @@
      "selecao": true,
      "base": true,
      "logo": "Brasil Olympic Committee crest.svg"
+    }
+   ]
+  },
+  "Gavi (footballer)": {
+   "fotos": [],
+   "abastecido": "2026-12-01 05:12"
+  },
+  "Cristiano Ronaldo Jr.": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q118125023",
+   "times": []
+  },
+  "Pierre-Emerick Aubameyang": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q44977",
+   "times": [
+    {
+     "id": "Q8760",
+     "nome": "Real Club Deportivo de A Coruña",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1543",
+     "nome": "A.C. Milan",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo of AC Milan.svg"
+    },
+    {
+     "id": "Q235416",
+     "nome": "Selección de Gabón",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q180305",
+     "nome": "A.S. Monaco F.C.",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q503317",
+     "nome": "Dijon Football Côte d'Or",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19521",
+     "nome": "A.S. Saint-Étienne",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo AS Saint-Étienne.svg"
+    },
+    {
+     "id": "Q41420",
+     "nome": "Borussia Dortmund",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Borussia Dortmund logo.svg"
+    },
+    {
+     "id": "Q9617",
+     "nome": "Arsenal Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q760736",
+     "nome": "Stade Lavallois Mayenne Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "LogoStadeLavalloisMayenneFC 2015.png"
+    },
+    {
+     "id": "Q286191",
+     "nome": "Al-Qadsiah Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19516",
+     "nome": "Lille Olympique Sporting Club",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q132885",
+     "nome": "Olympique de Marsella",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": "Olympique Marseille logo.svg"
+    },
+    {
+     "id": "Q1277549",
+     "nome": "Selección sub-21 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2804483",
+     "nome": "Selección sub-23 del Gabón",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
     }
    ]
   }

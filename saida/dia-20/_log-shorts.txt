@@ -1,0 +1,27 @@
+
+== dia-20: 6 shorts
+ 01 *Mbappé* ya suma 20 goles en 19 partidos
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 2.jpg
+    ok
+ 02 El Madrid *recurre* la roja a Bellingham
+    foto: Jude Bellingham/Jude Bellingham - Geral - 2.jpg
+    ok
+ 03 *Raphinha* manda en la Bota de Oro
+    foto: Raphinha/Raphinha - Geral - 1.jpg
+    ok
+ 04 Gavi: "Mi *mentalidad* es única"
+    ! Gavi (footballer) não está no Wikidata
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Obres del Camp Nou - 20240722 152004.jpg
+    ok
+ 05 *Cristiano Jr.* entrena con el primer equipo
+[ WARN:0@60.507] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@60.598] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    foto: Cristiano Ronaldo/Cristiano Ronaldo - Geral - 1.jpg
+    ok
+ 06 Aubameyang: "Nada de *hipocresía*"
+    ! sem escudo para Real Club Deportivo de A Coruña
+    ! sem escudo para Real Club Deportivo de A Coruña
+    foto: File:EstadiodeRiazor.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-20/painel.html
