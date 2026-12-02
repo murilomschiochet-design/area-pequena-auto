@@ -78,5 +78,15 @@
  "20261201-20": {
   "pulada": "ficou atrasada (falha numa rodada anterior)",
   "quando": "2026-12-01T21:23+00:00"
+ },
+ "20261201-22": {
+  "pulada": "ficou atrasada (falha numa rodada anterior)",
+  "quando": "2026-12-02T07:15+00:00"
+ },
+ "20261202-08": {
+  "feed": "18143337358623177",
+  "formato": "reel",
+  "story": "17979714804151871",
+  "quando": "2026-12-02T07:16+00:00"
  }
 }
