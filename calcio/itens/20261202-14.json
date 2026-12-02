@@ -1,0 +1,32 @@
+{
+ "id": "20261202-14",
+ "formato": "reel_texto",
+ "chip": "Mercato",
+ "titulo": "Il Bayern pensa a Pio Esposito: circa 60 milioni, ma l'Inter non vuole cederlo",
+ "fontes": ["TMW", "La Repubblica", "Football Italia"],
+ "links": [
+  "https://www.tuttomercatoweb.com/serie-a/bayern-60-pronti-pio-esposito-conti-inter-2299711",
+  "https://football-italia.net/bayern-munich-want-esposito-to-replace-kane/"
+ ],
+ "story": {
+  "blocos": [
+   "💰 Secondo La Repubblica, il Bayern Monaco pensa a Pio Esposito: circa 60 milioni più bonus.",
+   "Il contesto: l'infortunio di Kane, fuori circa tre mesi. Nessuna offerta formale.",
+   "L'Inter non ha alcuna intenzione di cederlo e Esposito si dice felice in nerazzurro."
+  ]
+ },
+ "reel_blocos": [
+  "💰 Secondo La Repubblica, il Bayern pensa a Pio Esposito.",
+  "Circa 60 milioni più bonus per l'attaccante dell'Inter, dopo l'infortunio di Kane.",
+  "Nessuna offerta formale. L'Inter non vuole vendere e la cessione a gennaio sarebbe \"impossibile\".",
+  "Non ancora ufficiale: è solo una voce di mercato."
+ ],
+ "fotos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Francesco_Pio_Esposito_a_La_Spezia_%28cropped%29.jpg",
+   "credito": "Foto: NewMicrosoikos (CC0)",
+   "pos": "50% 25%"
+  }
+ ],
+ "legenda": "Secondo La Repubblica, ripresa da TMW e Football Italia, il Bayern Monaco starebbe valutando Pio Esposito, attaccante dell'Inter e della Nazionale, come alternativa dopo l'infortunio di Kane: circa 60 milioni più bonus. Non risulta alcuna offerta formale e l'Inter non intende cederlo. Per ora, solo una voce di mercato: nulla di ufficiale.\n\nFoto: NewMicrosoikos (CC0)\nFonte: TMW, La Repubblica, Football Italia\n\n#calcio #calciomercato #inter #pioesposito #bayern\n\nSeguici @radar_calcio per non perdere le notizie del calcio italiano."
+}
