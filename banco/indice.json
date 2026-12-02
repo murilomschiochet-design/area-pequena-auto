@@ -459,8 +459,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190626.jpg",
      "nota": 5.8,
-     "ultimo_uso": "2026-11-29 05:12",
-     "usos": 3,
+     "ultimo_uso": "2026-12-02 05:11",
+     "usos": 4,
      "adicionada": "2026-11-12 12:07"
     }
    ],
@@ -3390,8 +3390,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(2).jpg",
      "nota": 6.85,
-     "ultimo_uso": "2026-11-28 05:35",
-     "usos": 8,
+     "ultimo_uso": "2026-12-02 05:11",
+     "usos": 9,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -7521,8 +7521,8 @@
      "credito": "Web Summit / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:2022_-_SportsTrade_stage_SAM_8528_(52472090701).jpg",
      "nota": 5.79,
-     "ultimo_uso": "2026-11-25 07:15",
-     "usos": 1,
+     "ultimo_uso": "2026-12-02 05:12",
+     "usos": 2,
      "adicionada": "2026-11-22 07:14"
     }
    ],
@@ -12715,8 +12715,8 @@
      "credito": "Alex Fau / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Neymar_(16245492137).jpg",
      "nota": 5.12,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-02 05:12",
+     "usos": 1,
      "adicionada": "2026-11-30 05:14"
     },
     {
@@ -12726,8 +12726,8 @@
      "credito": "Doha Stadium Plus Qatar / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Neymar_-_17145642931.jpg",
      "nota": 5.75,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-02 05:12",
+     "usos": 1,
      "adicionada": "2026-11-30 05:14"
     }
    ],
@@ -12938,6 +12938,61 @@
     {
      "id": "Q2804483",
      "nome": "Selección sub-23 del Gabón",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Jason Wilcox": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q1361652",
+   "times": [
+    {
+     "id": "Q19449",
+     "nome": "Blackpool Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19446",
+     "nome": "Blackburn Rovers Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1128631",
+     "nome": "Leeds United Association Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19481",
+     "nome": "Leicester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q47762",
+     "nome": "Selección de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Arms of The Football Association (include star).svg"
+    },
+    {
+     "id": "Q1110944",
+     "nome": "Selección de Inglaterra B",
      "atual": false,
      "selecao": true,
      "base": true,

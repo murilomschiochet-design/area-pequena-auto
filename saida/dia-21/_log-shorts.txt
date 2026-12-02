@@ -1,0 +1,22 @@
+
+== dia-21: 6 shorts
+ 01 MOURINHO: "El señor del *VAR* indujo a un error"
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 2.jpg
+    ok
+ 02 Disciplina *mantiene* la roja a Bellingham
+    foto: Jude Bellingham/Jude Bellingham - Geral - 3.jpg
+    ok
+ 03 Neymar: "Nunca quise *irme* del Barça"
+    foto: Neymar/Neymar - Geral - 2.jpg
+    ok
+ 04 El United *despide* a Wilcox 13 días después
+    ! sem escudo para Manchester United Football Club
+    foto: File:Old Trafford december 2023.jpg
+    ok
+ 05 Neymar defiende a *Cristiano* y ataca a Jorge Jesus
+    foto: Neymar/Neymar - Geral - 3.jpg
+    ok
+ 06 TEBAS contra Al-Khelaifi: "¿Por qué está tan *nervioso*?"
+    foto: Javier Tebas/Javier Tebas - Geral - 3.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-21/painel.html
