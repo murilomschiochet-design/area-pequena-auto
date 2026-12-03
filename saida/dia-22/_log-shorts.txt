@@ -1,0 +1,26 @@
+
+== dia-22: 6 shorts
+ 01 Mourinho: "Un *VAR de gatos*"
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 3.jpg
+    ok
+ 02 Simeone: "Que *Lamine* juegue un ratito para nosotros"
+    foto: Lamine Yamal/Lamine Yamal - Selección de España - 3.jpg
+    ok
+ 03 Susto con *Lamine*: Flick aclara
+    foto: Lamine Yamal/Lamine Yamal - Selección de España - 1.jpg
+    ok
+ 04 El United, *39%* de descender
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ 05 Arteta *furioso* tras el empate
+[ WARN:0@48.207] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@48.327] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Mikel Arteta - Arsenal Fútbol Club - 1.jpg
+    banco + Mikel Arteta - Arsenal Fútbol Club - 2.jpg
+    foto: Mikel Arteta/Mikel Arteta - Arsenal Fútbol Club - 1.jpg
+    ok
+ 06 Güler *redime* al Madrid en Anoeta
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: escudo Selección de Turquía
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-22/painel.html

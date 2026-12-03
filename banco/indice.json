@@ -136,8 +136,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg",
      "nota": 5.15,
-     "ultimo_uso": "2026-11-24 07:14",
-     "usos": 8,
+     "ultimo_uso": "2026-12-03 05:12",
+     "usos": 9,
      "adicionada": "2026-11-12 12:01"
     },
     {
@@ -158,8 +158,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-059.jpg",
      "nota": 5.26,
-     "ultimo_uso": "2026-11-23 08:03",
-     "usos": 7,
+     "ultimo_uso": "2026-12-03 05:12",
+     "usos": 8,
      "adicionada": "2026-11-12 12:01"
     }
    ],
@@ -1273,8 +1273,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-11-29 05:12",
-     "usos": 17,
+     "ultimo_uso": "2026-12-03 05:12",
+     "usos": 18,
      "adicionada": "2026-11-12 17:30"
     }
    ],
@@ -3401,8 +3401,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(3).jpg",
      "nota": 5.64,
-     "ultimo_uso": "2026-11-29 05:12",
-     "usos": 8,
+     "ultimo_uso": "2026-12-03 05:12",
+     "usos": 9,
      "adicionada": "2026-11-14 08:14"
     }
    ],
@@ -8220,8 +8220,31 @@
    "abastecido": "2026-11-23 08:01"
   },
   "Mikel Arteta": {
-   "fotos": [],
-   "abastecido": null,
+   "fotos": [
+    {
+     "arquivo": "Mikel Arteta/Mikel Arteta - Arsenal Fútbol Club - 1.jpg",
+     "contexto": "Arsenal Fútbol Club",
+     "tipo": "clube",
+     "credito": "joshjdss / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Mikel_Arteta_with_the_2015_FA_Cup.jpg",
+     "nota": 4.03,
+     "ultimo_uso": "2026-12-03 05:14",
+     "usos": 1,
+     "adicionada": "2026-12-03 05:13"
+    },
+    {
+     "arquivo": "Mikel Arteta/Mikel Arteta - Arsenal Fútbol Club - 2.jpg",
+     "contexto": "Arsenal Fútbol Club",
+     "tipo": "clube",
+     "credito": "Ronnie Macdonald from Chelmsford, United Kingdom / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_Ronnie_Macdonald_-_Mikel_Arteta.jpg",
+     "nota": 4.45,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-03 05:13"
+    }
+   ],
+   "abastecido": "2026-12-03 05:14",
    "wikidata": "Q185572",
    "times": [
     {
@@ -8286,7 +8309,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q1967477",
