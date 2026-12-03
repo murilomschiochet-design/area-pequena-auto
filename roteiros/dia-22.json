@@ -1,0 +1,146 @@
+{
+  "data": "2026-12-03",
+  "fonte": "MARCA, AS, Mundo Deportivo, https://www.youtube.com/watch?v=19K3Ps4ce0g",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "LaLiga · Real Madrid",
+      "titulo": "Mourinho: \"Un *VAR de gatos*\"",
+      "texto": "**José Mourinho** abrazó a su plantilla tras la victoria del **Real Madrid** ante la **Real Sociedad** y mandó un mensaje por el partido ante el **Alavés**: \"Un árbitro horrible y un VAR de gatos; hoy hubo un árbitro de verdad y no un arbitrito\". Y añadió: \"Los gatos se asustaron con tanta victoria consecutiva\".",
+      "foto_busca": [
+        "José Mourinho",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "MOURINHO estalla: \"Un árbitro horrible y un VAR de gatos\" 🔥",
+      "descricao": "Mourinho celebró la victoria del Real Madrid ante la Real Sociedad y soltó una frase muy fuerte sobre el árbitro y el VAR del partido ante el Alavés. ¿Tiene razón? Fuente: AS",
+      "fonte": "https://as.com/futbol/mourinho-los-gatos-se-asustaron-con-tanta-victoria-consecutiva-f202612-n/",
+      "hashtags": [
+        "#Mourinho",
+        "#RealMadrid",
+        "#VAR",
+        "#LaLiga",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "LaLiga · Atlético",
+      "titulo": "Simeone: \"Que *Lamine* juegue un ratito para nosotros\"",
+      "texto": "Tras caer 2-1 en el **Camp Nou**, **Diego Simeone** reconoció la superioridad del **Barça**: \"Estaría bien que Lamine jugase un ratito para nosotros, a ver qué pasa\". Dijo que el rival es superior y que \"parece que estamos cerca, pero estamos más lejos de lo que pensamos\". Y fue claro: \"Nosotros no podemos tener esos jugadores\".",
+      "foto_busca": [
+        "Lamine Yamal",
+        "Diego Simeone",
+        "#FC Barcelona",
+        "~Camp Nou"
+      ],
+      "titulo_yt": "SIMEONE se rinde a LAMINE: \"Estaría bien que jugase un ratito para nosotros\" 😳",
+      "descricao": "Simeone admitió que el Barcelona es superior tras el 2-1 en el Camp Nou y bromeó con tener a Lamine Yamal. ¿Está el Barça a otro nivel? Fuente: MARCA, Mundo Deportivo y AS",
+      "fonte": "https://www.marca.com/futbol/atletico/2026/12/03/simeone-parece-cerca-lejos-barca-pensamos.html",
+      "hashtags": [
+        "#Simeone",
+        "#LamineYamal",
+        "#Barça",
+        "#Atlético",
+        "#LaLiga"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "LaLiga · Barça",
+      "titulo": "Susto con *Lamine*: Flick aclara",
+      "texto": "**Lamine Yamal** salió cambiado ante el **Atlético** y hubo susto en el **Barça**. **Hansi Flick** lo aclaró: \"Está cansado, el cambio no es por una lesión\". Dijo que notaba alguna molestia, pero que no era importante, y que \"hay que esperar a mañana a ver\". Lamine participó en los dos goles y el sábado el Barça vuelve a jugar.",
+      "foto_busca": [
+        "Lamine Yamal",
+        "Hansi Flick",
+        "#FC Barcelona",
+        "~Camp Nou"
+      ],
+      "titulo_yt": "SUSTO con LAMINE: Flick rompe el silencio: \"No es por una lesión\" 😳",
+      "descricao": "Lamine Yamal salió tocado ante el Atlético, pero Hansi Flick asegura que fue por cansancio y no por una lesión. Mañana se verá cómo está. ¿Llega al próximo partido? Fuente: MARCA y AS",
+      "fonte": "https://www.marca.com/futbol/barcelona/2026/12/02/hansi-flick-lamine-cansado-lesionado.html",
+      "hashtags": [
+        "#LamineYamal",
+        "#Flick",
+        "#Barça",
+        "#LaLiga",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Premier League",
+      "titulo": "El United, *39%* de descender",
+      "texto": "El **Manchester United** de **Pochettino** cayó ante el **Newcastle** y suma su tercera derrota seguida en Premier. La supercomputadora de **Opta** simuló 10.000 veces el resto de la temporada y el United descendió en el **39,4%**. Además, Pochettino es el primer técnico del club que pierde sus tres primeros partidos de liga desde **1921**: 10 goles recibidos y solo uno marcado.",
+      "foto_busca": [
+        "Mauricio Pochettino",
+        "#Manchester United FC",
+        "~Old Trafford"
+      ],
+      "titulo_yt": "El MANCHESTER UNITED en crisis: Opta le da 39% de DESCENDER 😳",
+      "descricao": "El United de Pochettino perdió ante el Newcastle y Opta calcula un 39,4% de probabilidad de descenso. Es el primer técnico del club que pierde sus tres primeros partidos de liga desde 1921. ¿Se salva? Fuente: Cracks y MARCA",
+      "fonte": "https://www.youtube.com/watch?v=19K3Ps4ce0g",
+      "hashtags": [
+        "#ManchesterUnited",
+        "#Pochettino",
+        "#PremierLeague",
+        "#Opta",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Premier League · Arsenal",
+      "titulo": "Arteta *furioso* tras el empate",
+      "texto": "**Mikel Arteta** terminó furioso tras el empate del **Arsenal** ante el **Brentford**. Lo que más le molestó fue cómo llegó el gol: nació de un saque de banda propio, una jugada que según él habían trabajado esa misma mañana. \"No es mala suerte, sabíamos que podía pasar\". Fue el tercer empate seguido y ahora llega el **Real Madrid** en Champions.",
+      "foto_busca": [
+        "Mikel Arteta",
+        "#Arsenal FC",
+        "~Emirates Stadium"
+      ],
+      "titulo_yt": "ARTETA, FURIOSO: \"No es mala suerte, sabíamos que podía pasar\" 🔥",
+      "descricao": "Arteta se enfadó por cómo llegó el empate del Brentford: nació de un saque de banda propio, una jugada que habían trabajado esa mañana. Es el tercer empate seguido del Arsenal, a una semana de recibir al Real Madrid. Fuente: Cracks, MARCA y AS",
+      "fonte": "https://www.marca.com/futbol/premier-league/cronica/2026/12/02/arsenal-lleva-picotazo-vuelve-darle-esperanzas-city.html",
+      "hashtags": [
+        "#Arteta",
+        "#Arsenal",
+        "#Brentford",
+        "#RealMadrid",
+        "#PremierLeague"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "LaLiga · Real Madrid",
+      "titulo": "Güler *redime* al Madrid en Anoeta",
+      "texto": "**Arda Güler** fue la gran figura del **Real Madrid** ante la **Real Sociedad** en **Anoeta**. El turco estuvo en todas partes: marcó un golazo de falta imparable y dio **dos asistencias**. También marcaron **Camavinga** y **Rüdiger**. AS destaca su partido como un auténtico curso de alta dirección: gol, dos asistencias y presencia en todo el campo.",
+      "foto_busca": [
+        "Arda Güler",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "GÜLER lo hace todo: golazo de falta y dos asistencias en Anoeta 🔥",
+      "descricao": "Arda Güler lideró al Real Madrid ante la Real Sociedad con un golazo de falta y dos asistencias. Camavinga y Rüdiger también marcaron. ¿Es el MVP del Madrid? Fuente: AS",
+      "fonte": "https://as.com/futbol/primera/guler-redime-al-madrid-f202612-n/",
+      "hashtags": [
+        "#Güler",
+        "#RealMadrid",
+        "#LaLiga",
+        "#RealSociedad",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    }
+  ]
+}
