@@ -1,0 +1,26 @@
+
+== dia-23: 6 shorts
+ 01 El Atlético, *molesto* con Simeone
+    foto: Diego Simeone/Diego Simeone - Geral - 2.jpg
+    ok
+ 02 Tote: "¿Messi ganaba por los *árbitros*?"
+    ! Tote (futbolista) não está no Wikidata
+    foto: Lionel Messi/Lionel Messi - Geral - 1.jpg
+    ok
+ 03 El *City* podría perder puntos y descender
+    foto: Pep Guardiola/Pep Guardiola - Manchester City Football Club - 1.jpg
+    ok
+ 04 Neville: "Bruno no está *bien* de la cabeza"
+    foto: Bruno Fernandes/Bruno Fernandes - Geral - 1.jpg
+    ok
+ 05 El *biscotto* de Gremio y Mirassol
+[ WARN:0@50.695] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@50.807] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + escudo Grêmio Foot-Ball Porto Alegrense
+    foto: escudo Grêmio Foot-Ball Porto Alegrense
+    ok
+ 06 Aguirre: "Les iba a hacer una *peineta*"
+    banco + Javier Aguirre - Geral - 1.jpg
+    foto: Javier Aguirre/Javier Aguirre - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-23/painel.html

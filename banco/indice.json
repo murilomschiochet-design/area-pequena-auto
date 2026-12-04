@@ -1531,8 +1531,8 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg",
      "nota": 6.07,
-     "ultimo_uso": "2026-11-26 07:50",
-     "usos": 4,
+     "ultimo_uso": "2026-12-04 05:12",
+     "usos": 5,
      "adicionada": "2026-11-13 08:47"
     }
    ],
@@ -2035,8 +2035,8 @@
      "credito": "Saadick Dhansay / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2010.jpg",
      "nota": 3.69,
-     "ultimo_uso": "2026-11-27 08:34",
-     "usos": 4,
+     "ultimo_uso": "2026-12-04 05:12",
+     "usos": 5,
      "adicionada": "2026-11-14 07:22"
     },
     {
@@ -3831,8 +3831,8 @@
      "credito": "Steffen Prößdorf, crop by ArsenalGhanaPartey / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Pep_Guardiola_2021.jpg",
      "nota": 4.39,
-     "ultimo_uso": "2026-11-20 07:25",
-     "usos": 3,
+     "ultimo_uso": "2026-12-04 05:12",
+     "usos": 4,
      "adicionada": "2026-11-15 07:45"
     },
     {
@@ -6546,8 +6546,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Cholo_Simeone_-_240422_192618-2.jpg",
      "nota": 6.71,
-     "ultimo_uso": "2026-11-28 05:41",
-     "usos": 4,
+     "ultimo_uso": "2026-12-04 05:11",
+     "usos": 5,
      "adicionada": "2026-11-20 07:52"
     }
    ],
@@ -13022,6 +13022,252 @@
      "logo": null
     }
    ]
+  },
+  "Tote (futbolista)": {
+   "fotos": [],
+   "abastecido": "2026-12-04 05:12"
+  },
+  "Renato Portaluppi": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q1345763",
+   "times": [
+    {
+     "id": "Q80958",
+     "nome": "Botafogo de Futebol e Regatas",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Botafogo de Futebol e Regatas logo.svg"
+    },
+    {
+     "id": "Q221695",
+     "nome": "Grêmio Foot-Ball Porto Alegrense",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Gremio logo.svg"
+    },
+    {
+     "id": "Q17479",
+     "nome": "Clube de Regatas do Flamengo",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q788363",
+     "nome": "Bangu Atlético Clube",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Bangu Atletico Clube.svg"
+    },
+    {
+     "id": "Q188277",
+     "nome": "Cruzeiro Esporte Clube",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Cruzeiro Esporte Clube (logo).svg"
+    },
+    {
+     "id": "Q270995",
+     "nome": "Clube Atlético Mineiro",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Clube Atlético Mineiro logo.svg"
+    },
+    {
+     "id": "Q2739",
+     "nome": "A.S. Roma",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "AS ROMA Text Logo 2020 - 2021 .svg"
+    },
+    {
+     "id": "Q80987",
+     "nome": "Fluminense Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Fluminense logo.gif"
+    },
+    {
+     "id": "Q83459",
+     "nome": "Selección de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Brazilian Football Confederation logo.svg"
+    }
+   ]
+  },
+  "Javier Aguirre": {
+   "fotos": [
+    {
+     "arquivo": "Javier Aguirre/Javier Aguirre - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Juancamartos / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Wiki_javier_aguirre.jpg",
+     "nota": 6.01,
+     "ultimo_uso": "2026-12-04 05:13",
+     "usos": 1,
+     "adicionada": "2026-12-04 05:13"
+    }
+   ],
+   "abastecido": "2026-12-04 05:13",
+   "wikidata": "Q194311",
+   "times": [
+    {
+     "id": "Q10333",
+     "nome": "Valencia Club de Fútbol",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q849949",
+     "nome": "Atlante Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Atlante FC logo.png"
+    },
+    {
+     "id": "Q1156317",
+     "nome": "Los Angeles Aztecs",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q503321",
+     "nome": "Club Deportivo Guadalajara",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10286",
+     "nome": "Club Atlético Osasuna",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q459090",
+     "nome": "Club de Fútbol América",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q164089",
+     "nome": "Selección de México",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Flag of Mexico.svg"
+    },
+    {
+     "id": "Q849823",
+     "nome": "Tigres de la UANL",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo del Club de Fútbol Tigres UANL.svg"
+    },
+    {
+     "id": "Q736937",
+     "nome": "Club de Fútbol Pachuca",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8701",
+     "nome": "Atlético de Madrid",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10308",
+     "nome": "Real Zaragoza",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8780",
+     "nome": "Real Club Deportivo Espanyol de Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q170566",
+     "nome": "Selección de Japón",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q283767",
+     "nome": "Al-Wahda",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q28089",
+     "nome": "Selección de Egipto",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q856119",
+     "nome": "Club Deportivo Leganés",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q768253",
+     "nome": "Club de Fútbol Monterrey",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Club de Fútbol Monterrey 2019 Logo.svg"
+    },
+    {
+     "id": "Q8835",
+     "nome": "Real Club Deportivo Mallorca",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {
@@ -13073,6 +13319,11 @@
   "F. C. Bayern Múnich": {
    "arquivo": "escudos/F. C. Bayern Múnich.jpg",
    "logo": "FC Bayern München logo (2024).svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Grêmio Foot-Ball Porto Alegrense": {
+   "arquivo": "escudos/Grêmio Foot-Ball Porto Alegrense.jpg",
+   "logo": "Gremio logo.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
