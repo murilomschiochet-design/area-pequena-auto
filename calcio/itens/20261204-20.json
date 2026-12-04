@@ -1,0 +1,29 @@
+{
+ "id": "20261204-20",
+ "formato": "reel_texto",
+ "chip": "Napoli",
+ "titulo": "Napoli-Lecce, Allegri ritrova Di Lorenzo ma De Bruyne non è ancora pronto",
+ "fontes": ["ANSA", "TMW"],
+ "links": ["https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/con-lecce-allegri-ritrova-di-lorenzo-ma-de-bruyne-non-e-ancora-pronto_1fdaf990-168b-4971-9937-58169dc22805.html"],
+ "story": {
+  "blocos": [
+   "⚽ Napoli, per il Lecce Allegri ritrova Di Lorenzo: è tornato ad allenarsi in gruppo dopo la lesione all'adduttore.",
+   "De Bruyne invece non è ancora pronto: affaticamento muscolare, oggi lavoro personalizzato. Tornerà solo quando sarà completamente guarito.",
+   "Per lui e Badiashile si guarda alla Champions con il Bruges, martedì."
+  ]
+ },
+ "reel_blocos": [
+  "⚽ NAPOLI-LECCE: Allegri ritrova Di Lorenzo.",
+  "De Bruyne non è ancora pronto: affaticamento muscolare, oggi lavoro personalizzato.",
+  "Lui e Badiashile potrebbero rientrare per la Champions con il Bruges, martedì.",
+  "Allegri non ha sciolto i dubbi: difesa a tre o ritorno al 4-3-3."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1920px-Stadio_Maradona_Serie_A.jpg",
+   "credito": "Foto: Gaetano Capaldo (CC BY 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Napoli-Lecce si gioca sabato alle 20.45. Secondo l'ANSA, Allegri ritrova Di Lorenzo, tornato in gruppo dopo la lesione all'adduttore. Kevin De Bruyne invece non è ancora pronto: affaticamento muscolare, oggi lavoro personalizzato. Lui e Badiashile potrebbero rientrare per la Champions con il Bruges, martedì.\n\nFonte: ANSA, TMW\n\n#calcio #seriea #napoli #debruyne #napolilecce\n\nSeguici @radar_calcio per non perdere le notizie del calcio italiano."
+}
