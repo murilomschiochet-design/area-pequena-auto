@@ -1,0 +1,29 @@
+
+== dia-24: 6 shorts
+ 01 Alavés-Espanyol: *locura* con el VAR
+[ WARN:0@4.167] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.248] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    ! sem escudo para Deportivo Alavés
+    ! sem escudo para Deportivo Alavés
+    ! sem escudo para Real Club Deportivo Espanyol de Barcelona
+    foto: File:Estadio de Mendizorroza.JPG
+    ok
+ 02 Endrick: *Madrid* dice que no se va
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: escudo Selección de Brasil
+    ok
+ 03 Sin *Lamine* hasta 2027: Raphinha manda
+    foto: Lamine Yamal/Lamine Yamal - Selección de España - 2.jpg
+    ok
+ 04 Maresca exige el *audio* del VAR
+    foto: Enzo Maresca/Enzo Maresca - Leicester City Football Club - 1.jpg
+    ok
+ 05 Valverde, *blindado* hasta 2031
+    ! sem escudo para Real Madrid Club de Fútbol
+    ! sem escudo para Selección de fútbol de Uruguay
+    foto: Jude Bellingham/Jude Bellingham - Geral - 1.jpg
+    ok
+ 06 *Cristiano* sigue inagotable
+    foto: Cristiano Ronaldo/Cristiano Ronaldo - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-24/painel.html

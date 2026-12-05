@@ -147,8 +147,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-187.jpg",
      "nota": 5.31,
-     "ultimo_uso": "2026-11-29 05:12",
-     "usos": 8,
+     "ultimo_uso": "2026-12-05 05:13",
+     "usos": 9,
      "adicionada": "2026-11-12 12:01"
     },
     {
@@ -437,8 +437,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190626-2.jpg",
      "nota": 5.81,
-     "ultimo_uso": "2026-11-30 05:12",
-     "usos": 4,
+     "ultimo_uso": "2026-12-05 05:14",
+     "usos": 5,
      "adicionada": "2026-11-12 12:07"
     },
     {
@@ -1871,8 +1871,8 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
      "nota": 6.0,
-     "ultimo_uso": "2026-12-01 05:15",
-     "usos": 6,
+     "ultimo_uso": "2026-12-05 05:14",
+     "usos": 7,
      "adicionada": "2026-11-14 07:13"
     }
    ],
@@ -12532,8 +12532,8 @@
      "credito": "Timfilbert / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Maresca_Championship_trophy_Leicester.jpg",
      "nota": 4.96,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-05 05:13",
+     "usos": 1,
      "adicionada": "2026-11-30 05:13"
     }
    ],
@@ -13266,6 +13266,149 @@
      "selecao": false,
      "base": false,
      "logo": null
+    }
+   ]
+  },
+  "Quique Sánchez Flores": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q352313",
+   "times": [
+    {
+     "id": "Q223620",
+     "nome": "Deportivo Alavés",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10333",
+     "nome": "Valencia Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10308",
+     "nome": "Real Zaragoza",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q42267",
+     "nome": "Selección de España",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8806",
+     "nome": "Getafe Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Getafe CF Logo.png"
+    },
+    {
+     "id": "Q131499",
+     "nome": "Sport Lisboa e Benfica",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8701",
+     "nome": "Atlético de Madrid",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q424943",
+     "nome": "Al-Ahli Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q812720",
+     "nome": "Al-Ain Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2714",
+     "nome": "Watford Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8780",
+     "nome": "Real Club Deportivo Espanyol de Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q725367",
+     "nome": "Shanghái Greenland",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10329",
+     "nome": "Sevilla Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q3589784",
+     "nome": "Selección sub-18 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1129595",
+     "nome": "Selección sub-21 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Escudo de España (variant).svg"
+    },
+    {
+     "id": "Q2637337",
+     "nome": "Selección sub-23 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Spanish Olympic Committee logo.svg"
     }
    ]
   }
