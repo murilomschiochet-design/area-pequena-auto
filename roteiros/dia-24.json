@@ -1,0 +1,111 @@
+{
+  "data": "2026-12-05",
+  "fonte": "MARCA, AS, Mundo Deportivo, Cracks (https://www.youtube.com/watch?v=f37Ze6DoLEM)",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "LaLiga · Polémica arbitral",
+      "titulo": "Alavés-Espanyol: *locura* con el VAR",
+      "texto": "Final de **locura** en Mendizorroza. El **Espanyol** ganaba 1-2 y en el añadido llegó un penalti y la roja a El Hilali: **Toni Martínez** igualó 2-2. Después marcó otro, pero el **VAR** vio un codazo previo de **Mariano** y lo anuló. Antes, el chip del balón había invalidado un gol de **Roberto**. **Quique Sánchez Flores** dijo: \"El VAR está justo para que no os adelantéis\".",
+      "foto_busca": [
+        "Quique Sánchez Flores",
+        "#Deportivo Alavés",
+        "#RCD Espanyol",
+        "~Estadio de Mendizorroza"
+      ],
+      "titulo_yt": "LOCURA en Mendizorroza: penalti, roja, gol anulado por el VAR y el chip del balón 🤯",
+      "descricao": "Alavés 2-2 Espanyol terminó con un añadido caótico: penalti, expulsión, un gol anulado por el VAR y otro por el chip del balón. Quique Sánchez Flores dijo: \"El VAR está justo para que no os adelantéis\". ¿Fue justo el reparto de puntos? Fuente: MARCA, Mundo Deportivo, AS",
+      "fonte": "https://www.marca.com/futbol/primera-division/cronica/2026/12/04/var-reina-locura-mendizorroza.html",
+      "hashtags": ["#Alavés", "#Espanyol", "#VAR", "#LaLiga", "#futbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "Mercado · Real Madrid",
+      "titulo": "Endrick: *Madrid* dice que no se va",
+      "texto": "Según **AS**, el **Real Madrid** y **Mourinho** le comunicaron a **Endrick** y a sus agentes que no saldrá en enero: el técnico cuenta con él. El **Milan** de **Modric** había intentado acercarse. Por su parte, la **Gazzetta**, citada por **Cracks**, dice que el Milan le tiene preparado el número 10 y que **Amorim** dio el visto bueno.",
+      "foto_busca": [
+        "Endrick",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "ENDRICK: el Real Madrid cierra la puerta, pero el Milan le guarda el número 10 👀",
+      "descricao": "AS asegura que el Real Madrid y Mourinho le dijeron a Endrick que no saldrá en enero. Cracks cuenta que, según la Gazzetta, el Milan le reserva el 10. ¿Se queda o se va? Fuente: AS, Cracks",
+      "fonte": "https://as.com/futbol/primera/endrick-ya-sabe-que-no-hay-opcion-a-su-salida-en-enero-del-real-madrid-f202612-n/",
+      "hashtags": ["#Endrick", "#RealMadrid", "#Milan", "#mercado", "#futbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "LaLiga · Barça",
+      "titulo": "Sin *Lamine* hasta 2027: Raphinha manda",
+      "texto": "**Lamine Yamal** no terminó el partido ante el **Atlético** y seguirá de baja por lesión muscular hasta el inicio de 2027. **Flick** lo pierde para los partidos previos al parón navideño. Mientras tanto, **Raphinha** se quedó con los penaltis: lleva 10 seguidos en Liga y 12 de 12 en todas las competiciones, según **Cracks**. Lamine suma uno de tres.",
+      "foto_busca": [
+        "Lamine Yamal",
+        "Raphinha",
+        "#FC Barcelona",
+        "~Spotify Camp Nou"
+      ],
+      "titulo_yt": "LAMINE fuera hasta 2027 y RAPHINHA se queda con los penaltis: 12 de 12 🔥",
+      "descricao": "Lamine Yamal estará de baja hasta el inicio de 2027 y Raphinha ya manda en los penaltis del Barça: 12 de 12. ¿Quién debe tirarlos? Fuente: Mundo Deportivo, Cracks",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259318/objetivo-nueve-presionar-madrid.html",
+      "hashtags": ["#LamineYamal", "#Raphinha", "#Barça", "#LaLiga", "#futbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Premier League · Manchester City",
+      "titulo": "Maresca exige el *audio* del VAR",
+      "texto": "**Enzo Maresca** habló de las manos de **Gyökeres** en el **Arsenal**-**City** (2-2). **Pro Ref**, el organismo que supervisa a los árbitros ingleses, reconoció que el VAR debió recomendar la revisión. Maresca dijo que no solo el club o el entrenador, también los aficionados, \"merecen escuchar el audio\". El City visita el martes al **Barça** en Champions.",
+      "foto_busca": [
+        "Enzo Maresca",
+        "#Manchester City F.C.",
+        "~Etihad Stadium"
+      ],
+      "titulo_yt": "MARESCA pide el AUDIO del VAR tras las manos de Gyökeres: \"Los aficionados merecen escucharlo\" 🔊",
+      "descricao": "Enzo Maresca pidió que se muestre el audio del VAR de las manos de Gyökeres en el Arsenal-City, después de que Pro Ref admitiera el error. ¿Deberían publicarse todos los audios? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259235/manchester-city-confirmar-reaccion-brentford-visitar-barca.html",
+      "hashtags": ["#Maresca", "#ManchesterCity", "#VAR", "#PremierLeague", "#futbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Real Madrid · Renovaciones",
+      "titulo": "Valverde, *blindado* hasta 2031",
+      "texto": "El **Real Madrid** hizo oficial la renovación de **Fede Valverde**, capitán del equipo, hasta el 30 de junio de 2031. Antes firmaron **Güler** y **Tchouaméni**, hasta 2032, y **Brahim**, hasta 2031. Según **MARCA**, el siguiente será **Jude Bellingham**: su ampliación hasta 2031 está encaminada, aunque todavía no se ha anunciado.",
+      "foto_busca": [
+        "Federico Valverde",
+        "Jude Bellingham",
+        "#Real Madrid CF",
+        "~Ciudad Real Madrid"
+      ],
+      "titulo_yt": "OFICIAL: VALVERDE renueva hasta 2031 y BELLINGHAM sería el siguiente 🔒",
+      "descricao": "El Real Madrid oficializó la renovación de Valverde hasta 2031. Según MARCA, Bellingham será el siguiente en ampliar contrato. ¿Es la mejor base para el futuro? Fuente: AS, MARCA",
+      "fonte": "https://as.com/futbol/primera/oficial-valverde-hasta-2031-f202612-n/",
+      "hashtags": ["#Valverde", "#Bellingham", "#RealMadrid", "#renovación", "#futbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "Arabia Saudí · Al Nassr",
+      "titulo": "*Cristiano* sigue inagotable",
+      "texto": "**Cristiano Ronaldo** marcó de cabeza, tras un córner de **Joao Félix**, en el duelo del **Al Nassr** contra el **Al Qadsiah**. El partido era clave: el **Al Hilal** manda en la clasificación y, con una derrota, el Al Nassr se habría descolgado. Con ese gol, el equipo de Cristiano sigue soñando con el bicampeonato.",
+      "foto_busca": [
+        "Cristiano Ronaldo",
+        "#Al-Nassr FC",
+        "~Al-Awwal Park"
+      ],
+      "titulo_yt": "CRISTIANO RONALDO de cabeza: gol clave del Al Nassr para seguir soñando con el título ⚽",
+      "descricao": "Cristiano Ronaldo marcó de cabeza tras un córner de Joao Félix y mantuvo vivo al Al Nassr en la lucha por el título saudí. ¿Hasta cuándo puede seguir así? Fuente: AS",
+      "fonte": "https://as.com/futbol/internacional/inagotable-cristiano-f202612-n/",
+      "hashtags": ["#CristianoRonaldo", "#AlNassr", "#JoaoFelix", "#SaudiProLeague", "#futbol"],
+      "contexto": "clube"
+    }
+  ]
+}
