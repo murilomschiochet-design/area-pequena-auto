@@ -1,0 +1,28 @@
+
+== dia-25: 6 shorts
+ 01 Real Madrid TV contra *Deco*: "sabemos quién es Negreira"
+[ WARN:0@1.677] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@1.767] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    foto: escudo Guarani Futebol Clube
+    ok
+ 02 Simeone: "aparecieron los que estaban *escondidos*"
+    foto: Diego Simeone/Diego Simeone - Geral - 1.jpg
+    ok
+ 03 Monchi: "El VAR es *socio* del Alavés"
+    banco + Monchi - Geral - 1.jpg
+    banco + Monchi - Geral - 2.jpg
+    banco + Monchi - Geral - 3.jpg
+    foto: Monchi/Monchi - Geral - 1.jpg
+    ok
+ 04 La afición del *United* bloquea el autobús
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ 05 Bellingham pierde el primer asalto por *"Jude"*
+    foto: Jude Bellingham/Jude Bellingham - Geral - 2.jpg
+    ok
+ 06 Camavinga: "Soy un *hombre* nuevo"
+    banco + Eduardo Camavinga - Real Madrid Club de Fútbol - 1.jpg
+    banco + Eduardo Camavinga - Real Madrid Club de Fútbol - 2.jpg
+    foto: Eduardo Camavinga/Eduardo Camavinga - Real Madrid Club de Fútbol - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-25/painel.html

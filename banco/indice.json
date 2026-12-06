@@ -448,8 +448,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham,_Usain_Bolt_-_240422_190740.jpg",
      "nota": 5.76,
-     "ultimo_uso": "2026-12-01 05:12",
-     "usos": 4,
+     "ultimo_uso": "2026-12-06 05:16",
+     "usos": 5,
      "adicionada": "2026-11-12 12:07"
     },
     {
@@ -1273,8 +1273,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-12-03 05:12",
-     "usos": 18,
+     "ultimo_uso": "2026-12-06 05:16",
+     "usos": 19,
      "adicionada": "2026-11-12 17:30"
     }
    ],
@@ -6535,8 +6535,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Cholo_Simeone_-_240422_192621-2.jpg",
      "nota": 6.2,
-     "ultimo_uso": "2026-11-30 05:13",
-     "usos": 5,
+     "ultimo_uso": "2026-12-06 05:16",
+     "usos": 6,
      "adicionada": "2026-11-20 07:52"
     },
     {
@@ -7090,7 +7090,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q1386850",
@@ -13409,6 +13409,133 @@
      "selecao": true,
      "base": true,
      "logo": "Spanish Olympic Committee logo.svg"
+    }
+   ]
+  },
+  "Monchi": {
+   "fotos": [
+    {
+     "arquivo": "Monchi/Monchi - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "andytb / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Monchi_being_filmed.jpg",
+     "nota": 3.86,
+     "ultimo_uso": "2026-12-06 05:16",
+     "usos": 1,
+     "adicionada": "2026-12-06 05:16"
+    },
+    {
+     "arquivo": "Monchi/Monchi - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "andytb / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Monchi.jpg",
+     "nota": 4.0,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-06 05:16"
+    },
+    {
+     "arquivo": "Monchi/Monchi - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Ehrenburg / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Monchi-Zadeh,_Mirza_Karim_Khan.jpg",
+     "nota": 3.41,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-06 05:16"
+    }
+   ],
+   "abastecido": "2026-12-06 05:16",
+   "wikidata": "Q11217931",
+   "times": [
+    {
+     "id": "Q950835",
+     "nome": "Sevilla Atlético Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10329",
+     "nome": "Sevilla Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Eduardo Camavinga": {
+   "fotos": [
+    {
+     "arquivo": "Eduardo Camavinga/Eduardo Camavinga - Real Madrid Club de Fútbol - 1.jpg",
+     "contexto": "Real Madrid Club de Fútbol",
+     "tipo": "clube",
+     "credito": "Fotografías Archimadrid.es / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_(52109790215).jpg",
+     "nota": 6.54,
+     "ultimo_uso": "2026-12-06 05:17",
+     "usos": 1,
+     "adicionada": "2026-12-06 05:17"
+    },
+    {
+     "arquivo": "Eduardo Camavinga/Eduardo Camavinga - Real Madrid Club de Fútbol - 2.jpg",
+     "contexto": "Real Madrid Club de Fútbol",
+     "tipo": "clube",
+     "credito": "Fotografías Archimadrid.es / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_(52109311048).jpg",
+     "nota": 4.08,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-06 05:17"
+    }
+   ],
+   "abastecido": "2026-12-06 05:17",
+   "wikidata": "Q62960177",
+   "times": [
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q47774",
+     "nome": "Selección de Francia",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19509",
+     "nome": "Stade Rennais Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Stade Rennais (logo 1960).svg"
+    },
+    {
+     "id": "Q109507186",
+     "nome": "Stade Rennais FC B",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1277549",
+     "nome": "Selección sub-21 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
     }
    ]
   }
