@@ -1,0 +1,27 @@
+
+== dia-26: 6 shorts
+ 01 Pedri *KO* ante el City: otra baja en el Barça
+    foto: Pedri/Pedri - Selección de España - 1.jpg
+    ok
+ 02 *Mourinho* sobre Endrick: "nadie me ha pedido salir"
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: escudo Selección de Brasil
+    ok
+ 03 *Turpin* arbitra el Barça-City: mal recuerdo
+[ WARN:0@28.043] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@28.160] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Clément Turpin - Geral - 1.jpg
+    foto: Clément Turpin/Clément Turpin - Geral - 1.jpg
+    ok
+ 04 *Pochettino* gana por fin con el United
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ 05 *Gavi* rompe 609 días sin marcar y Raphinha llega a 100
+    foto: Raphinha/Raphinha - Geral - 1.jpg
+    ok
+ 06 *Sergio Ramos* a Peñarol: "va a ser jugador del club"
+    ! Sergio Ramos não está no Wikidata
+    banco + escudo Club Atlético Peñarol
+    foto: escudo Peñarol
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-26/painel.html

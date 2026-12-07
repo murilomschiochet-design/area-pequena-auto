@@ -9,8 +9,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-221.jpg",
      "nota": 5.75,
-     "ultimo_uso": "2026-11-12 12:00",
-     "usos": 2,
+     "ultimo_uso": "2026-12-07 05:11",
+     "usos": 3,
      "adicionada": "2026-11-12 11:53"
     },
     {
@@ -274,8 +274,8 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-12-01 05:12",
-     "usos": 3,
+     "ultimo_uso": "2026-12-07 05:14",
+     "usos": 4,
      "adicionada": "2026-11-12 12:03"
     }
    ],
@@ -1273,8 +1273,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-12-06 05:16",
-     "usos": 19,
+     "ultimo_uso": "2026-12-07 05:14",
+     "usos": 20,
      "adicionada": "2026-11-12 17:30"
     }
    ],
@@ -13538,6 +13538,28 @@
      "logo": null
     }
    ]
+  },
+  "Clément Turpin": {
+   "fotos": [
+    {
+     "arquivo": "Clément Turpin/Clément Turpin - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Rolandhino1 / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_6.jpg",
+     "nota": 3.77,
+     "ultimo_uso": "2026-12-07 05:14",
+     "usos": 1,
+     "adicionada": "2026-12-07 05:12"
+    }
+   ],
+   "abastecido": "2026-12-07 05:14",
+   "wikidata": "Q1103944",
+   "times": []
+  },
+  "Sergio Ramos": {
+   "fotos": [],
+   "abastecido": "2026-12-07 05:14"
   }
  },
  "escudos": {
@@ -13594,6 +13616,11 @@
   "Grêmio Foot-Ball Porto Alegrense": {
    "arquivo": "escudos/Grêmio Foot-Ball Porto Alegrense.jpg",
    "logo": "Gremio logo.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Club Atlético Peñarol": {
+   "arquivo": "escudos/Club Atlético Peñarol.jpg",
+   "logo": "Escudo del Club Atlético Peñarol.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
