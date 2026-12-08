@@ -63,6 +63,30 @@ def esperar(tok, cid, limite=600):
     raise RuntimeError(f"container {cid} não ficou pronto")
 
 
+def checar_urls(urls, limite=180):
+    """Espera as imagens estarem no ar no endereço público (o deploy do Worker pode demorar a propagar)."""
+    fim = time.time() + limite
+    for u in urls:
+        while True:
+            try:
+                with urllib.request.urlopen(urllib.request.Request(f"{u}?v={int(time.time())}", headers=UA), timeout=30) as r:
+                    if r.status == 200 and r.headers.get("Content-Type", "").startswith("image/"):
+                        break
+            except Exception:
+                pass
+            if time.time() > fim:
+                raise RuntimeError(f"imagem fora do ar: {u}")
+            time.sleep(10)
+
+
+def registrar_erro(iid, msg):
+    """Guarda o erro em erros.json (não em publicados.json, senão a notícia contaria como publicada)."""
+    arq = os.path.join(BASE, "erros.json")
+    err = json.load(open(arq, encoding="utf-8")) if os.path.exists(arq) else {}
+    err.setdefault(iid, []).append({"quando": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "erro": msg[:600]})
+    json.dump(err, open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def publicar_container(tok, uid, cid):
     esperar(tok, cid)
     return api("POST", f"{uid}/media_publish", tok, creation_id=cid)["id"]
@@ -92,6 +116,7 @@ def main():
     legenda = item.get("legenda", "").strip()[:2200]
 
     if formato == "post" and not r.get("feed"):
+        checar_urls([f"{midia}/{f}" for f in ("post.jpg", "post2.jpg", "cta.jpg") if os.path.exists(os.path.join(pasta, f))])
         filhos = [api("POST", f"{uid}/media", tok, image_url=f"{midia}/{f}", is_carousel_item="true")["id"] for f in ("post.jpg", "post2.jpg", "cta.jpg") if os.path.exists(os.path.join(pasta, f))]
         for f in filhos:
             esperar(tok, f, 300)
@@ -99,6 +124,7 @@ def main():
         r["feed"] = publicar_container(tok, uid, c)
         print(" post publicado:", r["feed"])
     if formato == "reel" and not r.get("feed"):
+        checar_urls([f"{midia}/capa.jpg"])
         c = subir_reel(tok, uid, os.path.join(pasta, "reel.mp4"), legenda, f"{midia}/capa.jpg")
         r["feed"] = publicar_container(tok, uid, c)
         print(" reel publicado:", r["feed"])
@@ -106,6 +132,7 @@ def main():
         r["formato"] = formato
     json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not r.get("story"):
+        checar_urls([f"{midia}/story.jpg"])
         c = api("POST", f"{uid}/media", tok, media_type="STORIES", image_url=f"{midia}/story.jpg")["id"]
         r["story"] = publicar_container(tok, uid, c)
         print(" story publicado:", r["story"])
@@ -114,4 +141,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:
+        registrar_erro(sys.argv[1], f"{type(e).__name__}: {e}")
+        raise
