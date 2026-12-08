@@ -1,0 +1,29 @@
+
+== dia-27: 6 shorts
+ 01 Planeaban *secuestrar* a Mbappé
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 3.jpg
+    ok
+ 02 *Rodri* responde a Mourinho: "Estamos en diciembre"
+    ! Rodri (futbolista) não está no Wikidata
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Obres del Camp Nou - 20240722 152004.jpg
+    ok
+ 03 Los datos que *indignan* al Madrid
+[ WARN:0@42.982] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@43.113] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Aurélien Tchouaméni - Selección de Francia - 1.jpg
+    banco + Aurélien Tchouaméni - Selección de Francia - 2.jpg
+    banco + Aurélien Tchouaméni - Selección de Francia - 3.jpg
+    foto: Aurélien Tchouaméni/Aurélien Tchouaméni - Selección de Francia - 1.jpg
+    ok
+ 04 Atlético *5-6* Betis: "No puede pasar"
+    banco + Koke - Atlético de Madrid - 1.jpg
+    foto: Koke/Koke - Atlético de Madrid - 1.jpg
+    ok
+ 05 Mbappé, *duda* para el Arsenal
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 1.jpg
+    ok
+ 06 Flick a sus jugadores: *"sean honestos"*
+    foto: Hansi Flick/Hansi Flick - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-27/painel.html
