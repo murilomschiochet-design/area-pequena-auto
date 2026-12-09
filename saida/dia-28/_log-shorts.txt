@@ -1,0 +1,28 @@
+
+== dia-28: 6 shorts
+ 01 Arteta se *niega* a hablar de Vinícius
+    foto: Mikel Arteta/Mikel Arteta - Arsenal Fútbol Club - 2.jpg
+    ok
+ 02 Mbappé *viaja* a Londres pese a sus molestias
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 2.jpg
+    ok
+ 03 Pedri, *KO* para el City: baja hasta el 19
+    foto: Pedri/Pedri - Selección de España - 2.jpg
+    ok
+ 04 Soriano: "Por supuesto que *no* estoy preocupado"
+    ! Ferran Soriano não está no Wikidata
+    ! sem escudo para Manchester City Football Club
+    foto: File:Etihad Stadium.jpg
+    ok
+ 05 Messi duda de su *futuro*: "año a año"
+    foto: Lionel Messi/Lionel Messi - Geral - 2.jpg
+    ok
+ 06 Gvardiol, el *central* que quiere el Barça
+[ WARN:0@45.397] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@45.482] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Joško Gvardiol - Selección de Croacia - 1.jpg
+    banco + Joško Gvardiol - Selección de Croacia - 2.jpg
+    banco + Joško Gvardiol - Manchester City Football Club - 1.jpg
+    foto: Joško Gvardiol/Joško Gvardiol - Manchester City Football Club - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-28/painel.html

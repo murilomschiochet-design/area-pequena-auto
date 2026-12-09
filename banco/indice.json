@@ -20,8 +20,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Pedri_Jules_Kounde_Aurelien_Tchouameni_France_v_Spain_7.24.26-234.jpg",
      "nota": 4.97,
-     "ultimo_uso": "2026-11-12 12:00",
-     "usos": 2,
+     "ultimo_uso": "2026-12-09 05:11",
+     "usos": 3,
      "adicionada": "2026-11-12 11:53"
     },
     {
@@ -1027,8 +1027,8 @@
      "credito": "Эдгар Брещанов / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_and_Luka_Modri%C4%87_receive_the_award_for_the_best_young_player_and_best_player_in_the_2018_World_Cup_respectively.jpg",
      "nota": 4.96,
-     "ultimo_uso": "2026-12-01 05:12",
-     "usos": 2,
+     "ultimo_uso": "2026-12-09 05:11",
+     "usos": 3,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -2046,8 +2046,8 @@
      "credito": "Andy Witchger / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2025.jpg",
      "nota": 5.09,
-     "ultimo_uso": "2026-11-27 08:40",
-     "usos": 4,
+     "ultimo_uso": "2026-12-09 05:12",
+     "usos": 5,
      "adicionada": "2026-11-14 07:22"
     }
    ],
@@ -8239,8 +8239,8 @@
      "credito": "Ronnie Macdonald from Chelmsford, United Kingdom / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_Ronnie_Macdonald_-_Mikel_Arteta.jpg",
      "nota": 4.45,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-09 05:11",
+     "usos": 1,
      "adicionada": "2026-12-03 05:13"
     }
    ],
@@ -13774,6 +13774,83 @@
      "selecao": true,
      "base": true,
      "logo": "Spanish Olympic Committee logo.svg"
+    }
+   ]
+  },
+  "Ferran Soriano": {
+   "fotos": [],
+   "abastecido": "2026-12-09 05:11"
+  },
+  "Joško Gvardiol": {
+   "fotos": [
+    {
+     "arquivo": "Joško Gvardiol/Joško Gvardiol - Selección de Croacia - 1.jpg",
+     "contexto": "Selección de Croacia",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Nelson_Semedo_Croatia_v_Portugal_2_July_2026-260.jpg",
+     "nota": 5.25,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-09 05:12"
+    },
+    {
+     "arquivo": "Joško Gvardiol/Joško Gvardiol - Selección de Croacia - 2.jpg",
+     "contexto": "Selección de Croacia",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg",
+     "nota": 6.96,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-09 05:12"
+    },
+    {
+     "arquivo": "Joško Gvardiol/Joško Gvardiol - Manchester City Football Club - 1.jpg",
+     "contexto": "Manchester City Football Club",
+     "tipo": "clube",
+     "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2611_(Jo%C5%A1ko_Gvardiol).jpg",
+     "nota": 5.48,
+     "ultimo_uso": "2026-12-09 05:16",
+     "usos": 1,
+     "adicionada": "2026-12-09 05:12"
+    }
+   ],
+   "abastecido": "2026-12-09 05:16",
+   "wikidata": "Q73400656",
+   "times": [
+    {
+     "id": "Q134479",
+     "nome": "Selección de Croacia",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q172803",
+     "nome": "GNK Dinamo Zagreb",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo GNK Dinamo Zagreb (2019).svg"
+    },
+    {
+     "id": "Q702455",
+     "nome": "RB Leipzig",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png"
     }
    ]
   }
