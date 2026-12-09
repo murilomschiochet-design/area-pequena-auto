@@ -65,6 +65,8 @@ def main():
     jpg(os.path.join(pasta, "story.png"), os.path.join(pasta, "story.jpg"))
 
     formato = item.get("formato", "story")
+    if formato == "post" and item.get("fatos"):   # 09/12: sem carrossel (flopa); vira reel com as mesmas fotos
+        formato = "reel"
     fotos = baixar_fotos(item, pasta) if formato in ("post", "reel", "reel_texto") else []
     if formato in ("post", "reel") and not fotos:
         print("sem foto livre: fica só o story")
