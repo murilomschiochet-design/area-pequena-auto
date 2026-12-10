@@ -1,0 +1,21 @@
+
+== dia-29: 6 shorts
+ 01 Courtois: "En España no pasa eso"
+    foto: Thibaut Courtois/Thibaut Courtois - Chelsea Football Club - 1.jpg
+    ok
+ 02 Mourinho: "Vosotros sabéis *por qué*"
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 1.jpg
+    ok
+ 03 Mbappé: "Quieren *hacerte daño*"
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 3.jpg
+    ok
+ 04 Bellingham se *venga* de Rice y el Arsenal
+    foto: Jude Bellingham/Jude Bellingham - Geral - 3.jpg
+    ok
+ 05 Bernardo Silva responde: "*I won six*"
+    foto: Bernardo Silva/Bernardo Silva - Selección de Portugal - 1.jpg
+    ok
+ 06 Vinícius *calienta* pero no juega
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 2.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-29/painel.html
