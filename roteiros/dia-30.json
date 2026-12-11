@@ -1,0 +1,144 @@
+{
+  "data": "2026-12-11",
+  "fonte": "MARCA, AS, Mundo Deportivo, https://www.youtube.com/watch?v=IdqyFtW1-h8",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "Barça · Real Madrid",
+      "titulo": "Laporta al Madrid: *\"Si buscan gatos\"*",
+      "texto": "**Joan Laporta** respondió al **Real Madrid** en la comida de Navidad del **Barcelona** con la prensa. Acusó al Madrid de buscar \"excusas\" y de difamar para ocultar sus problemas. Sobre el caso **Negreira**, dijo: \"Si ellos buscan gatos, vale, pero son inaceptables\". Y cerró: \"El ataque y la difamación es la manera que tienen de explicarse, pero allá ellos\".",
+      "foto_busca": [
+        "Joan Laporta",
+        "#FC Barcelona",
+        "~Spotify Camp Nou"
+      ],
+      "titulo_yt": "LAPORTA responde al Madrid: \"Si buscan gatos, allá ellos\" 🔥",
+      "descricao": "Laporta acusó al Real Madrid de buscar excusas y difamar para ocultar sus problemas, en la comida navideña del Barça con la prensa. ¿Quién tiene razón? Fuente: AS y Cracks",
+      "fonte": "https://as.com/futbol/primera/laporta-si-buscan-gatos-alla-ellos-f202612-n/",
+      "hashtags": [
+        "#Laporta",
+        "#Barça",
+        "#RealMadrid",
+        "#futbol",
+        "#noticiasdefutbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "LaLiga · Árbitros",
+      "titulo": "El *Athletic* planta cara a Real Madrid TV",
+      "texto": "El **Athletic** contraatacó los vídeos de **Real Madrid TV** que critican jornada tras jornada a los árbitros. Su comunicado dice: \"La grandeza de un club no solo se mide por sus títulos, sino también por el respeto a la competición y a sus adversarios\". El sindicato **AESAF** respondió: \"Agradecemos que se rompa el silencio\" ante la \"campaña de desprestigio\" contra los colegiados.",
+      "foto_busca": [
+        "#Athletic Club",
+        "#Real Madrid CF",
+        "~Estadio San Mamés"
+      ],
+      "titulo_yt": "El ATHLETIC estalla contra Real Madrid TV: \"La grandeza de un club...\" 😳",
+      "descricao": "El Athletic respondió a los vídeos de Real Madrid TV contra los árbitros y el sindicato AESAF agradeció que rompa el silencio. ¿Hay campaña contra los árbitros? Fuente: AS",
+      "fonte": "https://as.com/futbol/primera/los-arbitros-agradecen-que-el-athletic-rompa-el-silencio-la-campana-tiene-que-frenarse-f202612-n/",
+      "hashtags": [
+        "#Athletic",
+        "#RealMadridTV",
+        "#Árbitros",
+        "#LaLiga",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "Mercado · Real Madrid",
+      "titulo": "*Vinicius* al PSG: la opción que suena",
+      "texto": "Según **Cope**, **Florentino Pérez** vendería a **Vinícius** si llega una oferta en enero. Mundo Deportivo cuenta que **Paco González** insiste en que, si alguien paga **130 millones**, se lo lleva. El diario recuerda que **PSG** ha perdido a **Doué** y **Kvaratskhelia** toda la temporada y que **Luis Enrique** juega a la carrera. Mundo Deportivo recuerda que con **Mourinho** el Madrid ganó todos los partidos sin él.",
+      "foto_busca": [
+        "Vinícius Júnior",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "VINICIUS en venta: Cope dice que el Madrid lo vende en enero por 130 millones 🔥",
+      "descricao": "Cope asegura que el Madrid vendería a Vinicius en enero y Mundo Deportivo apunta al PSG como destino. ¿Debería irse? Fuente: Mundo Deportivo y Cracks",
+      "fonte": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261625/vinicius-psg-anillo-dedo.html",
+      "hashtags": [
+        "#Vinicius",
+        "#RealMadrid",
+        "#PSG",
+        "#fichajes",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Champions · Real Madrid",
+      "titulo": "*Mbappé* va por el récord de Cristiano",
+      "texto": "**Kylian Mbappé** marcó en las seis primeras jornadas de la Champions, algo que solo habían logrado **Cristiano Ronaldo** y **Haller**. Su gol en el **Emirates** llegó a los **87 segundos**, el más rápido de un visitante allí. Ya suma **ocho goles** y apunta a los **17 de Cristiano** de 2013-14. **Mourinho** dijo que dejó a Konsa como si fuera \"lento\".",
+      "foto_busca": [
+        "Kylian Mbappé",
+        "#Real Madrid CF",
+        "~Emirates Stadium"
+      ],
+      "titulo_yt": "MBAPPÉ ya tiene 8 goles en Champions y va a por el récord de Cristiano 🔥",
+      "descricao": "Mbappé marcó en las seis jornadas de Champions y persigue los 17 goles de Cristiano Ronaldo. ¿Lo alcanzará? Fuente: AS",
+      "fonte": "https://as.com/futbol/champions/terrorifico-mbappe-f202612-n/",
+      "hashtags": [
+        "#Mbappé",
+        "#RealMadrid",
+        "#Champions",
+        "#CristianoRonaldo",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Bundesliga · Bayern",
+      "titulo": "*Olise* ausente y alarmas en el Bayern",
+      "texto": "**Michael Olise** no entrenó con el **Bayern** tras la derrota por **3-5** ante el **Slavia Praga**, y tampoco fue al acto de entrega de coches. Mundo Deportivo dice que no parece grave: molestias en el pie izquierdo. Pero cuenta que sus reacciones ante errores de compañeros crearon malestar en el vestuario y que llegó tarde a varias reuniones. El Bayern es 18º en la Champions.",
+      "foto_busca": [
+        "Michael Olise",
+        "#Bayern de Múnich",
+        "~Allianz Arena"
+      ],
+      "titulo_yt": "OLISE enciende las alarmas en el Bayern: malestar en el vestuario tras el 3-5 😳",
+      "descricao": "Olise faltó al entrenamiento del Bayern tras la derrota ante el Slavia Praga y hay malestar en el vestuario por sus reacciones y retrasos. ¿Qué opinan? Fuente: Mundo Deportivo y Cracks",
+      "fonte": "https://www.mundodeportivo.com/futbol/bundesliga/20261210/1004261640/olise-ausente-enciende-alarmas.html",
+      "hashtags": [
+        "#Olise",
+        "#Bayern",
+        "#Kompany",
+        "#Champions",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "Europa League · Celta",
+      "titulo": "El árbitro *deja al Celta* en coma",
+      "texto": "El **Celta** empató en **Marsella** tras un penalti que **AS** califica de \"insostenible\": \"no llega ni a penaltito\". Con 0-0, **Borja Iglesias** había fallado otro penalti, tras derribo a **Pablo Durán**. Luego **Hugo Álvarez** adelantó al Celta, pero esa pena máxima permitió al Marsella igualar. El Celta suma solo **4 puntos** en seis partidos de la Europa League.",
+      "foto_busca": [
+        "Borja Iglesias",
+        "#Celta de Vigo",
+        "~Stade Vélodrome"
+      ],
+      "titulo_yt": "El ÁRBITRO deja al Celta en coma: penalti \"insostenible\" en Marsella 😡",
+      "descricao": "El Celta empató en Marsella tras un penalti muy discutido y sigue complicado en la Europa League. ¿Fue penalti? Fuente: AS",
+      "fonte": "https://as.com/futbol/uefa/el-arbitro-deja-al-celta-en-coma-f202612-n/",
+      "hashtags": [
+        "#Celta",
+        "#EuropaLeague",
+        "#Marsella",
+        "#Árbitro",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    }
+  ]
+}
