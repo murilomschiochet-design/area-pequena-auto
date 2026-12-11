@@ -1,0 +1,32 @@
+
+== dia-30: 6 shorts
+ 01 Laporta al Madrid: *"Si buscan gatos"*
+[ WARN:0@1.819] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@1.936] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Joan Laporta - Fútbol Club Barcelona - 1.jpg
+    banco + Joan Laporta - Fútbol Club Barcelona - 2.jpg
+    banco + Joan Laporta - Geral - 1.jpg
+    banco + Joan Laporta - Geral - 2.jpg
+    banco + Joan Laporta - Geral - 3.jpg
+    foto: Joan Laporta/Joan Laporta - Fútbol Club Barcelona - 1.jpg
+    ok
+ 02 El *Athletic* planta cara a Real Madrid TV
+    ! sem escudo para Athletic Club
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: File:Estadio de San Mames 1953.jpg
+    ok
+ 03 *Vinicius* al PSG: la opción que suena
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 1.jpg
+    ok
+ 04 *Mbappé* va por el récord de Cristiano
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 1.jpg
+    ok
+ 05 *Olise* ausente y alarmas en el Bayern
+    foto: Michael Olise/Michael Olise - Selección de Francia - 3.jpg
+    ok
+ 06 El árbitro *deja al Celta* en coma
+    ! sem escudo para Selección de España de quidditch
+    banco + escudo Real Club Celta de Vigo
+    foto: escudo Celta de Vigo
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-30/painel.html

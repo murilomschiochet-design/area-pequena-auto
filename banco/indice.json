@@ -1016,8 +1016,8 @@
      "credito": "Zo Yout / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_x_Maxime_Tabart.jpg",
      "nota": 5.81,
-     "ultimo_uso": "2026-12-08 05:16",
-     "usos": 3,
+     "ultimo_uso": "2026-12-11 05:14",
+     "usos": 4,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -2258,8 +2258,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
      "nota": 6.82,
-     "ultimo_uso": "2026-11-28 05:35",
-     "usos": 8,
+     "ultimo_uso": "2026-12-11 05:14",
+     "usos": 9,
      "adicionada": "2026-11-14 07:25"
     },
     {
@@ -5370,8 +5370,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Morocco_9_July_2026-142.jpg",
      "nota": 4.58,
-     "ultimo_uso": "2026-11-22 07:27",
-     "usos": 1,
+     "ultimo_uso": "2026-12-11 05:14",
+     "usos": 2,
      "adicionada": "2026-11-18 08:10"
     }
    ],
@@ -10484,8 +10484,64 @@
    ]
   },
   "Joan Laporta": {
-   "fotos": [],
-   "abastecido": null,
+   "fotos": [
+    {
+     "arquivo": "Joan Laporta/Joan Laporta - Fútbol Club Barcelona - 1.jpg",
+     "contexto": "Fútbol Club Barcelona",
+     "tipo": "clube",
+     "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
+     "origem": "https://commons.wikimedia.org/wiki/File:El_conseller_d%27Empresa_i_Treball_de_la_Generalitat_de_Catalunya,_Roger_Torrent_i_Rami%C3%B3,_i_el_president_del_FC_Barcelona,_Joan_Laporta_i_Estruch,_en_l%27acte_de_signatura._(24-07-2024).jpg",
+     "nota": 6.12,
+     "ultimo_uso": "2026-12-11 05:12",
+     "usos": 1,
+     "adicionada": "2026-12-11 05:12"
+    },
+    {
+     "arquivo": "Joan Laporta/Joan Laporta - Fútbol Club Barcelona - 2.jpg",
+     "contexto": "Fútbol Club Barcelona",
+     "tipo": "clube",
+     "credito": "Generalitat de Catalunya / Wikimedia Commons, Attribution",
+     "origem": "https://commons.wikimedia.org/wiki/File:Conseller_d%27empresa_i_treball_amb_Joan_Laporta.jpg",
+     "nota": 5.68,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-11 05:12"
+    },
+    {
+     "arquivo": "Joan Laporta/Joan Laporta - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Mutari / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Joan_Laporta_-_002.jpg",
+     "nota": 5.69,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-11 05:12"
+    },
+    {
+     "arquivo": "Joan Laporta/Joan Laporta - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Mutari / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Joan_Laporta_-_001.jpg",
+     "nota": 5.91,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-11 05:12"
+    },
+    {
+     "arquivo": "Joan Laporta/Joan Laporta - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Press Service of the President of the Republic of  / Wikimedia Commons, CC BY 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Joan_Laporta.jpg",
+     "nota": 4.81,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-11 05:12"
+    }
+   ],
+   "abastecido": "2026-12-11 05:12",
    "wikidata": "Q311611",
    "times": [
     {
@@ -10494,7 +10550,7 @@
      "atual": true,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     }
    ]
   },
@@ -13853,6 +13909,101 @@
      "logo": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png"
     }
    ]
+  },
+  "Borja Iglesias": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q18719485",
+   "times": [
+    {
+     "id": "Q42267",
+     "nome": "Selección de España",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8749",
+     "nome": "Real Club Celta de Vigo",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo RC Celta de Vigo.svg"
+    },
+    {
+     "id": "Q3321644",
+     "nome": "Villarreal Club de Fútbol \"C\"",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8780",
+     "nome": "Real Club Deportivo Espanyol de Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10333",
+     "nome": "Valencia Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q48845901",
+     "nome": "Club Deportivo Roda",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q12297",
+     "nome": "Villarreal Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10308",
+     "nome": "Real Zaragoza",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8723",
+     "nome": "Real Betis Balompié",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q104761",
+     "nome": "Bayer 04 Leverkusen",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo TSV Bayer 04 Leverkusen.svg"
+    },
+    {
+     "id": "Q2311865",
+     "nome": "Real Club Celta de Vigo \"B\"",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {
@@ -13914,6 +14065,11 @@
   "Club Atlético Peñarol": {
    "arquivo": "escudos/Club Atlético Peñarol.jpg",
    "logo": "Escudo del Club Atlético Peñarol.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Real Club Celta de Vigo": {
+   "arquivo": "escudos/Real Club Celta de Vigo.jpg",
+   "logo": "Escudo RC Celta de Vigo.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
