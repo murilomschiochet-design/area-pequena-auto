@@ -2269,8 +2269,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
      "nota": 5.4,
-     "ultimo_uso": "2026-12-10 05:13",
-     "usos": 8,
+     "ultimo_uso": "2026-12-12 05:12",
+     "usos": 9,
      "adicionada": "2026-11-14 07:25"
     }
    ],
@@ -3390,8 +3390,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(2).jpg",
      "nota": 6.85,
-     "ultimo_uso": "2026-12-02 05:11",
-     "usos": 9,
+     "ultimo_uso": "2026-12-12 05:12",
+     "usos": 10,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -12577,8 +12577,8 @@
      "credito": "Oscar0123 / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024.jpg",
      "nota": 4.3,
-     "ultimo_uso": "2026-11-30 05:13",
-     "usos": 1,
+     "ultimo_uso": "2026-12-12 05:13",
+     "usos": 2,
      "adicionada": "2026-11-30 05:13"
     },
     {
@@ -14004,6 +14004,256 @@
      "logo": null
     }
    ]
+  },
+  "Rodri (futbolista, 1996)": {
+   "fotos": [],
+   "abastecido": "2026-12-12 05:12"
+  },
+  "Gavi (futbolista)": {
+   "fotos": [],
+   "abastecido": "2026-12-12 05:12"
+  },
+  "Cole Palmer": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q99760796",
+   "times": [
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q47762",
+     "nome": "Selección de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Arms of The Football Association (include star).svg"
+    },
+    {
+     "id": "Q4201740",
+     "nome": "Selección sub-16 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2752922",
+     "nome": "Selección sub-17 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1049171",
+     "nome": "Selección sub-18 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q204238",
+     "nome": "Selección sub-21 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Morgan Rogers": {
+   "fotos": [
+    {
+     "arquivo": "Morgan Rogers/Morgan Rogers - Selección de Inglaterra - 1.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Panama_27_June_26-106.jpg",
+     "nota": 5.18,
+     "ultimo_uso": "2026-12-12 05:14",
+     "usos": 1,
+     "adicionada": "2026-12-12 05:14"
+    },
+    {
+     "arquivo": "Morgan Rogers/Morgan Rogers - Selección de Inglaterra - 2.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Panama_27_June_26-110.jpg",
+     "nota": 5.44,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-12 05:14"
+    },
+    {
+     "arquivo": "Morgan Rogers/Morgan Rogers - Selección de Inglaterra - 3.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Ghana_23_June_2026-034.jpg",
+     "nota": 5.96,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-12 05:14"
+    }
+   ],
+   "abastecido": "2026-12-12 05:14",
+   "wikidata": "Q61598452",
+   "times": [
+    {
+     "id": "Q47762",
+     "nome": "Selección de Inglaterra",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": "Arms of The Football Association (include star).svg"
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18744",
+     "nome": "West Bromwich Albion Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18519",
+     "nome": "Lincoln City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19568",
+     "nome": "AFC Bournemouth",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19449",
+     "nome": "Blackpool Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18661",
+     "nome": "Middlesbrough Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Middlesbrough Walk (27470064759).jpg"
+    },
+    {
+     "id": "Q18711",
+     "nome": "Aston Villa Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q105089962",
+     "nome": "England national under-15 association football team",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q4201740",
+     "nome": "Selección sub-16 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2752922",
+     "nome": "Selección sub-17 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1049171",
+     "nome": "Selección sub-18 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1049176",
+     "nome": "Selección sub-20 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q204238",
+     "nome": "Selección sub-21 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Manchester City F.C.": {
+   "fotos": [
+    {
+     "arquivo": "Manchester City F.C./Manchester City F.C. - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Ank kumar / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_Manchester_City_Football_Club_(Ank_Kumar,_Infosys)_10.jpg",
+     "nota": 2.07,
+     "ultimo_uso": "2026-12-12 05:17",
+     "usos": 1,
+     "adicionada": "2026-12-12 05:17"
+    }
+   ],
+   "abastecido": "2026-12-12 05:17",
+   "wikidata": "Q50602",
+   "times": []
   }
  },
  "escudos": {

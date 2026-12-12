@@ -1,0 +1,29 @@
+
+== dia-31: 6 shorts
+ 01 Mourinho: *"La Liga se ha ido"* antes de empezar
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 2.jpg
+    ok
+ 02 Mou sobre Vini: *"Soy un admirador"*, aunque no esté feliz
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 2.jpg
+    ok
+ 03 Rodri y Gavi hablan del *pleito* con Paredes y Molina
+    ! Rodri (futbolista, 1996) não está no Wikidata
+    ! Gavi (futbolista) não está no Wikidata
+    foto: File:Estadio Kensington Oval, sede de la final del Mundial de Crícket 2007 (Bridgetown).jpg
+    ok
+ 04 Maresca responde a Nasri: *"Cinco son demasiados"*
+    foto: Enzo Maresca/Enzo Maresca - Chelsea Football Club - 1.jpg
+    ok
+ 05 Palmer y Rogers, *echados* de un hotel a las 5 AM
+[ WARN:0@59.138] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@59.227] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Morgan Rogers - Selección de Inglaterra - 1.jpg
+    banco + Morgan Rogers - Selección de Inglaterra - 2.jpg
+    banco + Morgan Rogers - Selección de Inglaterra - 3.jpg
+    foto: Morgan Rogers/Morgan Rogers - Selección de Inglaterra - 1.jpg
+    ok
+ 06 Nueva *investigación* golpea al Manchester City
+    banco + Manchester City F.C. - Geral - 1.jpg
+    foto: Manchester City F.C./Manchester City F.C. - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-31/painel.html
