@@ -350,7 +350,7 @@
   },
   "Alejandro Balde": {
    "fotos": [],
-   "abastecido": "2026-11-12 12:05",
+   "abastecido": null,
    "wikidata": "Q105681392",
    "times": [
     {
@@ -359,7 +359,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q8780",
@@ -1871,8 +1871,8 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
      "nota": 6.0,
-     "ultimo_uso": "2026-12-05 05:14",
-     "usos": 7,
+     "ultimo_uso": "2026-12-13 05:11",
+     "usos": 8,
      "adicionada": "2026-11-14 07:13"
     }
    ],
@@ -4195,8 +4195,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Enzo_Fernandez_Argentina_v_Egypt_7_July_2026-296.jpg",
      "nota": 4.92,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-13 05:12",
+     "usos": 1,
      "adicionada": "2026-11-15 08:00"
     }
    ],
@@ -10811,7 +10811,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q2308235",
@@ -14254,6 +14254,204 @@
    "abastecido": "2026-12-12 05:17",
    "wikidata": "Q50602",
    "times": []
+  },
+  "Arne Slot": {
+   "fotos": [
+    {
+     "arquivo": "Arne Slot/Arne Slot - Liverpool Fútbol Club - 1.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "JoeSchilp / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Liverpool_Manager_Arne_Slot.jpg",
+     "nota": 5.67,
+     "ultimo_uso": "2026-12-13 05:12",
+     "usos": 1,
+     "adicionada": "2026-12-13 05:12"
+    },
+    {
+     "arquivo": "Arne Slot/Arne Slot - Liverpool Fútbol Club - 2.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "JoeSchilp / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Liverpool_Manager_Arne_Slot_(cropped).jpg",
+     "nota": 5.81,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-13 05:12"
+    },
+    {
+     "arquivo": "Arne Slot/Arne Slot - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Carlo Bruil Fotografie / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Arne_Slot_in_2024.jpg",
+     "nota": 6.83,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-13 05:12"
+    },
+    {
+     "arquivo": "Arne Slot/Arne Slot - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Carlo Bruil Fotografie / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Arne_Slot.jpg",
+     "nota": 5.84,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-13 05:12"
+    },
+    {
+     "arquivo": "Arne Slot/Arne Slot - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Carlo Bruil Fotografie / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53678892526.jpg",
+     "nota": 6.56,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-13 05:12"
+    }
+   ],
+   "abastecido": "2026-12-13 05:12",
+   "wikidata": "Q1029223",
+   "times": [
+    {
+     "id": "Q209895",
+     "nome": "Sparta Rotterdam",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q269151",
+     "nome": "PEC Zwolle",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "PEC Zwolle logo.svg"
+    },
+    {
+     "id": "Q332642",
+     "nome": "NAC Breda",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo NAC Breda.svg"
+    },
+    {
+     "id": "Q191264",
+     "nome": "AZ Alkmaar",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "AZ Alkmaar.svg"
+    },
+    {
+     "id": "Q134241",
+     "nome": "Feyenoord Rotterdam",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1130849",
+     "nome": "Liverpool Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Liverpool FC (2024).png"
+    },
+    {
+     "id": "Q514714",
+     "nome": "Selección sub-19 de los Países Bajos",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Andrei Rațiu": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q63226171",
+   "times": [
+    {
+     "id": "Q168397",
+     "nome": "Selección de Rumania",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10300",
+     "nome": "Rayo Vallecano",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q12297",
+     "nome": "Villarreal Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q3321644",
+     "nome": "Villarreal Club de Fútbol \"C\"",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q24904",
+     "nome": "ADO Den Haag",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo of ADO Den Haag on a poster (17058468161).jpg"
+    },
+    {
+     "id": "Q11971",
+     "nome": "Sociedad Deportiva Huesca",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1094113",
+     "nome": "Villarreal Club de Fútbol \"B\"",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2175909",
+     "nome": "Selección sub-21 de Rumania",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q7362517",
+     "nome": "Selección sub-23 de Rumania",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {

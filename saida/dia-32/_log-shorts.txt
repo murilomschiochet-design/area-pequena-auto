@@ -1,0 +1,33 @@
+
+== dia-32: 6 shorts
+ 01 Cristiano a su gran enemigo: *"Mírame a los ojos"*
+    foto: Cristiano Ronaldo/Cristiano Ronaldo - Geral - 1.jpg
+    ok
+ 02 Slot admite: *"Cometimos un error"* con Luis Díaz
+[ WARN:0@13.755] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@13.905] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Arne Slot - Liverpool Fútbol Club - 1.jpg
+    banco + Arne Slot - Liverpool Fútbol Club - 2.jpg
+    banco + Arne Slot - Geral - 1.jpg
+    banco + Arne Slot - Geral - 2.jpg
+    banco + Arne Slot - Geral - 3.jpg
+    foto: Arne Slot/Arne Slot - Liverpool Fútbol Club - 1.jpg
+    ok
+ 03 Enzo sobre Maresca: *"Un entrenador que te quiera"*
+    foto: Enzo Fernández/Enzo Fernández - Selección de Argentina - 3.jpg
+    ok
+ 04 Ratiu contra el árbitro: *"La roja es muy barata"*
+    ! sem escudo para Rayo Vallecano
+    ! sem escudo para Selección de Rumania
+    ! sem escudo para Rayo Vallecano
+    foto: File:Estadio de vallecas.jpg
+    ok
+ 05 Gabriel Jesus: *"No es que yo sea malo"*
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Estadio La Rosaleda at dusk 2 (Málaga, Mar 2026).jpg
+    ok
+ 06 *Balde* podría dejar el Barça en enero
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Camp Nou at Night - april 2022.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-32/painel.html
