@@ -158,12 +158,12 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-059.jpg",
      "nota": 5.26,
-     "ultimo_uso": "2026-12-03 05:12",
-     "usos": 8,
+     "ultimo_uso": "2026-12-15 05:13",
+     "usos": 9,
      "adicionada": "2026-11-12 12:01"
     }
    ],
-   "abastecido": "2026-11-12 12:01",
+   "abastecido": "2026-12-15 05:13",
    "wikidata": "Q113704154",
    "times": [
     {
@@ -180,7 +180,7 @@
      "atual": true,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q10467",
@@ -1027,8 +1027,8 @@
      "credito": "Эдгар Брещанов / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_and_Luka_Modri%C4%87_receive_the_award_for_the_best_young_player_and_best_player_in_the_2018_World_Cup_respectively.jpg",
      "nota": 4.96,
-     "ultimo_uso": "2026-12-09 05:11",
-     "usos": 3,
+     "ultimo_uso": "2026-12-15 05:12",
+     "usos": 4,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -1043,7 +1043,7 @@
      "adicionada": "2026-11-12 17:23"
     }
    ],
-   "abastecido": "2026-11-12 17:23",
+   "abastecido": "2026-12-15 05:12",
    "wikidata": "Q21621995",
    "times": [
     {
@@ -3404,9 +3404,31 @@
      "ultimo_uso": "2026-12-03 05:12",
      "usos": 9,
      "adicionada": "2026-11-14 08:14"
+    },
+    {
+     "arquivo": "José Mourinho/José Mourinho - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Светлана Бекетова / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_17.jpg",
+     "nota": 6.11,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-15 05:11"
+    },
+    {
+     "arquivo": "José Mourinho/José Mourinho - Tottenham Hotspur Football Club - 1.jpg",
+     "contexto": "Tottenham Hotspur Football Club",
+     "tipo": "clube",
+     "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_2020_(cropped).jpg",
+     "nota": 5.97,
+     "ultimo_uso": "2026-12-15 05:12",
+     "usos": 1,
+     "adicionada": "2026-12-15 05:12"
     }
    ],
-   "abastecido": "2026-11-14 08:15",
+   "abastecido": "2026-12-15 05:12",
    "wikidata": "Q79983",
    "times": [
     {
@@ -3503,7 +3525,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q18741",
@@ -7499,8 +7521,8 @@
      "credito": "Rafa Aparicio FotosLaLiga / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:FOTO_JAVIER_TEBAS_2024.jpg",
      "nota": 5.59,
-     "ultimo_uso": "2026-11-25 07:39",
-     "usos": 2,
+     "ultimo_uso": "2026-12-15 05:12",
+     "usos": 3,
      "adicionada": "2026-11-22 07:14"
     },
     {
@@ -8857,8 +8879,31 @@
    "abastecido": "2026-11-24 07:38"
   },
   "Gary Neville": {
-   "fotos": [],
-   "abastecido": null,
+   "fotos": [
+    {
+     "arquivo": "Gary Neville/Gary Neville - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "University of Salford Press Office / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Gary_Neville_2014.jpg",
+     "nota": 6.53,
+     "ultimo_uso": "2026-12-15 05:14",
+     "usos": 1,
+     "adicionada": "2026-12-15 05:13"
+    },
+    {
+     "arquivo": "Gary Neville/Gary Neville - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "University of Salford Press Office / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:University_of_Salford_Fashion_students_design_work_presented_in_a_catwalk_show_at_Hotel_Football,_attended_by_Gary_%26_Phil_Neville,_Ryan_Giggs,_Nicky_Butt,_Paul_Scholes_(Class_of_92)_during_the_Salford_City_FC_75th_Anniversary_Dinner.jpg",
+     "nota": 4.82,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-15 05:13"
+    }
+   ],
+   "abastecido": "2026-12-15 05:14",
    "wikidata": "Q348857",
    "times": [
     {
@@ -14452,6 +14497,28 @@
      "logo": null
     }
    ]
+  },
+  "Jorge Mendes": {
+   "fotos": [],
+   "abastecido": "2026-12-15 05:12"
+  },
+  "Davide Ancelotti": {
+   "fotos": [
+    {
+     "arquivo": "Davide Ancelotti/Davide Ancelotti - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Fotografías Archimadrid.es / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-16-L.Mill%C3%A1n_(52109790060).jpg",
+     "nota": 5.96,
+     "ultimo_uso": "2026-12-15 05:15",
+     "usos": 1,
+     "adicionada": "2026-12-15 05:15"
+    }
+   ],
+   "abastecido": "2026-12-15 05:15",
+   "wikidata": "Q113627113",
+   "times": []
   }
  },
  "escudos": {

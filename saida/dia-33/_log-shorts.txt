@@ -1,0 +1,30 @@
+
+== dia-33: 6 shorts
+ 01 Mourinho responde a Moncayola: *"El cassette ya no se usa"*
+[ WARN:0@3.812] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@3.926] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + José Mourinho - Geral - 3.jpg
+    banco + José Mourinho - Tottenham Hotspur Football Club - 1.jpg
+    foto: José Mourinho/José Mourinho - Tottenham Hotspur Football Club - 1.jpg
+    ok
+ 02 Gerard López: *"Tienden a tirarse fácilmente"*
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 2.jpg
+    ok
+ 03 Tebas contra Florentino: *"Es el último modelo de la Superli
+    foto: Javier Tebas/Javier Tebas - Geral - 1.jpg
+    ok
+ 04 Mendes: *"Lamine es el mejor del mundo con mucha diferencia"
+    ! Jorge Mendes não está no Wikidata
+    foto: Lamine Yamal/Lamine Yamal - Selección de España - 3.jpg
+    ok
+ 05 Neville sobre el United: *"Es una situación desesperada"*
+    banco + Gary Neville - Geral - 1.jpg
+    banco + Gary Neville - Geral - 2.jpg
+    foto: Gary Neville/Gary Neville - Geral - 1.jpg
+    ok
+ 06 Ancelotti castiga a Ethan Mbappé: *"Es innegociable"*
+    ! sem escudo para Paris Saint-Germain FC
+    banco + Davide Ancelotti - Geral - 1.jpg
+    foto: Davide Ancelotti/Davide Ancelotti - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-33/painel.html
