@@ -1,0 +1,32 @@
+{
+ "id": "20261215-16",
+ "formato": "reel_texto",
+ "chip": "Napoli",
+ "titulo": "Napoli, Beukema out un mese e De Bruyne a rischio per la Fiorentina in Coppa Italia",
+ "fontes": ["Corriere dello Sport", "Tuttosport"],
+ "links": [
+  "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/15-153325333/napoli_brutte_notizie_per_allegri_beukema_si_ferma_un_mese_fiorentina_a_rischio_per_de_bruyne/",
+  "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/15-153325337/beukema_altro_guaio_per_allegri_l_esito_degli_esami_e_i_tempi_di_recupero/"
+ ],
+ "story": {
+  "blocos": [
+   "🚑 Brutte notizie per Allegri: Beukema ha una lesione distrattiva di medio grado al bicipite femorale destro.",
+   "Secondo il Corriere dello Sport starà fuori circa un mese. Per De Bruyne: trauma contusivo-distorsivo alla caviglia destra rimediato contro il Milan.",
+   "La sua presenza domani in Napoli-Fiorentina (ottavi di Coppa Italia, ore 21 al Maradona) è a rischio."
+  ]
+ },
+ "reel_blocos": [
+  "🚑 Napoli, doppia tegola per Allegri.",
+  "Beukema: lesione di medio grado al bicipite femorale destro. Secondo il Corriere dello Sport, out circa un mese.",
+  "De Bruyne: trauma alla caviglia destra rimediato contro il Milan. Presenza a rischio per la Fiorentina.",
+  "Napoli-Fiorentina, ottavi di Coppa Italia: domani alle 21 al Maradona."
+ ],
+ "fotos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kevin_De_Bruyne_WC2022.jpg",
+   "credito": "Foto: Hossein Zohrevand (CC BY 4.0)",
+   "pos": "50% 30%"
+  }
+ ],
+ "legenda": "Doppia tegola per il Napoli di Allegri. Beukema ha una lesione distrattiva di medio grado al bicipite femorale destro: secondo il Corriere dello Sport starà fuori un mese. De Bruyne ha un trauma contusivo-distorsivo alla caviglia destra rimediato contro il Milan e la sua presenza domani in Napoli-Fiorentina (ottavi di Coppa Italia, ore 21) è a rischio.\n\nFonte: Corriere dello Sport, Tuttosport\n\nSeguici @radar_calcio per non perdere le notizie del calcio italiano.\n\n#calcio #napoli #coppaitalia #seriea #debruyne #beukema"
+}
