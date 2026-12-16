@@ -1,3 +1,8 @@
-já baixado: fontes/_sJjWdz4_nQ.txt
+WARNING: [youtube] 1HRpuj6f0qY: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+ERROR: [youtube] 1HRpuj6f0qY: This content isn’t available.
+yt-dlp não pegou a legenda (ERROR: [youtube] 1HRpuj6f0qY: This content isn’t available.); usando o Supadata
+/home/runner/work/area-pequena-auto/area-pequena-auto/fontes/1HRpuj6f0qY.txt
+¡Fin al lío de Mbappé! | ¡80M por Endrick! | Bayern va por Havertz | Final 'semivacía' | 2026-12-16 | 545 palavras (via Supadata)
 75 notícias de futebol nas últimas 26 h
-salvo /home/runner/work/area-pequena-auto/area-pequena-auto/fontes/noticias-2026-12-16.txt (68 com texto da matéria)
+salvo /home/runner/work/area-pequena-auto/area-pequena-auto/fontes/noticias-2026-12-16.txt (48 com texto da matéria)
