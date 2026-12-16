@@ -3555,7 +3555,7 @@
   },
   "Florentino Pérez": {
    "fotos": [],
-   "abastecido": "2026-11-14 08:15"
+   "abastecido": "2026-12-16 05:17"
   },
   "Ronaldinho": {
    "fotos": [
@@ -14519,6 +14519,367 @@
    "abastecido": "2026-12-15 05:15",
    "wikidata": "Q113627113",
    "times": []
+  },
+  "João Cancelo": {
+   "fotos": [
+    {
+     "arquivo": "João Cancelo/João Cancelo - Selección de Portugal - 1.jpg",
+     "contexto": "Selección de Portugal",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Croatia_v_Portugal_2_July_2026-139.jpg",
+     "nota": 4.71,
+     "ultimo_uso": "2026-12-16 05:12",
+     "usos": 1,
+     "adicionada": "2026-12-16 05:11"
+    },
+    {
+     "arquivo": "João Cancelo/João Cancelo - Selección de Portugal - 2.jpg",
+     "contexto": "Selección de Portugal",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Croatia_v_Portugal_2_July_2026-192.jpg",
+     "nota": 5.86,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-16 05:11"
+    },
+    {
+     "arquivo": "João Cancelo/João Cancelo - Selección de Portugal - 3.jpg",
+     "contexto": "Selección de Portugal",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-180.jpg",
+     "nota": 4.88,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-16 05:11"
+    }
+   ],
+   "abastecido": "2026-12-16 05:12",
+   "wikidata": "Q6298063",
+   "times": [
+    {
+     "id": "Q267245",
+     "nome": "Selección de Portugal",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q131499",
+     "nome": "Sport Lisboa e Benfica",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10333",
+     "nome": "Valencia Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1422",
+     "nome": "Juventus",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Juventus FC - logo black (Italy, 2020).svg"
+    },
+    {
+     "id": "Q631",
+     "nome": "Inter de Milán",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "FC Internazionale Milano 2021.svg"
+    },
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q15789",
+     "nome": "F. C. Bayern Múnich",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "FC Bayern München logo (2024).svg"
+    },
+    {
+     "id": "Q73965",
+     "nome": "Al-Hilal",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Al Hilal SFC Logo.svg"
+    },
+    {
+     "id": "Q7387221",
+     "nome": "S.L. Benfica B",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q7232579",
+     "nome": "Selección sub-16 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3590754",
+     "nome": "Selección sub-17 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3873511",
+     "nome": "Selección sub-18 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3873524",
+     "nome": "Selección sub-19 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1772776",
+     "nome": "Selección sub-20 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1630430",
+     "nome": "Selección sub-21 de Portugal",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Karim Adeyemi": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q56424307",
+   "times": [
+    {
+     "id": "Q43310",
+     "nome": "Selección de Alemania",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1387293",
+     "nome": "FC Liefering",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q994811",
+     "nome": "FC Red Bull Salzburgo",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q41420",
+     "nome": "Borussia Dortmund",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Borussia Dortmund logo.svg"
+    },
+    {
+     "id": "Q319699",
+     "nome": "Selección sub-17 de Alemania",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q314851",
+     "nome": "Selección sub-21 de Alemania",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Wayne Rooney": {
+   "fotos": [
+    {
+     "arquivo": "Wayne Rooney/Wayne Rooney - D.C. United - 1.jpg",
+     "contexto": "D.C. United",
+     "tipo": "clube",
+     "credito": "All-Pro Reels from District of Columbia, USA / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_(50120933433).jpg",
+     "nota": 5.81,
+     "ultimo_uso": "2026-12-16 05:15",
+     "usos": 1,
+     "adicionada": "2026-12-16 05:14"
+    },
+    {
+     "arquivo": "Wayne Rooney/Wayne Rooney - D.C. United - 2.jpg",
+     "contexto": "D.C. United",
+     "tipo": "clube",
+     "credito": "All-Pro Reels from District of Columbia, USA / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_(50120933513).jpg",
+     "nota": 4.8,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-16 05:14"
+    },
+    {
+     "arquivo": "Wayne Rooney/Wayne Rooney - Manchester United Football Club - 1.jpg",
+     "contexto": "Manchester United Football Club",
+     "tipo": "clube",
+     "credito": "dom fellowes from UK / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney,_Hull_City_v_Man_Utd_20160827.jpg",
+     "nota": 4.9,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-16 05:14"
+    }
+   ],
+   "abastecido": "2026-12-16 05:15",
+   "wikidata": "Q266613",
+   "times": [
+    {
+     "id": "Q18656",
+     "nome": "Manchester United Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q5794",
+     "nome": "Everton F.C.",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q47762",
+     "nome": "Selección de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Arms of The Football Association (include star).svg"
+    },
+    {
+     "id": "Q238593",
+     "nome": "D.C. United",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "D.C. United 2016 wordmark.svg"
+    },
+    {
+     "id": "Q19470",
+     "nome": "Derby County Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19444",
+     "nome": "Birmingham City FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q48947",
+     "nome": "Plymouth Argyle Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2752922",
+     "nome": "Selección sub-17 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2358861",
+     "nome": "Selección sub-19 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q105089962",
+     "nome": "England national under-15 association football team",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q16838884",
+     "nome": "Everton F.C. Reserves and Academy",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {

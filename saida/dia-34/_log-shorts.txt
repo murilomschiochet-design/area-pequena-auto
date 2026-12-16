@@ -1,0 +1,35 @@
+
+== dia-34: 6 shorts
+ 01 Flick sobre la roja de *Cancelo*: "Me dijo lo siento"
+[ WARN:0@4.374] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.499] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + João Cancelo - Selección de Portugal - 1.jpg
+    banco + João Cancelo - Selección de Portugal - 2.jpg
+    banco + João Cancelo - Selección de Portugal - 3.jpg
+    foto: João Cancelo/João Cancelo - Selección de Portugal - 1.jpg
+    ok
+ 02 Lanzan piedras al autobús del *Barça* en Zaragoza
+    foto: escudo Fútbol Club Barcelona
+    ok
+ 03 Rooney a Bruno y el United: *"Bebés grandes"*
+    banco + Wayne Rooney - D.C. United - 1.jpg
+    banco + Wayne Rooney - D.C. United - 2.jpg
+    banco + Wayne Rooney - Manchester United Football Club - 1.jpg
+    foto: Wayne Rooney/Wayne Rooney - D.C. United - 1.jpg
+    ok
+ 04 Balde: *"Lo que tenga que pasar, pasará"*
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Camp Nou at Night - april 2022.jpg
+    ok
+ 05 Valverde: Mourinho *rectificó* con el lateral
+    ! sem escudo para Real Madrid Club de Fútbol
+    ! sem escudo para Selección de fútbol de Uruguay
+    ! sem escudo para Real Madrid Club de Fútbol
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-34/05.jpg
+    ok
+ 06 LaLiga gana otra *batalla* al Real Madrid
+    ! Florentino Pérez não está no Wikidata
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: File:Estadio Santiago Bernabéu Madrid.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-34/painel.html
