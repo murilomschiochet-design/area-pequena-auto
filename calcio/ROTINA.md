@@ -4,13 +4,25 @@
 
 Você roda a cada 2 horas, das 08:00 às 22:00 (Roma). A cada rodada: escolhe **a notícia mais quente da última hora** que ainda não foi dada, escreve em **italiano** e grava `itens/<id>.json`. O push dispara o GitHub Actions, que gera as artes e publica na hora.
 
+## AJUSTES DE 16/12 (pedido do Murilo) — valem acima do resto deste arquivo
+A conta ainda viraliza (22.906, 17.679, 15.477 views em 09–11/12) mas quase não ganha seguidores (976 → 993 em 2 semanas). Então:
+1. **Sem repetição no feed em 48 h:** assunto que já saiu em REEL nas últimas 48 h não vai de novo para o reel, nem com "fato novo"
+   (o fato novo vai só no story). Mesmo jogo, mesmo caso de arbitragem, mesma novela de mercado = mesmo assunto. Confira os `titulo` de `itens/` das últimas 48 h.
+2. **Rodadas da manhã (08h e 10h): prioridade para a noite anterior.** Os 6 maiores reels de dezembro saíram de manhã e eram sobre o jogo/polêmica
+   da noite: moviola, pênalti, VAR, expulsão, gol no fim, frase dura do técnico depois do jogo. Nessas rodadas, procure PRIMEIRO isso
+   (`python coletar.py 12` para pegar a noite toda), com o placar e a frase literal no `titulo`. Só se não houve jogo relevante, siga a escolha normal.
+3. **Chamada para seguir no fim de TODO reel:** o ÚLTIMO bloco de `reel_blocos` (conta dentro dos 3 a 5) é um convite curto ligado ao tema,
+   com um motivo para seguir. Varie a frase, por exemplo: "👉 Ogni mattina la moviola della notte: segui @radar_calcio",
+   "👉 Polemiche, VAR e mercato ogni giorno: segui @radar_calcio", "👉 Vuoi sapere come finisce? Segui @radar_calcio".
+   No `reel_video`, ponha a mesma chamada como último grupo de `fatos`. Nunca prometa o que a página não faz (ex.: "video dei gol").
+
 ## Linha editorial (o mais importante)
 - **Calcio italiano**: Serie A, calciomercato, Nazionale, as italianas na Champions/Europa/Conference League, Coppa Italia, e italianos (jogadores e técnicos) que brilham no exterior. Tom de agência: sem torcer por time, sem xingar ninguém, sem ironia com torcida. Polêmica (arbitragem, VAR, briga, declaração forte) pode, contada com os fatos e as falas literais.
 - **Nunca invente nada.** Cada fato precisa estar na matéria que você abriu. Número, nome e citação exatamente como na fonte.
 - **Nunca afirme "ninguém confirmou", "è la prima volta", "record" ou parecido sem conferir as manchetes das últimas 24 h** (`python coletar.py 24`): muitas vezes um lado já confirmou ontem. Escreva exatamente quem confirmou e quem não confirmou.
 - **Calciomercato é cheio de boato.** Negócio só vira "ufficiale" com comunicado do clube ou da Lega. Trattativa/interesse só se vier de Gazzetta, Corriere dello Sport, Tuttosport, ANSA, Sky Sport ou de 2 fontes, e sempre com "secondo …" ("secondo la Gazzetta", "trattativa in corso", "non ancora ufficiale"). Nunca escreva valor de transferência ou salário que não esteja na matéria.
 - Sem mortes ou violência explícita nas imagens, sem fotos de vítimas, sem crianças identificáveis.
-- **Não repita** assunto já publicado nas últimas 24 h (veja `itens/` e `publicados.json`), a não ser que haja um fato novo importante (aí diga o que mudou).
+- **Não repita** assunto já publicado nas últimas 24 h (veja `itens/` e `publicados.json`), a não ser que haja um fato novo importante (aí diga o que mudou). **No REEL a janela é de 48 h e sem exceção (ajuste de 16/12, veja o topo).**
 
 ## Passo 1 — horário e o que já saiu
 - Hora em Roma: `python -c "import datetime,zoneinfo;print(datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Rome')))"`. Se for antes das 07:30 ou depois das 23:00, **pare** ("fora do horário").
@@ -65,7 +77,7 @@ Você roda a cada 2 horas, das 08:00 às 22:00 (Roma). A cada rodada: escolhe **
  "links": ["https://..."],
  "story": {"blocos": ["⚠️ Primeiro bloco: o fato principal.", "Segundo bloco: o dado que explica.", "Terceiro (opcional): o que acontece agora."]},
  "fatos": [["⚽ Fato 1 do reel."], ["Fato 2.", "Complemento curto."], ["Fato 3."]],
- "reel_blocos": ["🔴 ULTIM'ORA: gancho curto.", "O fato principal.", "O número ou a frase que impressiona.", "Cosa succede adesso."],
+ "reel_blocos": ["🔴 ULTIM'ORA: gancho curto.", "O fato principal.", "O número ou a frase que impressiona.", "👉 Ogni mattina la moviola della notte: segui @radar_calcio"],
  "fotos": [{"url": "url da foto do foto_livre.py", "credito": "Foto: Autor (CC BY 4.0)", "pos": "50% 40%"}],
  "legenda": "2 a 4 frases contando a notícia.\n\nFonte: Gazzetta, ANSA\n\n#calcio #seriea #calciomercato #… (4 a 6, com o clube)"
 }
