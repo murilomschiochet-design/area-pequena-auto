@@ -20,5 +20,11 @@
    "quando": "2026-12-15T15:17+00:00",
    "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-calcio-midia.pages.dev/20261215-16/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/doc"
   }
+ ],
+ "20261216-20": [
+  {
+   "quando": "2026-12-16T19:06+00:00",
+   "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-calcio-midia.pages.dev/20261216-20/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/doc"
+  }
  ]
 }
