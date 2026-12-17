@@ -1,0 +1,25 @@
+
+== dia-35: 6 shorts
+ 01 Cubarsí invita a *Haaland*: "No nos hace falta"
+    foto: Erling Haaland/Erling Haaland - Selección de Noruega - 2.jpg
+    ok
+ 02 *Endrick*: el Milan aprieta y su agencia estalla
+[ WARN:0@15.963] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@16.084] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Endrick - Geral - 1.jpg
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 03 El Barça *naufraga* en Múnich: "Nos pasaron por encima"
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:20200228 Allianz Arena 02.jpg
+    ok
+ 04 Aguirre y el *palo* a su equipo: "No me gusta nada"
+    foto: Javier Aguirre/Javier Aguirre - Geral - 1.jpg
+    ok
+ 05 Cerezo sobre Simeone: *"Ni nos planteamos echarlo"*
+    foto: Diego Simeone/Diego Simeone - Geral - 2.jpg
+    ok
+ 06 El plan de *Mourinho* en Ávila: rotaciones y Endrick
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 3.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-35/painel.html

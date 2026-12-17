@@ -1105,8 +1105,20 @@
    ]
   },
   "Endrick": {
-   "fotos": [],
-   "abastecido": "2026-11-12 17:26",
+   "fotos": [
+    {
+     "arquivo": "Endrick/Endrick - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
+     "nota": 4.6,
+     "ultimo_uso": "2026-12-17 05:09",
+     "usos": 1,
+     "adicionada": "2026-12-17 05:07"
+    }
+   ],
+   "abastecido": "2026-12-17 05:09",
    "wikidata": "Q110644260",
    "times": [
     {
@@ -3401,8 +3413,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(3).jpg",
      "nota": 5.64,
-     "ultimo_uso": "2026-12-03 05:12",
-     "usos": 9,
+     "ultimo_uso": "2026-12-17 05:10",
+     "usos": 10,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -4861,8 +4873,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
      "nota": 6.47,
-     "ultimo_uso": "2026-11-26 07:58",
-     "usos": 2,
+     "ultimo_uso": "2026-12-17 05:07",
+     "usos": 3,
      "adicionada": "2026-11-18 07:18"
     }
    ],
@@ -6568,8 +6580,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Cholo_Simeone_-_240422_192618-2.jpg",
      "nota": 6.71,
-     "ultimo_uso": "2026-12-04 05:11",
-     "usos": 5,
+     "ultimo_uso": "2026-12-17 05:10",
+     "usos": 6,
      "adicionada": "2026-11-20 07:52"
     }
    ],
@@ -13216,8 +13228,8 @@
      "credito": "Juancamartos / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Wiki_javier_aguirre.jpg",
      "nota": 6.01,
-     "ultimo_uso": "2026-12-04 05:13",
-     "usos": 1,
+     "ultimo_uso": "2026-12-17 05:10",
+     "usos": 2,
      "adicionada": "2026-12-04 05:13"
     }
    ],
@@ -14877,6 +14889,29 @@
      "atual": false,
      "selecao": false,
      "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Pere Romeu": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q124633115",
+   "times": [
+    {
+     "id": "Q533094",
+     "nome": "FC Viitorul Constanța",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "FC Viitorul 2017 badge.svg"
+    },
+    {
+     "id": "Q522899",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
      "logo": null
     }
    ]
