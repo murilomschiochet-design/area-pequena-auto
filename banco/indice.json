@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2026-12-17 05:09",
-     "usos": 1,
+     "ultimo_uso": "2026-12-18 05:06",
+     "usos": 2,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -3391,8 +3391,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg",
      "nota": 6.86,
-     "ultimo_uso": "2026-12-10 05:12",
-     "usos": 10,
+     "ultimo_uso": "2026-12-18 05:06",
+     "usos": 11,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -4862,8 +4862,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-164.jpg",
      "nota": 4.75,
-     "ultimo_uso": "2026-11-28 05:47",
-     "usos": 3,
+     "ultimo_uso": "2026-12-18 05:12",
+     "usos": 4,
      "adicionada": "2026-11-18 07:18"
     },
     {
@@ -4878,7 +4878,7 @@
      "adicionada": "2026-11-18 07:18"
     }
    ],
-   "abastecido": "2026-11-18 07:20",
+   "abastecido": "2026-12-18 05:12",
    "wikidata": "Q28967995",
    "times": [
     {
@@ -7544,8 +7544,8 @@
      "credito": "Web Summit / Wikimedia Commons, CC BY 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:2019_-_SportsTrade_-_Day_1_PM1_2897_Javier_Tebas_(49019356891).jpg",
      "nota": 6.51,
-     "ultimo_uso": "2026-11-25 07:40",
-     "usos": 2,
+     "ultimo_uso": "2026-12-18 05:07",
+     "usos": 3,
      "adicionada": "2026-11-22 07:14"
     },
     {
@@ -14552,8 +14552,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Croatia_v_Portugal_2_July_2026-192.jpg",
      "nota": 5.86,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-18 05:12",
+     "usos": 1,
      "adicionada": "2026-12-16 05:11"
     },
     {
@@ -14912,6 +14912,65 @@
      "atual": false,
      "selecao": false,
      "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Toni Kroos": {
+   "fotos": [
+    {
+     "arquivo": "Toni Kroos/Toni Kroos - Real Madrid Club de Fútbol - 1.jpg",
+     "contexto": "Real Madrid Club de Fútbol",
+     "tipo": "clube",
+     "credito": "Fotografías Archimadrid.es / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_(52109310843).jpg",
+     "nota": 4.18,
+     "ultimo_uso": "2026-12-18 05:11",
+     "usos": 1,
+     "adicionada": "2026-12-18 05:07"
+    }
+   ],
+   "abastecido": "2026-12-18 05:11",
+   "wikidata": "Q131234",
+   "times": [
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q15789",
+     "nome": "F. C. Bayern Múnich",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "FC Bayern München logo (2024).svg"
+    },
+    {
+     "id": "Q43310",
+     "nome": "Selección de Alemania",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q104761",
+     "nome": "Bayer 04 Leverkusen",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo TSV Bayer 04 Leverkusen.svg"
+    },
+    {
+     "id": "Q314851",
+     "nome": "Selección sub-21 de Alemania",
+     "atual": false,
+     "selecao": true,
+     "base": true,
      "logo": null
     }
    ]

@@ -1,0 +1,24 @@
+
+== dia-36: 6 shorts
+ 01 Endrick: *"Quiero salir"* del Madrid
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 02 Mourinho contra el agente: *"la pasta en los ojos"*
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 1.jpg
+    ok
+ 03 El Gobierno responde a *Tebas*: 20 denuncias
+    foto: Javier Tebas/Javier Tebas - Geral - 2.jpg
+    ok
+ 04 Kroos: *Pedri o Bellingham*, el dilema
+[ WARN:0@30.274] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@30.382] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Toni Kroos - Real Madrid Club de Fútbol - 1.jpg
+    foto: Toni Kroos/Toni Kroos - Real Madrid Club de Fútbol - 1.jpg
+    ok
+ 05 Indignación en la Premier: *"un sinsentido"*
+    foto: Erling Haaland/Erling Haaland - Selección de Noruega - 1.jpg
+    ok
+ 06 Cancelo, expulsado por *ponerse las gafas*
+    foto: João Cancelo/João Cancelo - Selección de Portugal - 2.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-36/painel.html
