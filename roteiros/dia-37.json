@@ -1,0 +1,84 @@
+{
+  "data": "2026-12-19",
+  "fonte": "MARCA, AS, Mundo Deportivo, https://www.youtube.com/watch?v=ImUttxDSZwA",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "Barça · Real Madrid",
+      "titulo": "Laporta lanza un *dardo* al Madrid: \"educación y civismo\"",
+      "texto": "En la cena de Navidad del Barça, **Joan Laporta** pidió más a **Flick**, **Deco** y los jugadores: \"Estamos orgullosos de vosotros, pero queremos más\". Y soltó un dardo sin nombrar al **Real Madrid**: \"Intentamos actuar con educación y civismo. Otros no pueden decirlo con tanta convicción\".",
+      "foto_busca": ["Joan Laporta", "#FC Barcelona", "~Spotify Camp Nou"],
+      "titulo_yt": "LAPORTA lanza un dardo al Madrid: \"Otros no pueden decirlo\" 🔥",
+      "descricao": "En la cena de Navidad del Barça, Laporta pidió más a Flick, Deco y los jugadores y dejó un dardo sin nombrar al Real Madrid. ¿Hacia quién iba? Cuéntanos. Fuente: Cracks",
+      "fonte": "https://www.youtube.com/watch?v=ImUttxDSZwA",
+      "hashtags": ["#Laporta", "#Barça", "#RealMadrid", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "Polémica · Entrenadores",
+      "titulo": "SAMPAOLI contra L'Équipe: *\"Es falso\"*",
+      "texto": "**Jorge Sampaoli** respondió con un comunicado a **L'Équipe**, que publicó que fumaba marihuana con **Pablo Longoria** en el Marsella: \"Es falso\". Dijo que nadie del diario lo contactó antes y que \"hay límites\". Por eso instruyó a sus abogados para iniciar acciones legales. Añadió: \"No tengo nada contra las personas que eligen fumar marihuana, pero no es mi caso\".",
+      "foto_busca": ["Jorge Sampaoli", "#Olympique de Marseille", "~Stade Vélodrome"],
+      "titulo_yt": "SAMPAOLI explota contra L'Équipe: \"Es falso\" y va a juicio 😳",
+      "descricao": "Sampaoli negó en un comunicado lo publicado por L'Équipe sobre Pablo Longoria y el Marsella, y avisó de que acudirá a la justicia. ¿Le crees? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/internacional/20261218/1004264813/comunicado-sampaoli-no-personas-fuman-marihuana-no-mi-caso.html",
+      "hashtags": ["#Sampaoli", "#LÉquipe", "#Marsella", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "PSG · Polémica",
+      "titulo": "DUGARRY ataca a *Luis Enrique* por Dembélé",
+      "texto": "En París vuelven las críticas a **Luis Enrique**. **Christophe Dugarry** no entiende cómo maneja a **Dembélé**, que todavía no ha completado 90 minutos esta temporada. Todo esto pese a los cinco títulos que el **Paris Saint-Germain** conquistó en 2026. Es decir, la crítica llega con el equipo ganando títulos, no en medio de una crisis de resultados.",
+      "foto_busca": ["Luis Enrique", "#Paris Saint-Germain FC", "~Parc des Princes"],
+      "titulo_yt": "DUGARRY no entiende a Luis Enrique con Dembélé 🔥",
+      "descricao": "Dugarry critica el manejo de Dembélé por parte de Luis Enrique, pese a los cinco títulos del PSG en 2026. ¿Tiene razón? Fuente: Cracks",
+      "fonte": "https://www.youtube.com/watch?v=ImUttxDSZwA",
+      "hashtags": ["#LuisEnrique", "#Dembélé", "#PSG", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Barça · Real Madrid",
+      "titulo": "Casadó rechaza la cena con *Vini, Mbappé o Bellingham*",
+      "texto": "**Marc Casadó**, cedido por el **Barça** al **Deportivo**, respondió a **DAZN** sobre con quién cenaría entre **Vinicius**, **Mbappé** o **Bellingham**. Tras unos segundos de reflexión dijo: \"Quizá no iría a la cena\". Sí dejó la puerta abierta a cenar con **Cucurella** o **Dean**, a quienes conoce de la selección, para \"hablar de fútbol\". El domingo el Dépor recibe al Madrid.",
+      "foto_busca": ["Marc Casadó", "#FC Barcelona", "~Estadio de Riazor"],
+      "titulo_yt": "CASADÓ sobre cenar con Vini, Mbappé o Bellingham: \"No iría\" 😳",
+      "descricao": "Casadó, del Barça y cedido al Dépor, dijo que quizá no iría a una cena con Vinicius, Mbappé o Bellingham, a días de enfrentarse al Madrid. ¿Exagera o tiene razón? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/deportivo-coruna/20261218/1004264760/llamativa-respuesta-marc-casado-sobre-cenar-mbappe-vini-bellingham.html",
+      "hashtags": ["#Casadó", "#Barça", "#RealMadrid", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Bota de Oro · Real Madrid",
+      "titulo": "MBAPPÉ contra *Raphinha*: la Bota de Oro",
+      "texto": "**Raphinha** lidera la carrera por la **Bota de Oro** con 22 goles y 44 puntos. Pero las probabilidades de Betfair dan a **Mbappé** un 24,84% de opciones, frente al 37,53% del brasileño. El delantero del **Barça** marcó 22 goles en 53 remates; el francés, 15 en 83. Según MARCA, los goles esperados apoyan a Mbappé: 17,5 contra 16,09.",
+      "foto_busca": ["Kylian Mbappé", "#Real Madrid CF", "~Estadio Santiago Bernabéu"],
+      "titulo_yt": "MBAPPÉ vs RAPHINHA: así está la lucha por la Bota de Oro 🔥",
+      "descricao": "Raphinha lidera, pero las probabilidades acercan a Mbappé en la carrera por la Bota de Oro, según MARCA. ¿Quién se la lleva? Fuente: MARCA",
+      "fonte": "https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html",
+      "hashtags": ["#Mbappé", "#Raphinha", "#BotaDeOro", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "Mercado · Bayern",
+      "titulo": "LEWANDOWSKI: *\"Estoy disponible\"* para el Bayern",
+      "texto": "**Robert Lewandowski**, hoy en el **Chicago Fire**, se ofreció al **Bayern**: \"Le dejé claro al Bayern que estoy disponible y que me sentiría más que feliz de echar una mano si me necesitan\". El CEO **Jan-Christian Dreesen** respondió que \"siempre será bienvenido\", pero que los fichajes de enero \"no son un tema\". Hay un contexto: **Kane** estará de baja hasta marzo.",
+      "foto_busca": ["Robert Lewandowski", "#FC Bayern München", "~Allianz Arena"],
+      "titulo_yt": "LEWANDOWSKI se ofrece al Bayern: \"Estoy disponible\" 😳",
+      "descricao": "Lewandowski dijo que está disponible para volver al Bayern y el CEO contestó que siempre será bienvenido, aunque enero no es un tema. ¿Debería volver? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/bundesliga/20261218/1004264780/bayern-no-cierra-puerta-vuelta-lewy-siempre-sera-bienvenido.html",
+      "hashtags": ["#Lewandowski", "#Bayern", "#Kane", "#futbol", "#noticiasdefutbol"],
+      "contexto": "clube"
+    }
+  ]
+}
