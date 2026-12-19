@@ -1,0 +1,31 @@
+
+== dia-37: 6 shorts
+ 01 Laporta lanza un *dardo* al Madrid: "educación y civismo"
+    foto: Joan Laporta/Joan Laporta - Fútbol Club Barcelona - 2.jpg
+    ok
+ 02 SAMPAOLI contra L'Équipe: *"Es falso"*
+[ WARN:0@12.217] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@12.309] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Jorge Sampaoli - Geral - 1.jpg
+    banco + Jorge Sampaoli - Geral - 2.jpg
+    banco + Jorge Sampaoli - Selección Chilena de Fútbol - 1.jpg
+    banco + Jorge Sampaoli - Selección Chilena de Fútbol - 2.jpg
+    banco + Jorge Sampaoli - Selección de Argentina - 1.jpg
+    foto: Jorge Sampaoli/Jorge Sampaoli - Geral - 1.jpg
+    ok
+ 03 DUGARRY ataca a *Luis Enrique* por Dembélé
+    ! sem escudo para Paris Saint-Germain FC
+    ! sem escudo para Paris Saint-Germain FC
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-37/03.jpg
+    ok
+ 04 Casadó rechaza la cena con *Vini, Mbappé o Bellingham*
+    foto: escudo Fútbol Club Barcelona
+    ok
+ 05 MBAPPÉ contra *Raphinha*: la Bota de Oro
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 3.jpg
+    ok
+ 06 LEWANDOWSKI: *"Estoy disponible"* para el Bayern
+    banco + escudo Chicago Fire
+    foto: escudo Chicago Fire
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-37/painel.html

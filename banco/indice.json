@@ -1038,8 +1038,8 @@
      "credito": "Zo Yout / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_(cropped).jpg",
      "nota": 5.8,
-     "ultimo_uso": "2026-12-10 05:12",
-     "usos": 3,
+     "ultimo_uso": "2026-12-19 05:11",
+     "usos": 4,
      "adicionada": "2026-11-12 17:23"
     }
    ],
@@ -9384,7 +9384,7 @@
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q12278",
@@ -10560,8 +10560,8 @@
      "credito": "Generalitat de Catalunya / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Conseller_d%27empresa_i_treball_amb_Joan_Laporta.jpg",
      "nota": 5.68,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-19 05:07",
+     "usos": 1,
      "adicionada": "2026-12-11 05:12"
     },
     {
@@ -14974,6 +14974,347 @@
      "logo": null
     }
    ]
+  },
+  "Jorge Sampaoli": {
+   "fotos": [
+    {
+     "arquivo": "Jorge Sampaoli/Jorge Sampaoli - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "viciovillano / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Jorge_Sampaoli.jpg",
+     "nota": 5.77,
+     "ultimo_uso": "2026-12-19 05:07",
+     "usos": 1,
+     "adicionada": "2026-12-19 05:07"
+    },
+    {
+     "arquivo": "Jorge Sampaoli/Jorge Sampaoli - Geral - 2.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "viciovillano / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Jorge_Sampaoli_(cropped).jpg",
+     "nota": 5.76,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-19 05:07"
+    },
+    {
+     "arquivo": "Jorge Sampaoli/Jorge Sampaoli - Selección Chilena de Fútbol - 1.jpg",
+     "contexto": "Selección Chilena de Fútbol",
+     "tipo": "selecao",
+     "credito": "Clément Bucco-Lechat / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Spain_-_Chile_-_10-09-2013_-_Geneva_-_Jorge_Sampaoli.jpg",
+     "nota": 5.25,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-19 05:07"
+    },
+    {
+     "arquivo": "Jorge Sampaoli/Jorge Sampaoli - Selección Chilena de Fútbol - 2.jpg",
+     "contexto": "Selección Chilena de Fútbol",
+     "tipo": "selecao",
+     "credito": "Gobierno de Chile / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Bachelet_asiste_al_primer_partido_de_la_Selecci%C3%B3n_chilena_contra_Australia.jpg",
+     "nota": 3.97,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-19 05:07"
+    },
+    {
+     "arquivo": "Jorge Sampaoli/Jorge Sampaoli - Selección de Argentina - 1.jpg",
+     "contexto": "Selección de Argentina",
+     "tipo": "selecao",
+     "credito": "Министерство спорта Республики Татарстан / Wikimedia Commons, CC BY 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Argentina_vs_France_2018_World_Cup_09.jpg",
+     "nota": 5.98,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-19 05:07"
+    }
+   ],
+   "abastecido": "2026-12-19 05:07",
+   "wikidata": "Q1089864",
+   "times": [
+    {
+     "id": "Q221882",
+     "nome": "Club Atlético Newell’s Old Boys",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Newell's escudo 2016.png"
+    },
+    {
+     "id": "Q945037",
+     "nome": "Club Atlético Argentino",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Club Atletico Argentino de Rosario.svg"
+    },
+    {
+     "id": "Q603017",
+     "nome": "Club Juan Aurich",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Juan Aurich de Chiclayo.svg"
+    },
+    {
+     "id": "Q603060",
+     "nome": "Sport Boys Association",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Sport Boys del Callao.svg"
+    },
+    {
+     "id": "Q578721",
+     "nome": "Club Deportivo Coronel Bolognesi",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Club Coronel Bolognesi (logo).svg"
+    },
+    {
+     "id": "Q604581",
+     "nome": "Club Sporting Cristal",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo de Sporting Cristal 2025.svg"
+    },
+    {
+     "id": "Q719722",
+     "nome": "Club Deportivo O'Higgins",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q249612",
+     "nome": "Club Sport Emelec",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Club-Sport-Emelec2.png"
+    },
+    {
+     "id": "Q737753",
+     "nome": "Club Universidad de Chile",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Emblema del Club Universidad de Chile.png"
+    },
+    {
+     "id": "Q172025",
+     "nome": "Selección Chilena de Fútbol",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Federación de Fútbol de Chile logo.svg"
+    },
+    {
+     "id": "Q10329",
+     "nome": "Sevilla Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q79800",
+     "nome": "Selección de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q80955",
+     "nome": "Santos Futebol Clube",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Santos Futebol Clube logo (with stars and crown).png"
+    },
+    {
+     "id": "Q270995",
+     "nome": "Clube Atlético Mineiro",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Clube Atlético Mineiro logo.svg"
+    },
+    {
+     "id": "Q17479",
+     "nome": "Clube de Regatas do Flamengo",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19509",
+     "nome": "Stade Rennais Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Stade Rennais (logo 1960).svg"
+    },
+    {
+     "id": "Q1022939",
+     "nome": "Talleres de Córdoba",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo Talleres 2015.svg"
+    },
+    {
+     "id": "Q132885",
+     "nome": "Olympique de Marsella",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": "Olympique Marseille logo.svg"
+    }
+   ]
+  },
+  "Marc Casadó": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q114085673",
+   "times": [
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q42267",
+     "nome": "Selección de España",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8760",
+     "nome": "Real Club Deportivo de A Coruña",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1129595",
+     "nome": "Selección sub-21 de España",
+     "atual": true,
+     "selecao": true,
+     "base": true,
+     "logo": "Escudo de España (variant).svg"
+    },
+    {
+     "id": "Q10467",
+     "nome": "Fútbol Club Barcelona Atlètic",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q3873503",
+     "nome": "Selección sub-16 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2310295",
+     "nome": "Selección sub-17 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Robert Lewandowski": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q151269",
+   "times": [
+    {
+     "id": "Q308683",
+     "nome": "Chicago Fire",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "Chicago Fire SC wordmark secondary.svg"
+    },
+    {
+     "id": "Q52942",
+     "nome": "Lech Poznań",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Lech Poznań 100 1922-2022.jpg"
+    },
+    {
+     "id": "Q41420",
+     "nome": "Borussia Dortmund",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Borussia Dortmund logo.svg"
+    },
+    {
+     "id": "Q166196",
+     "nome": "Selección de Polonia",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Herb Polski.svg"
+    },
+    {
+     "id": "Q217977",
+     "nome": "Znicz Pruszków",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q15789",
+     "nome": "F. C. Bayern Múnich",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "FC Bayern München logo (2024).svg"
+    },
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1780231",
+     "nome": "Selección sub-21 de Polonia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {
@@ -15040,6 +15381,11 @@
   "Real Club Celta de Vigo": {
    "arquivo": "escudos/Real Club Celta de Vigo.jpg",
    "logo": "Escudo RC Celta de Vigo.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Chicago Fire": {
+   "arquivo": "escudos/Chicago Fire.jpg",
+   "logo": "Chicago Fire SC wordmark secondary.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
