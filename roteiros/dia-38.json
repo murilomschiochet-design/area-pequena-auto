@@ -1,0 +1,84 @@
+{
+  "data": "2026-12-20",
+  "fonte": "MARCA, AS, Mundo Deportivo, https://www.youtube.com/watch?v=CNvKePwuS2A",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "LaLiga · Barça",
+      "titulo": "El *AUDIO* del VAR que expulsó a Gerard Martín",
+      "texto": "Se conoció el audio de la expulsión de **Gerard Martín** en el **Barça**-**Real Sociedad**. El VAR, **López Toca**, le dijo al árbitro: \"Observamos que el jugador atacante pega una patada en la cara al jugador defensor\". **Hernández Maeso** revisó la jugada y respondió: \"Para mí hay fuerza excesiva, pone en peligro la integridad física claramente\". Sacó la roja, la primera de la carrera de **Gerard**.",
+      "foto_busca": ["Gerard Martín", "#FC Barcelona", "~Spotify Camp Nou"],
+      "contexto": "clube",
+      "titulo_yt": "El AUDIO del VAR que expulsó a Gerard Martín: \"Pega una patada en la cara\" 🎙️",
+      "descricao": "Se conoció el audio entre el VAR y el árbitro en la expulsión de Gerard Martín ante la Real Sociedad. El Barça acabó ganando 3-0 con diez. ¿Fue justa la roja? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265147/audio-expulsion-gerard-pega-patada-cara-defensor.html",
+      "hashtags": ["#GerardMartín", "#Barça", "#VAR", "#futbol", "#noticiasdefutbol"]
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "LaLiga · Barça",
+      "titulo": "Cancelo marcó y *respondió* al árbitro",
+      "texto": "**Joao Cancelo** marcó el 3-0 del **Barça** ante la **Real Sociedad** con un disparo desde la frontal. Y lo celebró haciendo el gesto de las gafas, el mismo por el que fue expulsado en Copa del Rey contra el **Zaragoza**. Un día antes, la RFEF le había dado dos partidos de suspensión. El árbitro, **Alejandro Quintero**, escribió que puso las manos a la altura de los ojos \"en señal de desaprobación\".",
+      "foto_busca": ["João Cancelo", "#FC Barcelona", "~Spotify Camp Nou"],
+      "contexto": "clube",
+      "titulo_yt": "CANCELO marca y responde al árbitro con el gesto de las gafas 👓🔥",
+      "descricao": "Un día después de ser sancionado con dos partidos por el gesto de las gafas, Cancelo marcó ante la Real Sociedad y lo celebró igual. ¿Mensaje para Competición? Fuente: MARCA y Mundo Deportivo",
+      "fonte": "https://www.marca.com/futbol/barcelona/2026/12/19/cancelo-celebra-golazo-poniendose-gafas-mensaje-competicion-quintero-gonzalez.html",
+      "hashtags": ["#Cancelo", "#Barça", "#LaLiga", "#futbol", "#noticiasdefutbol"]
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "Real Madrid · Mourinho",
+      "titulo": "Mourinho sobre Endrick: *\"ahora más\"*",
+      "texto": "**Mourinho** habló tras el \"quiero salir\" de **Endrick**. Le preguntaron si la decisión tiene vuelta atrás y respondió: \"Si la puerta estaba cerrada, ahora más aún\". Dijo que no es un caso y que le molesta que gente que no debería hablar de eso lo haga: \"No es ético, no es de club de altísimo nivel histórico\". Y aseguró que la foto del abrazo \"no fue preparada\".",
+      "foto_busca": ["José Mourinho", "Endrick", "#Real Madrid Club de Fútbol", "~Estadio Santiago Bernabéu"],
+      "contexto": "clube",
+      "titulo_yt": "MOURINHO sobre Endrick: \"Si la puerta estaba cerrada, ahora más aún\" 🚪",
+      "descricao": "Mourinho respondió por primera vez tras el \"quiero salir\" de Endrick y dejó claro lo que piensa. También explicó la foto del abrazo. ¿Se queda o se va? Fuente: AS",
+      "fonte": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
+      "hashtags": ["#Mourinho", "#Endrick", "#RealMadrid", "#futbol", "#noticiasdefutbol"]
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Mercado · Real Madrid",
+      "titulo": "PAPIN a Olise: *\"PSG antes que Madrid\"*",
+      "texto": "La leyenda francesa **Jean-Pierre Papin** no quiere a **Michael Olise** en el **Real Madrid**. Le recomendó al jugador del **Bayern Múnich** fichar por el **PSG** si decide cambiar de equipo. En **Radio Montecarlo** dijo: \"Si yo fuera Olise, iría al Paris Saint-Germain antes que al Real Madrid para ganar títulos\". Admitió que el Madrid es un sueño, pero añadió: \"soñar está bien, ganar títulos mejor\".",
+      "foto_busca": ["Michael Olise", "Jean-Pierre Papin", "#Paris Saint-Germain", "~Parc des Princes"],
+      "contexto": "clube",
+      "titulo_yt": "PAPIN a Olise: \"Iría al PSG antes que al Real Madrid\" 😮",
+      "descricao": "Jean-Pierre Papin le aconsejó a Olise elegir al PSG antes que al Real Madrid si cambia de equipo. ¿Están de acuerdo con él? Fuente: Cracks",
+      "fonte": "https://www.youtube.com/watch?v=CNvKePwuS2A",
+      "hashtags": ["#Olise", "#Papin", "#RealMadrid", "#futbol", "#noticiasdefutbol"]
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "LaLiga · Barça",
+      "titulo": "Flick: *\"Estoy enamorado\"* de este Barça",
+      "texto": "**Hansi Flick** quedó encantado tras el 3-0 a la **Real Sociedad**, jugando casi una hora con diez: \"Es el equipo del que más enamorado me he sentido en mi carrera\". Habló de la química entre los jugadores y de su mentalidad. Y avisó sobre **Joan García**, que se fracturó la nariz: \"Necesitará una máscara. Tiene una fractura. Creo que podrá jugar, pienso en positivo\".",
+      "foto_busca": ["Hansi Flick", "#FC Barcelona", "~Spotify Camp Nou"],
+      "contexto": "clube",
+      "titulo_yt": "FLICK: \"Es el equipo del que más enamorado me he sentido en mi carrera\" 💙❤️",
+      "descricao": "Flick celebró la 12ª victoria seguida del Barça, récord con él en el banquillo, y confirmó que Joan García necesitará una máscara. ¿Es el mejor Barça de Flick? Fuente: MARCA y Mundo Deportivo",
+      "fonte": "https://www.marca.com/futbol/barcelona/2026/12/19/hansi-flick-barca-equipo-he-enamorado-mi-carrera.html",
+      "hashtags": ["#Flick", "#Barça", "#JoanGarcía", "#futbol", "#noticiasdefutbol"]
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "LaLiga · Real Sociedad",
+      "titulo": "MATARAZZO, enfadado: *\"demasiados goles\"*",
+      "texto": "**Pellegrino Matarazzo** salió tarde y enfadado a la rueda de prensa tras la goleada del **Barça** a la **Real Sociedad**. Dijo que entraron \"muy pasivos, extremadamente\" y que el primer gol fue muy fácil, igual que el segundo. Y fue directo: \"Estamos encajando demasiados goles, punto, es nuestro mayor problema\". Admitió que esperaba presionar más con el Barça con diez.",
+      "foto_busca": ["Pellegrino Matarazzo", "#Real Sociedad de Fútbol", "~Reale Arena"],
+      "contexto": "clube",
+      "titulo_yt": "MATARAZZO estalla tras el 3-0 del Barça: \"Estamos encajando demasiados goles, punto\" 😤",
+      "descricao": "Matarazzo no escondió su enfado tras la derrota de la Real Sociedad en el Camp Nou y apuntó al mayor problema de su equipo. ¿Está en peligro el técnico? Fuente: MARCA y Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/real-sociedad/20261220/1004265141/matarazzo-encajando-demasiados-goles-punto-nuestro-mayor-problema.html",
+      "hashtags": ["#Matarazzo", "#RealSociedad", "#Barça", "#futbol", "#noticiasdefutbol"]
+    }
+  ]
+}
