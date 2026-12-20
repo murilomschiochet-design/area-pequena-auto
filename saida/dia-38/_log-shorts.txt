@@ -1,0 +1,24 @@
+
+== dia-38: 6 shorts
+ 01 El *AUDIO* del VAR que expulsó a Gerard Martín
+[ WARN:0@3.834] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@3.937] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    foto: escudo Fútbol Club Barcelona
+    ok
+ 02 Cancelo marcó y *respondió* al árbitro
+    foto: João Cancelo/João Cancelo - Selección de Portugal - 3.jpg
+    ok
+ 03 Mourinho sobre Endrick: *"ahora más"*
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 2.jpg
+    ok
+ 04 PAPIN a Olise: *"PSG antes que Madrid"*
+    foto: Michael Olise/Michael Olise - Selección de Francia - 1.jpg
+    ok
+ 05 Flick: *"Estoy enamorado"* de este Barça
+    foto: Hansi Flick/Hansi Flick - Geral - 1.jpg
+    ok
+ 06 MATARAZZO, enfadado: *"demasiados goles"*
+    banco + escudo 1. F. C. Núremberg
+    foto: escudo 1. F. C. Núremberg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-38/painel.html

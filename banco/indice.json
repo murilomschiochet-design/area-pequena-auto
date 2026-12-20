@@ -3278,8 +3278,8 @@
      "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg",
      "nota": 6.54,
-     "ultimo_uso": "2026-12-08 05:17",
-     "usos": 9,
+     "ultimo_uso": "2026-12-20 05:09",
+     "usos": 10,
      "adicionada": "2026-11-26 07:19"
     }
    ],
@@ -3402,8 +3402,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(2).jpg",
      "nota": 6.85,
-     "ultimo_uso": "2026-12-12 05:12",
-     "usos": 10,
+     "ultimo_uso": "2026-12-20 05:08",
+     "usos": 11,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -5382,8 +5382,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Sweden_6.30.26-111.jpg",
      "nota": 5.14,
-     "ultimo_uso": "2026-11-25 07:16",
-     "usos": 2,
+     "ultimo_uso": "2026-12-20 05:09",
+     "usos": 3,
      "adicionada": "2026-11-18 08:10"
     },
     {
@@ -5409,7 +5409,7 @@
      "adicionada": "2026-11-18 08:10"
     }
    ],
-   "abastecido": "2026-11-18 08:10",
+   "abastecido": "2026-12-20 05:09",
    "wikidata": "Q62050484",
    "times": [
     {
@@ -14563,8 +14563,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-180.jpg",
      "nota": 4.88,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-20 05:08",
+     "usos": 1,
      "adicionada": "2026-12-16 05:11"
     }
    ],
@@ -15315,6 +15315,76 @@
      "logo": null
     }
    ]
+  },
+  "Gerard Martín": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q121943745",
+   "times": [
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1129595",
+     "nome": "Selección sub-21 de España",
+     "atual": true,
+     "selecao": true,
+     "base": true,
+     "logo": "Escudo de España (variant).svg"
+    },
+    {
+     "id": "Q135246169",
+     "nome": "Atlètic Sant Just FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q10467",
+     "nome": "Fútbol Club Barcelona Atlètic",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Pellegrino Matarazzo": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q80310717",
+   "times": [
+    {
+     "id": "Q15786",
+     "nome": "1. F. C. Núremberg",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "1. FC Nürnberg logo.svg"
+    },
+    {
+     "id": "Q52885602",
+     "nome": "Columbia Lions men's soccer",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q22707",
+     "nome": "TSG 1899 Hoffenheim",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "TSG Logo-Standard 4c.png"
+    }
+   ]
   }
  },
  "escudos": {
@@ -15386,6 +15456,11 @@
   "Chicago Fire": {
    "arquivo": "escudos/Chicago Fire.jpg",
    "logo": "Chicago Fire SC wordmark secondary.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "1. F. C. Núremberg": {
+   "arquivo": "escudos/1. F. C. Núremberg.jpg",
+   "logo": "1. FC Nürnberg logo.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
