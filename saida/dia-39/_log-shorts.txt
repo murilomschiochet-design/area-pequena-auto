@@ -1,0 +1,31 @@
+
+== dia-39: 6 shorts
+ 01 Mourinho y la *"mano negra"*: los árbitros lo vigilan
+    foto: José Mourinho/José Mourinho - Tottenham Hotspur Football Club - 1.jpg
+    ok
+ 02 Emery *vence* a Xabi Alonso y el Villa suma 12
+    foto: Unai Emery/Unai Emery - Geral - 1.jpg
+    ok
+ 03 El Barça y *Bartomeu*, investigados por delito fiscal
+    ! Josep Maria Bartomeu não está no Wikidata
+    ! sem escudo para Fútbol Club Barcelona
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-39/03.jpg
+    ok
+ 04 Endrick *no quiere pagar* el peaje en el Madrid
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 05 Pellegrini: "*Exceso de confianza*" y 2-1 en San Mamés
+[ WARN:0@53.048] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@53.193] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Manuel Pellegrini - Real Betis Balompié - 1.jpg
+    banco + Manuel Pellegrini - Real Betis Balompié - 2.jpg
+    banco + Manuel Pellegrini - Geral - 1.jpg
+    foto: Manuel Pellegrini/Manuel Pellegrini - Real Betis Balompié - 1.jpg
+    ok
+ 06 Llorente: ganar la Champions en casa, *más que el Mundial*
+    ! sem escudo para Atlético de Madrid
+    ! sem escudo para Selección de España de quidditch
+    ! sem escudo para Atlético de Madrid
+    foto: File:Estadio Metropolitano - Atlético de Madrid - Septiembre 2022 (2).jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-39/painel.html

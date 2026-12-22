@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2026-12-18 05:06",
-     "usos": 2,
+     "ultimo_uso": "2026-12-22 05:07",
+     "usos": 3,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -3435,8 +3435,8 @@
      "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_2020_(cropped).jpg",
      "nota": 5.97,
-     "ultimo_uso": "2026-12-15 05:12",
-     "usos": 1,
+     "ultimo_uso": "2026-12-22 05:06",
+     "usos": 2,
      "adicionada": "2026-12-15 05:12"
     }
    ],
@@ -11826,8 +11826,8 @@
      "credito": "Jo sóc de torrent / Wikimedia Commons, CC BY-SA 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:IMG_5875_-_Flickr_-_Premsa_Ajuntament_de_Torrent.jpg",
      "nota": 4.74,
-     "ultimo_uso": "2026-11-28 05:34",
-     "usos": 2,
+     "ultimo_uso": "2026-12-22 05:07",
+     "usos": 3,
      "adicionada": "2026-11-28 05:16"
     }
    ],
@@ -15383,6 +15383,146 @@
      "selecao": false,
      "base": false,
      "logo": "TSG Logo-Standard 4c.png"
+    }
+   ]
+  },
+  "Josep Maria Bartomeu": {
+   "fotos": [],
+   "abastecido": "2026-12-22 05:07"
+  },
+  "Manuel Pellegrini": {
+   "fotos": [
+    {
+     "arquivo": "Manuel Pellegrini/Manuel Pellegrini - Real Betis Balompié - 1.jpg",
+     "contexto": "Real Betis Balompié",
+     "tipo": "clube",
+     "credito": "Junta de Andalucía / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:2022_04_28_Recepci%C3%B3n_oficial_Del_Real_Betis_Balompi%C3%A9_por_la_consecuci%C3%B3n_de_la_Copa_del_Rey._(52037570209).jpg",
+     "nota": 5.8,
+     "ultimo_uso": "2026-12-22 05:12",
+     "usos": 1,
+     "adicionada": "2026-12-22 05:07"
+    },
+    {
+     "arquivo": "Manuel Pellegrini/Manuel Pellegrini - Real Betis Balompié - 2.jpg",
+     "contexto": "Real Betis Balompié",
+     "tipo": "clube",
+     "credito": "Junta de Andalucía / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:2022_04_28_Recepci%C3%B3n_oficial_Del_Real_Betis_Balompi%C3%A9_por_la_consecuci%C3%B3n_de_la_Copa_del_Rey._(52037838145).jpg",
+     "nota": 5.01,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-22 05:08"
+    },
+    {
+     "arquivo": "Manuel Pellegrini/Manuel Pellegrini - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Vyacheslav Evdokimov / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_2022.jpg",
+     "nota": 4.59,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-22 05:08"
+    }
+   ],
+   "abastecido": "2026-12-22 05:12",
+   "wikidata": "Q296036",
+   "times": [
+    {
+     "id": "Q8723",
+     "nome": "Real Betis Balompié",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q737753",
+     "nome": "Club Universidad de Chile",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Emblema del Club Universidad de Chile.png"
+    },
+    {
+     "id": "Q172025",
+     "nome": "Selección Chilena de Fútbol",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Federación de Fútbol de Chile logo.svg"
+    },
+    {
+     "id": "Q18747",
+     "nome": "West Ham United Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Marcos Llorente": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q21130285",
+   "times": [
+    {
+     "id": "Q8701",
+     "nome": "Atlético de Madrid",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q42267",
+     "nome": "Selección de España",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q12217",
+     "nome": "Real Madrid Castilla Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q223620",
+     "nome": "Deportivo Alavés",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
     }
    ]
   }
