@@ -1,0 +1,25 @@
+
+== dia-40: 6 shorts
+ 01 VINICIUS: "*mandar callar* a la grada es mi forma de jugar"
+[ WARN:0@4.674] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.796] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Vinícius Júnior - Selección de Brasil - 3.jpg
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 3.jpg
+    ok
+ 02 VINICIUS: "No van a conseguir *hundirme*"
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 1.jpg
+    ok
+ 03 MBAPPÉ no quería *irse*: el gesto cuando Mourinho le cambió
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 1.jpg
+    ok
+ 04 El Madrid *cierra la puerta* a Militao ante el United
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: File:Estadio Santiago Bernabéu 39.jpg
+    ok
+ 05 BERNARDO SILVA: "Al Madrid no le puedes *decir que no*"
+    foto: Bernardo Silva/Bernardo Silva - Selección de Portugal - 2.jpg
+    ok
+ 06 POCHETTINO pide *fichajes ya*: el United es colista
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-40/painel.html

@@ -1016,8 +1016,8 @@
      "credito": "Zo Yout / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_x_Maxime_Tabart.jpg",
      "nota": 5.81,
-     "ultimo_uso": "2026-12-11 05:14",
-     "usos": 4,
+     "ultimo_uso": "2026-12-23 05:07",
+     "usos": 5,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -1191,8 +1191,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-239.jpg",
      "nota": 6.14,
-     "ultimo_uso": "2026-11-17 07:42",
-     "usos": 1,
+     "ultimo_uso": "2026-12-23 05:11",
+     "usos": 2,
      "adicionada": "2026-11-12 18:44"
     },
     {
@@ -1207,7 +1207,7 @@
      "adicionada": "2026-11-12 18:44"
     }
    ],
-   "abastecido": "2026-11-12 18:44",
+   "abastecido": "2026-12-23 05:11",
    "wikidata": "Q15521306",
    "times": [
     {
@@ -1285,21 +1285,21 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-12-07 05:14",
-     "usos": 20,
+     "ultimo_uso": "2026-12-23 05:13",
+     "usos": 21,
      "adicionada": "2026-11-12 17:30"
     }
    ],
-   "abastecido": "2026-11-12 17:32",
+   "abastecido": "2026-12-23 05:13",
    "wikidata": "Q313000",
    "times": [
     {
-     "id": "Q164134",
-     "nome": "Selección de los Estados Unidos",
+     "id": "Q18656",
+     "nome": "Manchester United Football Club",
      "atual": true,
-     "selecao": true,
+     "selecao": false,
      "base": false,
-     "logo": "United States Soccer Federation logo.svg"
+     "logo": null
     },
     {
      "id": "Q8780",
@@ -1364,6 +1364,14 @@
      "selecao": false,
      "base": false,
      "logo": null
+    },
+    {
+     "id": "Q164134",
+     "nome": "Selección de los Estados Unidos",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "United States Soccer Federation logo.svg"
     },
     {
      "id": "Q1187790",
@@ -2270,8 +2278,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
      "nota": 6.82,
-     "ultimo_uso": "2026-12-11 05:14",
-     "usos": 9,
+     "ultimo_uso": "2026-12-23 05:07",
+     "usos": 10,
      "adicionada": "2026-11-14 07:25"
     },
     {
@@ -2284,9 +2292,20 @@
      "ultimo_uso": "2026-12-12 05:12",
      "usos": 9,
      "adicionada": "2026-11-14 07:25"
+    },
+    {
+     "arquivo": "Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 3.jpg",
+     "contexto": "Selección de Brasil",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg",
+     "nota": 6.46,
+     "ultimo_uso": "2026-12-23 05:07",
+     "usos": 1,
+     "adicionada": "2026-12-23 05:07"
     }
    ],
-   "abastecido": "2026-11-14 07:25",
+   "abastecido": "2026-12-23 05:07",
    "wikidata": "Q28973866",
    "times": [
     {
@@ -15522,6 +15541,53 @@
      "atual": false,
      "selecao": false,
      "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Éder Militão": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q29950055",
+   "times": [
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q83459",
+     "nome": "Selección de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": "Brazilian Football Confederation logo.svg"
+    },
+    {
+     "id": "Q128446",
+     "nome": "Fútbol Club Oporto",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Emblema F C Porto (derived).jpg"
+    },
+    {
+     "id": "Q38568",
+     "nome": "São Paulo Futebol Clube",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "São Paulo Futebol Clube logo (2022).svg"
+    },
+    {
+     "id": "Q2402747",
+     "nome": "Selección sub-17 de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": true,
      "logo": null
     }
    ]
