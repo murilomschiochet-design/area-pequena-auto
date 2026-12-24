@@ -1,0 +1,27 @@
+
+== dia-41: 6 shorts
+ 01 KEANE a Rashford: "*Vete a Mánchester* si quieres beber"
+[ WARN:0@4.361] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.522] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Marcus Rashford - Selección de Inglaterra - 1.jpg
+    banco + Marcus Rashford - Selección de Inglaterra - 2.jpg
+    banco + Marcus Rashford - Selección de Inglaterra - 3.jpg
+    foto: Marcus Rashford/Marcus Rashford - Selección de Inglaterra - 1.jpg
+    ok
+ 02 MARESCA defiende a *Donnarumma*: "Ha sido el primer error"
+    foto: Enzo Maresca/Enzo Maresca - Leicester City Football Club - 1.jpg
+    ok
+ 03 Bruno: "*No vamos a descender*". Un ex del United: "Puede vo
+    foto: Bruno Fernandes/Bruno Fernandes - Geral - 1.jpg
+    ok
+ 04 ROBAN en la casa de *Cole Palmer* con su novia dentro
+   ! foto "#Chelsea FC" falhou (HTTP Error 429: Too Many Requests)
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-41/04.jpg
+    ok
+ 05 RAPHINHA *aplasta* a Mbappé en la Bota de Oro
+    foto: Raphinha/Raphinha - Geral - 1.jpg
+    ok
+ 06 El Madrid prepara su próximo *galáctico*: OLISE
+    foto: Michael Olise/Michael Olise - Selección de Francia - 2.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-41/painel.html

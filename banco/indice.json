@@ -274,12 +274,12 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-12-07 05:14",
-     "usos": 4,
+     "ultimo_uso": "2026-12-24 05:10",
+     "usos": 5,
      "adicionada": "2026-11-12 12:03"
     }
    ],
-   "abastecido": "2026-11-12 12:04",
+   "abastecido": "2026-12-24 05:10",
    "wikidata": "Q28861547",
    "times": [
     {
@@ -288,7 +288,7 @@
      "atual": true,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
     },
     {
      "id": "Q83459",
@@ -1551,12 +1551,12 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg",
      "nota": 6.07,
-     "ultimo_uso": "2026-12-04 05:12",
-     "usos": 5,
+     "ultimo_uso": "2026-12-24 05:08",
+     "usos": 6,
      "adicionada": "2026-11-13 08:47"
     }
    ],
-   "abastecido": "2026-11-13 08:47",
+   "abastecido": "2026-12-24 05:08",
    "wikidata": "Q4979316",
    "times": [
     {
@@ -5412,8 +5412,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Morocco_9_July_2026-198.jpg",
      "nota": 5.57,
-     "ultimo_uso": "2026-11-25 07:46",
-     "usos": 2,
+     "ultimo_uso": "2026-12-24 05:10",
+     "usos": 3,
      "adicionada": "2026-11-18 08:10"
     },
     {
@@ -12664,8 +12664,8 @@
      "credito": "Timfilbert / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Maresca_Championship_trophy_Leicester.jpg",
      "nota": 4.96,
-     "ultimo_uso": "2026-12-05 05:13",
-     "usos": 1,
+     "ultimo_uso": "2026-12-24 05:07",
+     "usos": 2,
      "adicionada": "2026-11-30 05:13"
     }
    ],
@@ -15585,6 +15585,111 @@
     {
      "id": "Q2402747",
      "nome": "Selección sub-17 de Brasil",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Marcus Rashford": {
+   "fotos": [
+    {
+     "arquivo": "Marcus Rashford/Marcus Rashford - Selección de Inglaterra - 1.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg",
+     "nota": 6.85,
+     "ultimo_uso": "2026-12-24 05:07",
+     "usos": 1,
+     "adicionada": "2026-12-24 05:07"
+    },
+    {
+     "arquivo": "Marcus Rashford/Marcus Rashford - Selección de Inglaterra - 2.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg",
+     "nota": 6.47,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-24 05:07"
+    },
+    {
+     "arquivo": "Marcus Rashford/Marcus Rashford - Selección de Inglaterra - 3.jpg",
+     "contexto": "Selección de Inglaterra",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg",
+     "nota": 6.35,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-24 05:07"
+    }
+   ],
+   "abastecido": "2026-12-24 05:07",
+   "wikidata": "Q22951255",
+   "times": [
+    {
+     "id": "Q47762",
+     "nome": "Selección de Inglaterra",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": "Arms of The Football Association (include star).svg"
+    },
+    {
+     "id": "Q18656",
+     "nome": "Manchester United Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18711",
+     "nome": "Aston Villa Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q7156",
+     "nome": "Fútbol Club Barcelona",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q4201740",
+     "nome": "Selección sub-16 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1049171",
+     "nome": "Selección sub-18 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1049176",
+     "nome": "Selección sub-20 de Inglaterra",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q204238",
+     "nome": "Selección sub-21 de Inglaterra",
      "atual": false,
      "selecao": true,
      "base": true,
