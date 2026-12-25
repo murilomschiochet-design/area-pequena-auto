@@ -2289,8 +2289,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
      "nota": 5.4,
-     "ultimo_uso": "2026-12-12 05:12",
-     "usos": 9,
+     "ultimo_uso": "2026-12-25 05:06",
+     "usos": 10,
      "adicionada": "2026-11-14 07:25"
     },
     {
@@ -5423,8 +5423,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Morocco_9_July_2026-142.jpg",
      "nota": 4.58,
-     "ultimo_uso": "2026-12-11 05:14",
-     "usos": 2,
+     "ultimo_uso": "2026-12-25 05:09",
+     "usos": 3,
      "adicionada": "2026-11-18 08:10"
     }
    ],
@@ -15696,6 +15696,16 @@
      "logo": null
     }
    ]
+  },
+  "Pablo Gavira": {
+   "fotos": [],
+   "abastecido": "2026-12-25 05:06"
+  },
+  "Supercopa de España": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q485997",
+   "times": []
   }
  },
  "escudos": {
@@ -15772,6 +15782,16 @@
   "1. F. C. Núremberg": {
    "arquivo": "escudos/1. F. C. Núremberg.jpg",
    "logo": "1. FC Nürnberg logo.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "ACF Fiorentina": {
+   "arquivo": "escudos/ACF Fiorentina.jpg",
+   "logo": "ACF Fiorentina - logo (Italy, 2022).svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Real Federación Española de Fútbol": {
+   "arquivo": "escudos/Real Federación Española de Fútbol.jpg",
+   "logo": "Royal Spanish Football Federation logo.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }

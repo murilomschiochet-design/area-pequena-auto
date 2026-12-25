@@ -1,0 +1,12 @@
+ 01 enviado: https://youtu.be/ClwlDfipyXE  agendado 25/12 09:00
+ 02 enviado: https://youtu.be/xi3sMW577Qg  agendado 25/12 12:00
+ 03 enviado: https://youtu.be/ACvqvN5ir-w  agendado 25/12 15:00
+ 04 enviado: https://youtu.be/-Rz6gPSYZ3k  agendado 25/12 17:00
+ 05 enviado: https://youtu.be/glM2ir4Dvvk  agendado 25/12 18:30
+ 06 enviado: https://youtu.be/dPtqQ7xfucU  agendado 25/12 20:00
+ 01 já enviado (ClwlDfipyXE)
+ 02 já enviado (xi3sMW577Qg)
+ 03 já enviado (ACvqvN5ir-w)
+ 04 já enviado (-Rz6gPSYZ3k)
+ 05 já enviado (glM2ir4Dvvk)
+ 06 já enviado (dPtqQ7xfucU)

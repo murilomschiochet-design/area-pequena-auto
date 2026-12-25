@@ -1,0 +1,30 @@
+
+== dia-42: 6 shorts
+ 01 GAVI ante un "Hala Madrid": "*No, nunca*"
+    ! Pablo Gavira não está no Wikidata
+    ! sem escudo para Fútbol Club Barcelona
+    foto: File:Camp Nou 08.2023.jpg
+    ok
+ 02 El ARSENAL quiere a *VINICIUS* ya en enero
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 2.jpg
+    ok
+ 03 Hay CASO *MASTANTUONO*: se quejó a la Fiorentina
+    ! sem escudo para Selección de Argentina
+    banco + escudo ACF Fiorentina
+    foto: escudo ACF Fiorentina
+    ok
+ 04 El REAL MADRID y los *50.000 folios* contra el Barça
+   ! foto "José María Enríquez Negreira" falhou (HTTP Error 429: Too Many Requests)
+    ! sem escudo para Real Madrid Club de Fútbol
+    ! sem escudo para Fútbol Club Barcelona
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-42/04.jpg
+    ok
+ 05 Clubes AMENAZAN con no jugar la *Supercopa* fuera
+[ WARN:0@113.350] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + escudo Real Federación Española de Fútbol
+    foto: escudo Real Federación Española de Fútbol
+    ok
+ 06 "*OLISE* fichará por el Madrid": el periodista lo apuesta
+    foto: Michael Olise/Michael Olise - Selección de Francia - 3.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-42/painel.html
