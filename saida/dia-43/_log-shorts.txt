@@ -1,0 +1,27 @@
+
+== dia-43: 6 shorts
+ 01 MOURINHO cierra la puerta a *ENDRICK*: no sale
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 02 RAPHINHA: "Lo de *Lamine* no es una sorpresa"
+    foto: Raphinha/Raphinha - Geral - 1.jpg
+    ok
+ 03 MBAPPÉ va a por el récord de *CRISTIANO*
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 2.jpg
+    ok
+ 04 El futuro de *SIMEONE* inquieta a medio mundo
+[ WARN:0@40.430] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@40.574] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Diego Simeone - Geral - 3.jpg
+    banco + Diego Simeone - Atlético de Madrid - 1.jpg
+    foto: Diego Simeone/Diego Simeone - Geral - 3.jpg
+    ok
+ 05 VINICIUS no se atreve: ¿*Messi* o Cristiano?
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 3.jpg
+    ok
+ 06 YERAY: "El Madrid me pagó *un año de psicólogos*"
+    ! Yeray Lancha não está no Wikidata
+    ! sem escudo para Real Madrid Club de Fútbol
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-43/06.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-43/painel.html

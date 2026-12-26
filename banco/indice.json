@@ -274,8 +274,8 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-12-24 05:10",
-     "usos": 5,
+     "ultimo_uso": "2026-12-26 05:07",
+     "usos": 6,
      "adicionada": "2026-11-12 12:03"
     }
    ],
@@ -1027,8 +1027,8 @@
      "credito": "Эдгар Брещанов / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_and_Luka_Modri%C4%87_receive_the_award_for_the_best_young_player_and_best_player_in_the_2018_World_Cup_respectively.jpg",
      "nota": 4.96,
-     "ultimo_uso": "2026-12-15 05:12",
-     "usos": 4,
+     "ultimo_uso": "2026-12-26 05:07",
+     "usos": 5,
      "adicionada": "2026-11-12 17:23"
     },
     {
@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2026-12-22 05:07",
-     "usos": 3,
+     "ultimo_uso": "2026-12-26 05:06",
+     "usos": 4,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -2300,8 +2300,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg",
      "nota": 6.46,
-     "ultimo_uso": "2026-12-23 05:07",
-     "usos": 1,
+     "ultimo_uso": "2026-12-26 05:08",
+     "usos": 2,
      "adicionada": "2026-12-23 05:07"
     }
    ],
@@ -6602,9 +6602,31 @@
      "ultimo_uso": "2026-12-17 05:10",
      "usos": 6,
      "adicionada": "2026-11-20 07:52"
+    },
+    {
+     "arquivo": "Diego Simeone/Diego Simeone - Geral - 3.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Diego_Simeone_-_01.jpg",
+     "nota": 6.13,
+     "ultimo_uso": "2026-12-26 05:08",
+     "usos": 1,
+     "adicionada": "2026-12-26 05:07"
+    },
+    {
+     "arquivo": "Diego Simeone/Diego Simeone - Atlético de Madrid - 1.jpg",
+     "contexto": "Atlético de Madrid",
+     "tipo": "clube",
+     "credito": "Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:El_Atl%C3%A9tico_ofrece_su_doble_triunfo_a_Madrid_02.jpg",
+     "nota": 4.28,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-26 05:07"
     }
    ],
-   "abastecido": "2026-11-20 07:55",
+   "abastecido": "2026-12-26 05:08",
    "wikidata": "Q258115",
    "times": [
     {
@@ -15706,6 +15728,10 @@
    "abastecido": null,
    "wikidata": "Q485997",
    "times": []
+  },
+  "Yeray Lancha": {
+   "fotos": [],
+   "abastecido": "2026-12-26 05:09"
   }
  },
  "escudos": {
