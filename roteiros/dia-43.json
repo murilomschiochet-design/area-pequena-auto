@@ -1,0 +1,144 @@
+{
+  "data": "2026-12-26",
+  "fonte": "MARCA, AS, Mundo Deportivo",
+  "shorts": [
+    {
+      "id": "01",
+      "hora": "09:00",
+      "tag": "Real Madrid · Mercado",
+      "titulo": "MOURINHO cierra la puerta a *ENDRICK*: no sale",
+      "texto": "**Endrick** sigue queriendo salir del **Real Madrid** y no pierde la esperanza: \"Todo es posible hasta el último día de mercado\", dice a sus allegados. Pero **Mourinho** se niega a dejarlo ir y el club lo respalda. Además, el **Milan** no quiere chocar con el Madrid y le ha dicho que debe ser él quien resuelva la situación.",
+      "foto_busca": [
+        "Endrick",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "MOURINHO se niega a soltar a ENDRICK y el Milan le da la espalda: \"Todo es posible hasta el último día\" 😳",
+      "descricao": "Endrick quiere salir del Real Madrid y fichar por el Milan, pero Mourinho se niega y el club lo respalda. El jugador dice que todo es posible hasta el último día de mercado. ¿Debería dejarlo salir el Madrid? Fuente: AS",
+      "fonte": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/",
+      "hashtags": [
+        "#Endrick",
+        "#Mourinho",
+        "#RealMadrid",
+        "#fichajes",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "02",
+      "hora": "12:00",
+      "tag": "Barça · Declaraciones",
+      "titulo": "RAPHINHA: \"Lo de *Lamine* no es una sorpresa\"",
+      "texto": "**Raphinha** eligió a **Fermín López** como la sorpresa del año: \"Lo veo con mucha confianza y me está sorprendiendo mucho por los números que lleva\". Fermín suma 12 goles, tercero del **Barça** tras Raphinha, con 29, y **Lamine Yamal**, con 15. Sobre Lamine, el capitán fue claro: \"Para mí lo que hace Lamine no es una sorpresa\".",
+      "foto_busca": [
+        "Raphinha",
+        "#FC Barcelona",
+        "~Camp Nou"
+      ],
+      "titulo_yt": "RAPHINHA sorprende: elige a FERMÍN y suelta sobre Lamine: \"No es una sorpresa\" 🔥",
+      "descricao": "Raphinha dijo a Mundo Deportivo que Fermín López es quien más le sorprende esta temporada, mientras que lo de Lamine Yamal no le sorprende. ¿Están de acuerdo? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266681/raphinha-desvela-jugador-le-sorprendido-reparte-elogios-otros.html",
+      "hashtags": [
+        "#Raphinha",
+        "#Lamine",
+        "#Fermín",
+        "#FCBarcelona",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "03",
+      "hora": "15:00",
+      "tag": "Real Madrid · Mbappé",
+      "titulo": "MBAPPÉ va a por el récord de *CRISTIANO*",
+      "texto": "**Mbappé** lleva 25 goles en 24 partidos con el **Real Madrid**: 17 en Liga y 8 en Champions. Su promedio es de 1,04 por partido, superior al 1,03 de **Cristiano Ronaldo**, que se fue con 450 goles en 438 duelos. Nunca terminó una temporada con más de un gol por partido; su mejor marca fue 0,95 el curso pasado.",
+      "foto_busca": [
+        "Kylian Mbappé",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "MBAPPÉ ya supera el promedio de CRISTIANO en el Madrid: 25 goles en 24 partidos 🔥",
+      "descricao": "Mbappé promedia 1,04 goles por partido, por encima del 1,03 de Cristiano en el Madrid. Su reto es acabar la temporada con más de un gol por partido, algo que nunca ha logrado. ¿Lo conseguirá? Fuente: AS",
+      "fonte": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n/",
+      "hashtags": [
+        "#Mbappé",
+        "#CristianoRonaldo",
+        "#RealMadrid",
+        "#futbol",
+        "#noticiasdefutbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "04",
+      "hora": "17:00",
+      "tag": "Atlético · Simeone",
+      "titulo": "El futuro de *SIMEONE* inquieta a medio mundo",
+      "texto": "El futuro de **Simeone** ya preocupa fuera de España. En Eslovaquia, un portal titulaba el 23 de diciembre: \"¿Tendrá Hancko un nuevo entrenador? En Madrid podría suceder algo inimaginable\". El **Cholo** cumplió quince años en el banquillo del **Atlético** sin propuesta oficial de renovación. Las conversaciones se retomarían en febrero y su entorno no estaría satisfecho con la espera.",
+      "foto_busca": [
+        "Diego Simeone",
+        "#Atlético de Madrid",
+        "~Estadio Metropolitano"
+      ],
+      "titulo_yt": "¿SIMEONE se va del Atlético? Su futuro inquieta a Eslovaquia, Corea y más 😳",
+      "descricao": "Quince años después, Simeone no tiene propuesta oficial de renovación en el Atlético y las conversaciones se retomarían en febrero. La incertidumbre ya preocupa en otros países. ¿Debe seguir el Cholo? Fuente: Mundo Deportivo",
+      "fonte": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261225/1004266758/futuro-simeone-traspasa-fronteras-inquietud-paises-internacionales-atletico.html",
+      "hashtags": [
+        "#Simeone",
+        "#AtléticoDeMadrid",
+        "#Cholo",
+        "#futbol",
+        "#noticiasdefutbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "05",
+      "hora": "18:30",
+      "tag": "Real Madrid · Vinicius",
+      "titulo": "VINICIUS no se atreve: ¿*Messi* o Cristiano?",
+      "texto": "**Vinicius** se sometió al clásico test de elegir entre **Messi** o **Cristiano Ronaldo** y no se atrevió a mojarse. El jugador brasileño del **Real Madrid** evitó decir quién es para él el mejor de todos. La respuesta, otra vez, quedó en el aire en el eterno debate del fútbol.",
+      "foto_busca": [
+        "Vinícius Júnior",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "VINICIUS ante Messi o Cristiano: no se atreve a elegir 😳",
+      "descricao": "Vinicius se sometió al clásico test de Messi o Cristiano Ronaldo y no quiso mojarse. ¿Y ustedes, a quién eligen? Fuente: MARCA",
+      "fonte": "https://www.marca.com/futbol/real-madrid/2026/12/25/vinicius-atreve-elegir-messi-cristian-video.html",
+      "hashtags": [
+        "#Vinicius",
+        "#Messi",
+        "#CristianoRonaldo",
+        "#RealMadrid",
+        "#futbol"
+      ],
+      "contexto": "clube"
+    },
+    {
+      "id": "06",
+      "hora": "20:00",
+      "tag": "Real Madrid · Salud mental",
+      "titulo": "YERAY: \"El Madrid me pagó *un año de psicólogos*\"",
+      "texto": "**Yeray Lancha**, joya de La Fábrica, tocó fondo y se levantó. En una charla honesta con AS no oculta sus problemas de salud mental. Y explica cómo lo ayudó el **Real Madrid**: \"El Madrid me pagó un año de psicólogos y el año de contrato que me quedaba, eso me liberó\".",
+      "foto_busca": [
+        "Yeray Lancha",
+        "#Real Madrid CF",
+        "~Estadio Santiago Bernabéu"
+      ],
+      "titulo_yt": "YERAY LANCHA: \"El Madrid me pagó un año de psicólogos y el año de contrato que me quedaba\" 💬",
+      "descricao": "Yeray Lancha habló con AS de sus problemas de salud mental y de cómo el Real Madrid lo ayudó. ¿Qué opinan? Fuente: AS",
+      "fonte": "https://as.com/futbol/primera/el-renacer-de-yeray-lancha-el-madrid-me-pago-un-ano-de-psicologos-y-el-ano-de-contrato-que-me-quedaba-eso-me-libero-f202612-n/",
+      "hashtags": [
+        "#YerayLancha",
+        "#RealMadrid",
+        "#saludmental",
+        "#futbol",
+        "#noticiasdefutbol"
+      ],
+      "contexto": "clube"
+    }
+  ]
+}
