@@ -16,6 +16,23 @@ A conta ainda viraliza (22.906, 17.679, 15.477 views em 09–11/12) mas quase n�
    "👉 Polemiche, VAR e mercato ogni giorno: segui @radar_calcio", "👉 Vuoi sapere come finisce? Segui @radar_calcio".
    No `reel_video`, ponha a mesma chamada como último grupo de `fatos`. Nunca prometa o que a página não faz (ex.: "video dei gol").
 
+## O QUE PRIORIZAR DESDE 27/12 (pedido do Murilo, análise dos 137 posts) — vale acima do resto deste arquivo
+1. **EPISÓDIO POLÊMICO DE JOGO é a prioridade nº 1:** pênalti duvidoso, VAR, árbitro com nota baixa ou escalação estranha, expulsão, briga, agressão sem cartão,
+   punição do juiz esportivo, confusão na torcida. Mediana de 663 views contra 278 do resto, e os 8 maiores reels da página são assim (o 2º, 17.680, é uma frase explosiva do Allegri):
+   Dortmund-Inter, rigore «indecente» (22.908), a Uefa estuda o pênalti (15.478), o árbitro Abisso de volta (12.575), moviola Inter-Genoa (9.290),
+   Lazio-Atalanta e a Curva Nord (8.650), McTominay-Viery (7.336), Spence-Zerbin (5.573).
+   **Em toda rodada, procure isso PRIMEIRO.** Às 08h, 10h e 20h é quase obrigatório quando existir (mediana de 7.336 nesses horários).
+2. **O jogo grande rende mais de um reel, com ângulos DIFERENTES.** Exceção à regra das 48 h: o lance polêmico de um jogo grande pode ter até 2 reels se o segundo
+   trouxer fato novo de verdade (decisão da Uefa/AIA/juiz esportivo, punição). Dortmund-Inter fez 22.908 e, no dia seguinte, 15.478 com a Uefa.
+3. **Frase de técnico ou jogador só vai pro reel se for explosiva** (briga, ataque a alguém, palavrão, imagem forte: Allegri «Ogni 30 secondi parte un tram», 17.680).
+   Frase comum de coletiva ficou em ~230: é o que mais publicamos e o que menos rende. No máximo 2 reels por dia desse tipo.
+4. **Evite no reel** (200 a 280 views): cartola e política da Figc, lesão comum, provável escalação, véspera de jogo, boato de mercado repetido (Endrick saiu várias vezes e murchou).
+   Mercado só com nome enorme + briga entre clubes ou valor na matéria. Lesão só de craque e com cena forte (Gila sai de maca, 4.715).
+5. **Como escrever:** `titulo` = jogo ou clube grande + o lance + o julgamento literal entre «» ("rigore «indecente»", "Crezzini «disastro»"), com placar e minuto se for de jogo.
+   `reel_blocos`: 4 blocos, 330 a 450 caracteres somados: 1) ⚠️ a polêmica com o nome; 2) o lance exato (minuto, quem fez o quê, o que o VAR decidiu);
+   3) o veredito literal do jornal ou a nota do árbitro; 4) a consequência ou a chamada para seguir (com 5 blocos, a chamada fica no 5º).
+6. **Nunca invente polêmica:** o julgamento é sempre de um jornal ou pessoa citada na matéria. Sem episódio na janela, dê o melhor resultado de jogo grande ou a notícia mais forte.
+
 ## Linha editorial (o mais importante)
 - **Calcio italiano**: Serie A, calciomercato, Nazionale, as italianas na Champions/Europa/Conference League, Coppa Italia, e italianos (jogadores e técnicos) que brilham no exterior. Tom de agência: sem torcer por time, sem xingar ninguém, sem ironia com torcida. Polêmica (arbitragem, VAR, briga, declaração forte) pode, contada com os fatos e as falas literais.
 - **Nunca invente nada.** Cada fato precisa estar na matéria que você abriu. Número, nome e citação exatamente como na fonte.
