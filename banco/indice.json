@@ -2278,8 +2278,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
      "nota": 6.82,
-     "ultimo_uso": "2026-12-23 05:07",
-     "usos": 10,
+     "ultimo_uso": "2026-12-27 05:07",
+     "usos": 11,
      "adicionada": "2026-11-14 07:25"
     },
     {
@@ -2289,8 +2289,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
      "nota": 5.4,
-     "ultimo_uso": "2026-12-25 05:06",
-     "usos": 10,
+     "ultimo_uso": "2026-12-27 05:07",
+     "usos": 11,
      "adicionada": "2026-11-14 07:25"
     },
     {
@@ -6588,8 +6588,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Cholo_Simeone_-_240422_192621-2.jpg",
      "nota": 6.2,
-     "ultimo_uso": "2026-12-06 05:16",
-     "usos": 6,
+     "ultimo_uso": "2026-12-27 05:09",
+     "usos": 7,
      "adicionada": "2026-11-20 07:52"
     },
     {
@@ -15732,6 +15732,99 @@
   "Yeray Lancha": {
    "fotos": [],
    "abastecido": "2026-12-26 05:09"
+  },
+  "Olivier Giroud": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q1911",
+   "times": [
+    {
+     "id": "Q19516",
+     "nome": "Lille Olympique Sporting Club",
+     "atual": true,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q797530",
+     "nome": "Football Club Istres Ouest Provence",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q822021",
+     "nome": "Tours Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q209509",
+     "nome": "Grenoble Foot 38",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo GF38 (cropped).png"
+    },
+    {
+     "id": "Q19513",
+     "nome": "Montpellier Hérault Sport Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Montpellier Hérault Sport Club (logo, 2000).svg"
+    },
+    {
+     "id": "Q9617",
+     "nome": "Arsenal Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q47774",
+     "nome": "Selección de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1543",
+     "nome": "A.C. Milan",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo of AC Milan.svg"
+    },
+    {
+     "id": "Q18380286",
+     "nome": "Los Ángeles Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Los Angeles Football Club wordmark (gold).svg"
+    }
+   ]
+  },
+  "Manchester United": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q18656",
+   "times": []
   }
  },
  "escudos": {
