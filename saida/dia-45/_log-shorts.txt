@@ -1,0 +1,40 @@
+
+== dia-45: 6 shorts
+ 01 Iraola *explota* contra el árbitro: "Encontrarán la manera d
+[ WARN:0@3.778] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@3.924] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Andoni Iraola - Liverpool Fútbol Club - 1.jpg
+    banco + Andoni Iraola - Liverpool Fútbol Club - 2.jpg
+    banco + Andoni Iraola - Liverpool Fútbol Club - 3.jpg
+    banco + Andoni Iraola - AFC Bournemouth - 1.jpg
+    banco + Andoni Iraola - AFC Bournemouth - 2.jpg
+    banco + Andoni Iraola - AFC Bournemouth - 3.jpg
+    foto: Andoni Iraola/Andoni Iraola - Liverpool Fútbol Club - 1.jpg
+    ok
+ 02 Arbeloa: "No reconozco a este *equipo*"
+    banco + Álvaro Arbeloa - Fulham Football Club - 3.jpg
+    banco + Álvaro Arbeloa - Real Madrid Club de Fútbol - 1.jpg
+    foto: Álvaro Arbeloa/Álvaro Arbeloa - Fulham Football Club - 3.jpg
+    ok
+ 03 Maresca *no se corta* con Donnarumma
+    ! sem escudo para Manchester City Football Club
+    banco + escudo Selección de Italia
+    foto: escudo Selección de Italia
+    ok
+ 04 Diomande, *evacuado* por la policía en Costa de Marfil
+    ! sem escudo para Real Madrid Club de Fútbol
+    ! sem escudo para Selección de Costa de Marfil
+    ! sem escudo para Real Madrid Club de Fútbol
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-45/04.jpg
+    ok
+ 05 Emery sobre Garnacho: "Está claro que *quiere marcharse*"
+   ! foto "Alejandro Garnacho" falhou (HTTP Error 429: Too Many Requests)
+    ! sem escudo para Aston Villa Football Club
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-45/05.jpg
+    ok
+ 06 Asencio: "Si Mourinho te pide que te quedes..."
+   ! foto "Raúl Asencio" falhou (HTTP Error 429: Too Many Requests)
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: File:Ciudad Universitaria 02.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-45/painel.html

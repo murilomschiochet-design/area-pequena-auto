@@ -9153,9 +9153,31 @@
      "ultimo_uso": "2026-11-24 08:01",
      "usos": 1,
      "adicionada": "2026-11-24 07:55"
+    },
+    {
+     "arquivo": "Álvaro Arbeloa/Álvaro Arbeloa - Fulham Football Club - 3.jpg",
+     "contexto": "Fulham Football Club",
+     "tipo": "clube",
+     "credito": "Timmy96 / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Arbeloa_17102026_(2).jpg",
+     "nota": 5.86,
+     "ultimo_uso": "2026-12-28 05:09",
+     "usos": 1,
+     "adicionada": "2026-12-28 05:07"
+    },
+    {
+     "arquivo": "Álvaro Arbeloa/Álvaro Arbeloa - Real Madrid Club de Fútbol - 1.jpg",
+     "contexto": "Real Madrid Club de Fútbol",
+     "tipo": "clube",
+     "credito": "All-Pro Reels from District of Columbia, USA / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Arbeloa_with_fans_(50121545757).jpg",
+     "nota": 4.45,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:07"
     }
    ],
-   "abastecido": "2026-11-24 08:00",
+   "abastecido": "2026-12-28 05:09",
    "wikidata": "Q250901",
    "times": [
     {
@@ -15825,6 +15847,397 @@
    "abastecido": null,
    "wikidata": "Q18656",
    "times": []
+  },
+  "Andoni Iraola": {
+   "fotos": [
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - Liverpool Fútbol Club - 1.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(2).JPG",
+     "nota": 6.43,
+     "ultimo_uso": "2026-12-28 05:06",
+     "usos": 1,
+     "adicionada": "2026-12-28 05:06"
+    },
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - Liverpool Fútbol Club - 2.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(4).JPG",
+     "nota": 6.39,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:06"
+    },
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - Liverpool Fútbol Club - 3.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(3).JPG",
+     "nota": 6.87,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:06"
+    },
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - AFC Bournemouth - 1.jpg",
+     "contexto": "AFC Bournemouth",
+     "tipo": "clube",
+     "credito": "Timmy96 / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(1).jpg",
+     "nota": 4.91,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:06"
+    },
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - AFC Bournemouth - 2.jpg",
+     "contexto": "AFC Bournemouth",
+     "tipo": "clube",
+     "credito": "Timmy96 / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(3).jpg",
+     "nota": 4.73,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:06"
+    },
+    {
+     "arquivo": "Andoni Iraola/Andoni Iraola - AFC Bournemouth - 3.jpg",
+     "contexto": "AFC Bournemouth",
+     "tipo": "clube",
+     "credito": "Timmy96 / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(2).jpg",
+     "nota": 5.32,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-28 05:06"
+    }
+   ],
+   "abastecido": "2026-12-28 05:06",
+   "wikidata": "Q317216",
+   "times": [
+    {
+     "id": "Q1130849",
+     "nome": "Liverpool Fútbol Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Liverpool FC (2024).png"
+    },
+    {
+     "id": "Q727093",
+     "nome": "Club Deportivo Basconia",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8687",
+     "nome": "Athletic Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q13361030",
+     "nome": "New York City FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "New York City FC badge.svg"
+    },
+    {
+     "id": "Q42267",
+     "nome": "Selección de España",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q738846",
+     "nome": "Selección de Euskadi",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1967477",
+     "nome": "Antiguoko",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q291447",
+     "nome": "AEK Larnaca",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q11997",
+     "nome": "Club Deportivo Mirandés",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Miranda de Ebro - Estadio Municipal de Anduva (CD Mirandés) 04.jpg"
+    },
+    {
+     "id": "Q10300",
+     "nome": "Rayo Vallecano",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19568",
+     "nome": "AFC Bournemouth",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q794970",
+     "nome": "Bilbao Athletic",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3589784",
+     "nome": "Selección sub-18 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1129595",
+     "nome": "Selección sub-21 de España",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Escudo de España (variant).svg"
+    }
+   ]
+  },
+  "Gianluigi Donnarumma": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q20830808",
+   "times": [
+    {
+     "id": "Q676899",
+     "nome": "Selección de Italia",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1543",
+     "nome": "A.C. Milan",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo of AC Milan.svg"
+    },
+    {
+     "id": "Q483020",
+     "nome": "Paris Saint-Germain FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q14753120",
+     "nome": "Selección sub-15 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3873502",
+     "nome": "Selección sub-16 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2331232",
+     "nome": "Selección sub-17 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    },
+    {
+     "id": "Q922698",
+     "nome": "Selección sub-21 de Italia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Logo Italy National Football Team - 2023.svg"
+    }
+   ]
+  },
+  "Yan Diomande": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q133698867",
+   "times": [
+    {
+     "id": "Q175145",
+     "nome": "Selección de Costa de Marfil",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q3589950",
+     "nome": "Selección olímpica de Costa de Marfil",
+     "atual": true,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q856119",
+     "nome": "Club Deportivo Leganés",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q702455",
+     "nome": "RB Leipzig",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png"
+    },
+    {
+     "id": "Q9196665",
+     "nome": "CD Leganés B",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Raúl Asencio": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q42045137",
+   "times": [
+    {
+     "id": "Q1136016",
+     "nome": "Cosenza Calcio 1914",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2457991",
+     "nome": "Potenza Calcio",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2074",
+     "nome": "Genoa Cricket & Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q298217",
+     "nome": "Unione Sportiva Avellino",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q652516",
+     "nome": "Benevento Calcio",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q289613",
+     "nome": "Pisa Sporting Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Pisa Sporting Club.svg"
+    },
+    {
+     "id": "Q10383",
+     "nome": "Agrupación Deportiva Alcorcón SAD",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q13391",
+     "nome": "U.S. Lecce",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q6673",
+     "nome": "Associazione Sportiva Cittadella",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {
@@ -15911,6 +16324,11 @@
   "Real Federación Española de Fútbol": {
    "arquivo": "escudos/Real Federación Española de Fútbol.jpg",
    "logo": "Royal Spanish Football Federation logo.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Selección de Italia": {
+   "arquivo": "escudos/Selección de Italia.jpg",
+   "logo": "Logo Italy National Football Team - 2023.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
