@@ -1038,8 +1038,8 @@
      "credito": "Zo Yout / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_(cropped).jpg",
      "nota": 5.8,
-     "ultimo_uso": "2026-12-19 05:11",
-     "usos": 4,
+     "ultimo_uso": "2026-12-29 05:23",
+     "usos": 5,
      "adicionada": "2026-11-12 17:23"
     }
    ],
@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2026-12-26 05:06",
-     "usos": 4,
+     "ultimo_uso": "2026-12-29 05:23",
+     "usos": 5,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -4892,8 +4892,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
      "nota": 6.47,
-     "ultimo_uso": "2026-12-17 05:07",
-     "usos": 3,
+     "ultimo_uso": "2026-12-29 05:23",
+     "usos": 4,
      "adicionada": "2026-11-18 07:18"
     }
    ],
@@ -15543,8 +15543,31 @@
    ]
   },
   "Marcos Llorente": {
-   "fotos": [],
-   "abastecido": null,
+   "fotos": [
+    {
+     "arquivo": "Marcos Llorente/Marcos Llorente - Selección de España - 1.jpg",
+     "contexto": "Selección de España",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente_Argentina_v_Spain_19_July_2026-011.jpg",
+     "nota": 5.92,
+     "ultimo_uso": "2026-12-29 05:23",
+     "usos": 1,
+     "adicionada": "2026-12-29 05:22"
+    },
+    {
+     "arquivo": "Marcos Llorente/Marcos Llorente - Selección de España - 2.jpg",
+     "contexto": "Selección de España",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente_France_v_Spain_7.24.26-020.jpg",
+     "nota": 6.93,
+     "ultimo_uso": "2026-12-29 05:24",
+     "usos": 1,
+     "adicionada": "2026-12-29 05:22"
+    }
+   ],
+   "abastecido": "2026-12-29 05:23",
    "wikidata": "Q21130285",
    "times": [
     {
@@ -15656,8 +15679,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg",
      "nota": 6.47,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-29 05:23",
+     "usos": 1,
      "adicionada": "2026-12-24 05:07"
     },
     {

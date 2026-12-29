@@ -1,0 +1,25 @@
+
+== dia-46: 6 shorts
+ 01 Llorente rompe el silencio: "El equipo está *jodido*"
+[ WARN:0@4.920] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@5.037] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Marcos Llorente - Selección de España - 1.jpg
+    banco + Marcos Llorente - Selección de España - 2.jpg
+    foto: Marcos Llorente/Marcos Llorente - Selección de España - 1.jpg
+    ok
+ 02 El agente de Endrick: "Un jugador que *no es feliz*"
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 03 Cristiano a Mbappé: "Si sigue así va a ser *Balón de Oro*"
+    foto: Kylian Mbappé/Kylian Mbappé - Geral - 3.jpg
+    ok
+ 04 Haaland, en vilo: el *caso City* y el sueño del Barça
+    foto: Erling Haaland/Erling Haaland - Selección de Noruega - 2.jpg
+    ok
+ 05 Neville y Pochettino chocan por *Rashford*
+    foto: Marcus Rashford/Marcus Rashford - Selección de Inglaterra - 2.jpg
+    ok
+ 06 Llorente: De la Fuente "se quedó en *shock*" al oírlo
+    foto: Marcos Llorente/Marcos Llorente - Selección de España - 2.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-46/painel.html
