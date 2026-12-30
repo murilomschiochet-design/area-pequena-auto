@@ -274,8 +274,8 @@
      "credito": "Government of Catalonia / Wikimedia Commons, Attribution",
      "origem": "https://commons.wikimedia.org/wiki/File:Entrenament_del_FCB_amb_la_marca_Catalunya_al_fons_(28-07-2023).jpg",
      "nota": 3.9,
-     "ultimo_uso": "2026-12-26 05:07",
-     "usos": 6,
+     "ultimo_uso": "2026-12-30 05:09",
+     "usos": 7,
      "adicionada": "2026-11-12 12:03"
     }
    ],
@@ -3432,8 +3432,8 @@
      "credito": "Zafer / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(3).jpg",
      "nota": 5.64,
-     "ultimo_uso": "2026-12-17 05:10",
-     "usos": 10,
+     "ultimo_uso": "2026-12-30 05:09",
+     "usos": 11,
      "adicionada": "2026-11-14 08:14"
     },
     {
@@ -9139,8 +9139,8 @@
      "credito": "Timmy96 / Wikimedia Commons, CC0",
      "origem": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Arbeloa_17102026_(1).jpg",
      "nota": 5.34,
-     "ultimo_uso": "2026-11-24 08:00",
-     "usos": 1,
+     "ultimo_uso": "2026-12-30 05:09",
+     "usos": 2,
      "adicionada": "2026-11-24 07:54"
     },
     {
@@ -16258,6 +16258,360 @@
      "atual": false,
      "selecao": false,
      "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Omar Marmoush": {
+   "fotos": [
+    {
+     "arquivo": "Omar Marmoush/Omar Marmoush - Selección de Egipto - 1.jpg",
+     "contexto": "Selección de Egipto",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
+     "nota": 6.85,
+     "ultimo_uso": "2026-12-30 05:09",
+     "usos": 1,
+     "adicionada": "2026-12-30 05:07"
+    },
+    {
+     "arquivo": "Omar Marmoush/Omar Marmoush - Selección de Egipto - 2.jpg",
+     "contexto": "Selección de Egipto",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Omar_Marmoush_Argentina_v_Egypt_7_July_2026-102.jpg",
+     "nota": 6.31,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-30 05:07"
+    }
+   ],
+   "abastecido": "2026-12-30 05:09",
+   "wikidata": "Q28065104",
+   "times": [
+    {
+     "id": "Q50602",
+     "nome": "Manchester City Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18741",
+     "nome": "Tottenham Hotspur Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q101859",
+     "nome": "VfL Wolfsburgo",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "VfL Wolfsburg logo.svg"
+    },
+    {
+     "id": "Q16645947",
+     "nome": "VfL Wolfsburg II",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "VfL Wolfsburg Logo weiß.svg"
+    },
+    {
+     "id": "Q6463",
+     "nome": "FC San Pauli",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1966238",
+     "nome": "Wadi Degla SC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q4512",
+     "nome": "VfB Stuttgart",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "VfB Stuttgart 1893 Logo.svg"
+    },
+    {
+     "id": "Q38245",
+     "nome": "Eintracht Frankfurt",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q28089",
+     "nome": "Selección de Egipto",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q3589884",
+     "nome": "Selección sub-20 de Egipto",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2608474",
+     "nome": "Selección sub-23 de Egipto",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Thiago Pitarch": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q135682148",
+   "times": [
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8701",
+     "nome": "Atlético de Madrid",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8806",
+     "nome": "Getafe Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Getafe CF Logo.png"
+    },
+    {
+     "id": "Q856119",
+     "nome": "Club Deportivo Leganés",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    }
+   ]
+  },
+  "Ángel Di María": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q251683",
+   "times": [
+    {
+     "id": "Q131499",
+     "nome": "Sport Lisboa e Benfica",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q318307",
+     "nome": "Club Atlético Rosario Central",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "RosarioCentral.png"
+    },
+    {
+     "id": "Q483020",
+     "nome": "Paris Saint-Germain FC",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q18656",
+     "nome": "Manchester United Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q79800",
+     "nome": "Selección de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1422",
+     "nome": "Juventus",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Juventus FC - logo black (Italy, 2020).svg"
+    },
+    {
+     "id": "Q1187790",
+     "nome": "Selección sub-20 de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Afa gold logo24.svg"
+    },
+    {
+     "id": "Q2462207",
+     "nome": "Selección sub-23 de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Argentine olympic committee logo image.svg"
+    }
+   ]
+  },
+  "Ibrahima Konaté": {
+   "fotos": [
+    {
+     "arquivo": "Ibrahima Konaté/Ibrahima Konaté - Selección de Francia - 1.jpg",
+     "contexto": "Selección de Francia",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Ibrahima_Konate_France_v_Morocco_9_July_2026-055.jpg",
+     "nota": 5.85,
+     "ultimo_uso": "2026-12-30 05:19",
+     "usos": 1,
+     "adicionada": "2026-12-30 05:14"
+    },
+    {
+     "arquivo": "Ibrahima Konaté/Ibrahima Konaté - Liverpool Fútbol Club - 1.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "Pete / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:LFC_Parade_2022_01.jpg",
+     "nota": 5.19,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-30 05:17"
+    }
+   ],
+   "abastecido": "2026-12-30 05:19",
+   "wikidata": "Q30301454",
+   "times": [
+    {
+     "id": "Q47774",
+     "nome": "Selección de Francia",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q8682",
+     "nome": "Real Madrid Club de Fútbol",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q16565840",
+     "nome": "FC Sochaux II",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q19512",
+     "nome": "Football Club Sochaux-Montbéliard",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q702455",
+     "nome": "RB Leipzig",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png"
+    },
+    {
+     "id": "Q1130849",
+     "nome": "Liverpool Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Liverpool FC (2024).png"
+    },
+    {
+     "id": "Q3590033",
+     "nome": "Selección sub-16 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1450568",
+     "nome": "Selección sub-17 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2701714",
+     "nome": "Selección sub-19 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1344163",
+     "nome": "Selección sub-20 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1277549",
+     "nome": "Selección sub-21 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
      "logo": null
     }
    ]

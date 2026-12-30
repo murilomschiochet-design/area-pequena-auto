@@ -1,0 +1,29 @@
+
+== dia-47: 6 shorts
+ 01 Marmoush responde a De Zerbi *en 4 minutos*
+[ WARN:0@3.833] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@3.927] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Omar Marmoush - Selección de Egipto - 1.jpg
+    banco + Omar Marmoush - Selección de Egipto - 2.jpg
+    foto: Omar Marmoush/Omar Marmoush - Selección de Egipto - 1.jpg
+    ok
+ 02 Mourinho: "Si Thiago viene a hablar conmigo... *no*"
+    ! sem escudo para Real Madrid Club de Fútbol
+    foto: José Mourinho/José Mourinho - Real Madrid Club de Fútbol - 3.jpg
+    ok
+ 03 Arbeloa, *en la cuerda floja* ante el Arsenal
+    foto: Álvaro Arbeloa/Álvaro Arbeloa - Fulham Football Club - 1.jpg
+    ok
+ 04 Raphinha *amenaza* el Pichichi de Mbappé
+    foto: Raphinha/Raphinha - Geral - 1.jpg
+    ok
+ 05 Diez años de cárcel por amenazar a la familia de *Di María*
+    ! escudo de Club Atlético Rosario Central não baixou (HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1))
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-47/05.jpg
+    ok
+ 06 Konaté: "No es lo que piensan los *aficionados*"
+    banco + Ibrahima Konaté - Selección de Francia - 1.jpg
+    banco + Ibrahima Konaté - Liverpool Fútbol Club - 1.jpg
+    foto: Ibrahima Konaté/Ibrahima Konaté - Selección de Francia - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-47/painel.html
