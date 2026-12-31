@@ -1285,8 +1285,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
      "nota": 3.18,
-     "ultimo_uso": "2026-12-23 05:13",
-     "usos": 21,
+     "ultimo_uso": "2026-12-31 05:06",
+     "usos": 22,
      "adicionada": "2026-11-12 17:30"
     }
    ],
@@ -2300,8 +2300,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg",
      "nota": 6.46,
-     "ultimo_uso": "2026-12-26 05:08",
-     "usos": 2,
+     "ultimo_uso": "2026-12-31 05:06",
+     "usos": 3,
      "adicionada": "2026-12-23 05:07"
     }
    ],
@@ -5401,8 +5401,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Sweden_6.30.26-111.jpg",
      "nota": 5.14,
-     "ultimo_uso": "2026-12-20 05:09",
-     "usos": 3,
+     "ultimo_uso": "2026-12-31 05:09",
+     "usos": 4,
      "adicionada": "2026-11-18 08:10"
     },
     {
@@ -10550,8 +10550,8 @@
      "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Egypt_7_July_2026-261.jpg",
      "nota": 5.37,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2026-12-31 05:11",
+     "usos": 1,
      "adicionada": "2026-11-26 07:56"
     },
     {
@@ -10566,7 +10566,7 @@
      "adicionada": "2026-11-26 07:56"
     }
    ],
-   "abastecido": "2026-11-26 07:57",
+   "abastecido": "2026-12-31 05:11",
    "wikidata": "Q21484126",
    "times": [
     {
@@ -16613,6 +16613,260 @@
      "selecao": true,
      "base": true,
      "logo": null
+    }
+   ]
+  },
+  "Mike Maignan": {
+   "fotos": [
+    {
+     "arquivo": "Mike Maignan/Mike Maignan - Selección de Francia - 1.jpg",
+     "contexto": "Selección de Francia",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Mike_Maignan_France_v_Norway_26_June_26-132.jpg",
+     "nota": 6.07,
+     "ultimo_uso": "2026-12-31 05:07",
+     "usos": 1,
+     "adicionada": "2026-12-31 05:07"
+    },
+    {
+     "arquivo": "Mike Maignan/Mike Maignan - Selección de Francia - 2.jpg",
+     "contexto": "Selección de Francia",
+     "tipo": "selecao",
+     "credito": "YantsImages / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Mike_Maignan_-16_France_v_Sweden_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg",
+     "nota": 6.05,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:07"
+    },
+    {
+     "arquivo": "Mike Maignan/Mike Maignan - Selección de Francia - 3.jpg",
+     "contexto": "Selección de Francia",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Mike_Maignan_France_v_Senegal_16_June_2026-435.jpg",
+     "nota": 4.64,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:07"
+    }
+   ],
+   "abastecido": "2026-12-31 05:07",
+   "wikidata": "Q17274709",
+   "times": [
+    {
+     "id": "Q47774",
+     "nome": "Selección de Francia",
+     "atual": true,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q1543",
+     "nome": "A.C. Milan",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo of AC Milan.svg"
+    },
+    {
+     "id": "Q2945336",
+     "nome": "Paris Saint-Germain \"II\"",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q19516",
+     "nome": "Lille Olympique Sporting Club",
+     "atual": false,
+     "selecao": false,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q3590033",
+     "nome": "Selección sub-16 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1450568",
+     "nome": "Selección sub-17 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1450557",
+     "nome": "Selección sub-18 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q2701714",
+     "nome": "Selección sub-19 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1344163",
+     "nome": "Selección sub-20 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    },
+    {
+     "id": "Q1277549",
+     "nome": "Selección sub-21 de Francia",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
+  },
+  "Alexis Mac Allister": {
+   "fotos": [
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Selección de Argentina - 1.jpg",
+     "contexto": "Selección de Argentina",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Argentina_v_Egypt_7_July_2026-254.jpg",
+     "nota": 5.27,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:08"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Selección de Argentina - 2.jpg",
+     "contexto": "Selección de Argentina",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Argentina_v_Egypt_7_July_2026-183.jpg",
+     "nota": 5.66,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:08"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Selección de Argentina - 3.jpg",
+     "contexto": "Selección de Argentina",
+     "tipo": "selecao",
+     "credito": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Lionel_Messi_Cristian_Romero_Argentina_v_Egypt_7_July_2026-106.jpg",
+     "nota": 5.87,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:08"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Liverpool Fútbol Club - 1.jpg",
+     "contexto": "Liverpool Fútbol Club",
+     "tipo": "clube",
+     "credito": "Timmy96 / Wikimedia Commons, CC0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_04012026_(3).jpg",
+     "nota": 5.11,
+     "ultimo_uso": "2026-12-31 05:09",
+     "usos": 1,
+     "adicionada": "2026-12-31 05:08"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Brighton & Hove Albion Football Club - 1.jpg",
+     "contexto": "Brighton & Hove Albion Football Club",
+     "tipo": "clube",
+     "credito": "jamesboyes / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_75.jpg",
+     "nota": 3.71,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:08"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Brighton & Hove Albion Football Club - 2.jpg",
+     "contexto": "Brighton & Hove Albion Football Club",
+     "tipo": "clube",
+     "credito": "jamesboyes / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_27.jpg",
+     "nota": 3.71,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:09"
+    },
+    {
+     "arquivo": "Alexis Mac Allister/Alexis Mac Allister - Brighton & Hove Albion Football Club - 3.jpg",
+     "contexto": "Brighton & Hove Albion Football Club",
+     "tipo": "clube",
+     "credito": "jamesboyes / Wikimedia Commons, CC BY 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_29.jpg",
+     "nota": 3.47,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2026-12-31 05:09"
+    }
+   ],
+   "abastecido": "2026-12-31 05:09",
+   "wikidata": "Q33297140",
+   "times": [
+    {
+     "id": "Q220621",
+     "nome": "Asociación Atlética Argentinos Juniors",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Escudo de la Asociación Atlética Argentinos Juniors.svg"
+    },
+    {
+     "id": "Q19453",
+     "nome": "Brighton & Hove Albion Football Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q170703",
+     "nome": "Boca Juniors",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Boca Juniors logo18.svg"
+    },
+    {
+     "id": "Q1130849",
+     "nome": "Liverpool Fútbol Club",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": "Logo Liverpool FC (2024).png"
+    },
+    {
+     "id": "Q79800",
+     "nome": "Selección de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2462207",
+     "nome": "Selección sub-23 de Argentina",
+     "atual": false,
+     "selecao": true,
+     "base": true,
+     "logo": "Argentine olympic committee logo image.svg"
     }
    ]
   }

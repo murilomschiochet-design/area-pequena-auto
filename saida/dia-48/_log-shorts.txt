@@ -1,0 +1,33 @@
+
+== dia-48: 6 shorts
+ 01 Pochettino y Trump: "No creo que sea *lo que piensan*"
+    foto: Mauricio Pochettino/Mauricio Pochettino - Selección de los Estados Unidos - 1.jpg
+    ok
+ 02 Arabia vuelve por *Vinicius* y Mourinho prefiere a Diomandé
+    foto: Vinícius Júnior/Vinícius Júnior - Selección de Brasil - 3.jpg
+    ok
+ 03 Maignan: "Rompo paredes, taquillas y *televisores*"
+[ WARN:0@23.055] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@23.179] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Mike Maignan - Selección de Francia - 1.jpg
+    banco + Mike Maignan - Selección de Francia - 2.jpg
+    banco + Mike Maignan - Selección de Francia - 3.jpg
+    foto: Mike Maignan/Mike Maignan - Selección de Francia - 1.jpg
+    ok
+ 04 Mac Allister: "Si el Liverpool decide *no renovarme*..."
+    banco + Alexis Mac Allister - Selección de Argentina - 1.jpg
+    banco + Alexis Mac Allister - Selección de Argentina - 2.jpg
+    banco + Alexis Mac Allister - Selección de Argentina - 3.jpg
+    banco + Alexis Mac Allister - Liverpool Fútbol Club - 1.jpg
+    banco + Alexis Mac Allister - Brighton & Hove Albion Football Club - 1.jpg
+    banco + Alexis Mac Allister - Brighton & Hove Albion Football Club - 2.jpg
+    banco + Alexis Mac Allister - Brighton & Hove Albion Football Club - 3.jpg
+    foto: Alexis Mac Allister/Alexis Mac Allister - Liverpool Fútbol Club - 1.jpg
+    ok
+ 05 Olise: sueldo de *galáctico* y el Madrid vigila
+    foto: Michael Olise/Michael Olise - Selección de Francia - 1.jpg
+    ok
+ 06 Lautaro: "Mi gol será recordado como el de *Maradona*"
+    foto: Lautaro Martínez/Lautaro Martínez - Selección de Argentina - 2.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-48/painel.html

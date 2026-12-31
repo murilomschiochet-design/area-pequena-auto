@@ -1,0 +1,12 @@
+ 01 enviado: https://youtu.be/QPQFJfifIus  agendado 31/12 09:00
+ 02 enviado: https://youtu.be/fZFXvRjj3iQ  agendado 31/12 12:00
+ 03 enviado: https://youtu.be/Q6JR-GiC3TA  agendado 31/12 15:00
+ 04 enviado: https://youtu.be/2WQr--hNA3k  agendado 31/12 17:00
+ 05 enviado: https://youtu.be/fvSVbo0Iueg  agendado 31/12 18:30
+ 06 enviado: https://youtu.be/ud0H2X7N5p4  agendado 31/12 20:00
+ 01 já enviado (QPQFJfifIus)
+ 02 já enviado (fZFXvRjj3iQ)
+ 03 já enviado (Q6JR-GiC3TA)
+ 04 já enviado (2WQr--hNA3k)
+ 05 já enviado (fvSVbo0Iueg)
+ 06 já enviado (ud0H2X7N5p4)
