@@ -1,0 +1,28 @@
+
+== dia-49: 6 shorts
+ 01 Courtois se lesiona *a los 15 minutos*
+[ WARN:0@4.734] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.829] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    banco + Thibaut Courtois - Chelsea Football Club - 2.jpg
+    banco + Thibaut Courtois - Chelsea Football Club - 3.jpg
+    banco + Thibaut Courtois - Geral - 1.jpg
+    foto: Thibaut Courtois/Thibaut Courtois - Chelsea Football Club - 2.jpg
+    ok
+ 02 Endrick quiere irse y *Mourinho* no lo suelta
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 03 Xabi Alonso deja fuera a *Estêvão*
+    banco + escudo Sociedade Esportiva Palmeiras
+    foto: escudo Sociedade Esportiva Palmeiras
+    ok
+ 04 Bellingham *firmaría hasta 2032*
+    foto: Jude Bellingham/Jude Bellingham - Geral - 1.jpg
+    ok
+ 05 Messi: "*Literalmente* lo llamó"
+   ! foto "Lionel Messi" falhou (HTTP Error 429: Too Many Requests)
+   ! nenhuma foto — usei o estádio; para trocar, coloque uma em fotos/dia-49/05.jpg
+    ok
+ 06 Cristiano está *a 8 goles* de los 1000
+    foto: Cristiano Ronaldo/Cristiano Ronaldo - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-49/painel.html

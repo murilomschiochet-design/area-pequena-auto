@@ -437,8 +437,8 @@
      "credito": "Barcex / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190626-2.jpg",
      "nota": 5.81,
-     "ultimo_uso": "2026-12-05 05:14",
-     "usos": 5,
+     "ultimo_uso": "2027-01-01 05:12",
+     "usos": 6,
      "adicionada": "2026-11-12 12:07"
     },
     {
@@ -464,7 +464,7 @@
      "adicionada": "2026-11-12 12:07"
     }
    ],
-   "abastecido": "2026-11-12 12:07",
+   "abastecido": "2027-01-01 05:12",
    "wikidata": "Q66241169",
    "times": [
     {
@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2026-12-29 05:23",
-     "usos": 5,
+     "ultimo_uso": "2027-01-01 05:08",
+     "usos": 6,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -1891,12 +1891,12 @@
      "credito": "Jahrenvisuals / Wikimedia Commons, CC BY 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
      "nota": 6.0,
-     "ultimo_uso": "2026-12-13 05:11",
-     "usos": 8,
+     "ultimo_uso": "2027-01-01 05:14",
+     "usos": 9,
      "adicionada": "2026-11-14 07:13"
     }
    ],
-   "abastecido": "2026-11-14 07:16",
+   "abastecido": "2027-01-01 05:14",
    "wikidata": "Q11571",
    "times": [
     {
@@ -6217,9 +6217,42 @@
      "ultimo_uso": "2026-12-10 05:12",
      "usos": 8,
      "adicionada": "2026-11-20 07:20"
+    },
+    {
+     "arquivo": "Thibaut Courtois/Thibaut Courtois - Chelsea Football Club - 2.jpg",
+     "contexto": "Chelsea Football Club",
+     "tipo": "clube",
+     "credito": "ian Minkoff-London Pixels / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois,_August_2014.jpg",
+     "nota": 5.8,
+     "ultimo_uso": "2027-01-01 05:08",
+     "usos": 1,
+     "adicionada": "2027-01-01 05:06"
+    },
+    {
+     "arquivo": "Thibaut Courtois/Thibaut Courtois - Chelsea Football Club - 3.jpg",
+     "contexto": "Chelsea Football Club",
+     "tipo": "clube",
+     "credito": "@cfcunofficial (Chelsea Debs) London / Wikimedia Commons, CC BY-SA 2.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16507642678).jpg",
+     "nota": 4.52,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2027-01-01 05:06"
+    },
+    {
+     "arquivo": "Thibaut Courtois/Thibaut Courtois - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois_-_02.jpg",
+     "nota": 3.96,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2027-01-01 05:06"
     }
    ],
-   "abastecido": "2026-11-20 07:23",
+   "abastecido": "2027-01-01 05:08",
    "wikidata": "Q73360",
    "times": [
     {
@@ -16869,6 +16902,37 @@
      "logo": "Argentine olympic committee logo image.svg"
     }
    ]
+  },
+  "Estêvão Willian": {
+   "fotos": [],
+   "abastecido": null,
+   "wikidata": "Q115332579",
+   "times": [
+    {
+     "id": "Q80964",
+     "nome": "Sociedade Esportiva Palmeiras",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": "Palmeiras logo.svg"
+    },
+    {
+     "id": "Q9616",
+     "nome": "Chelsea Football Club",
+     "atual": true,
+     "selecao": false,
+     "base": false,
+     "logo": null
+    },
+    {
+     "id": "Q2402747",
+     "nome": "Selección sub-17 de Brasil",
+     "atual": true,
+     "selecao": true,
+     "base": true,
+     "logo": null
+    }
+   ]
   }
  },
  "escudos": {
@@ -16960,6 +17024,11 @@
   "Selección de Italia": {
    "arquivo": "escudos/Selección de Italia.jpg",
    "logo": "Logo Italy National Football Team - 2023.svg",
+   "credito": "Escudo: Wikimedia Commons"
+  },
+  "Sociedade Esportiva Palmeiras": {
+   "arquivo": "escudos/Sociedade Esportiva Palmeiras.jpg",
+   "logo": "Palmeiras logo.svg",
    "credito": "Escudo: Wikimedia Commons"
   }
  }
