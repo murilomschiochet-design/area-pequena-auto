@@ -1113,8 +1113,8 @@
      "credito": "NullReason / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24.jpg",
      "nota": 4.6,
-     "ultimo_uso": "2027-01-01 05:08",
-     "usos": 6,
+     "ultimo_uso": "2027-01-02 05:06",
+     "usos": 7,
      "adicionada": "2026-12-17 05:07"
     }
    ],
@@ -3297,12 +3297,23 @@
      "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg",
      "nota": 6.54,
-     "ultimo_uso": "2026-12-20 05:09",
-     "usos": 10,
+     "ultimo_uso": "2027-01-02 05:10",
+     "usos": 11,
      "adicionada": "2026-11-26 07:19"
+    },
+    {
+     "arquivo": "Hansi Flick/Hansi Flick - Selección de Alemania - 1.jpg",
+     "contexto": "Selección de Alemania",
+     "tipo": "selecao",
+     "credito": "Steindy (talk) 09:25, 27 June 2011 (UTC) / Wikimedia Commons, CC BY-SA 3.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg",
+     "nota": 5.87,
+     "ultimo_uso": null,
+     "usos": 0,
+     "adicionada": "2027-01-02 05:10"
     }
    ],
-   "abastecido": "2026-11-26 07:21",
+   "abastecido": "2027-01-02 05:10",
    "wikidata": "Q577384",
    "times": [
     {
@@ -3311,7 +3322,15 @@
      "atual": true,
      "selecao": false,
      "base": false,
-     "logo": "Football Club Barcelona Color Update.png"
+     "logo": null
+    },
+    {
+     "id": "Q639525",
+     "nome": "SV Sandhausen",
+     "atual": false,
+     "selecao": false,
+     "base": false,
+     "logo": null
     },
     {
      "id": "Q15789",
@@ -3322,14 +3341,6 @@
      "logo": "FC Bayern München logo (2024).svg"
     },
     {
-     "id": "Q1279534",
-     "nome": "Victoria Bammental",
-     "atual": false,
-     "selecao": false,
-     "base": false,
-     "logo": "1603-cup der Heidelberger Brauerei 2014-12-27 21-30-35.JPG"
-    },
-    {
      "id": "Q104770",
      "nome": "F. C. Colonia",
      "atual": false,
@@ -3338,12 +3349,12 @@
      "logo": "1. FC Koeln Logo 2014–.svg"
     },
     {
-     "id": "Q639525",
-     "nome": "SV Sandhausen",
+     "id": "Q1279534",
+     "nome": "Victoria Bammental",
      "atual": false,
      "selecao": false,
      "base": false,
-     "logo": null
+     "logo": "1603-cup der Heidelberger Brauerei 2014-12-27 21-30-35.JPG"
     },
     {
      "id": "Q22707",
@@ -3364,14 +3375,6 @@
     {
      "id": "Q2016992",
      "nome": "Selección sub-18 de Alemania",
-     "atual": false,
-     "selecao": true,
-     "base": true,
-     "logo": null
-    },
-    {
-     "id": "Q1203196",
-     "nome": "Selección juvenil de Alemania",
      "atual": false,
      "selecao": true,
      "base": true,
@@ -4418,8 +4421,8 @@
      "credito": "Junta de Andalucía / Wikimedia Commons, CC BY-SA 2.0",
      "origem": "https://commons.wikimedia.org/wiki/File:2023_05_06_Final_de_la_Copa_del_Rey_-_52879244560.jpg",
      "nota": 4.95,
-     "ultimo_uso": "2026-11-15 08:08",
-     "usos": 1,
+     "ultimo_uso": "2027-01-02 05:07",
+     "usos": 2,
      "adicionada": "2026-11-15 08:08"
     },
     {
@@ -4434,7 +4437,7 @@
      "adicionada": "2026-11-15 08:08"
     }
    ],
-   "abastecido": "2026-11-15 08:08",
+   "abastecido": "2027-01-02 05:07",
    "wikidata": "Q42728914",
    "times": [
     {
@@ -4658,8 +4661,8 @@
      "credito": "User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_-_Dirk_Kuyt_Fenerbah%C3%A7e_20261103_(1).JPG",
      "nota": 4.22,
-     "ultimo_uso": null,
-     "usos": 0,
+     "ultimo_uso": "2027-01-02 05:08",
+     "usos": 1,
      "adicionada": "2026-11-17 07:43"
     },
     {
@@ -4707,7 +4710,7 @@
      "adicionada": "2026-11-17 07:45"
     }
    ],
-   "abastecido": "2026-11-17 07:45",
+   "abastecido": "2027-01-02 05:08",
    "wikidata": "Q313316",
    "times": [
     {
@@ -7672,9 +7675,20 @@
      "ultimo_uso": "2026-11-23 07:50",
      "usos": 1,
      "adicionada": "2026-11-22 07:36"
+    },
+    {
+     "arquivo": "Jamal Musiala/Jamal Musiala - Geral - 1.jpg",
+     "contexto": "Geral",
+     "tipo": "geral",
+     "credito": "Steffen Prößdorf / Wikimedia Commons, CC BY-SA 4.0",
+     "origem": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3386_by_Stepro.jpg",
+     "nota": 4.07,
+     "ultimo_uso": "2027-01-02 05:08",
+     "usos": 1,
+     "adicionada": "2027-01-02 05:08"
     }
    ],
-   "abastecido": "2026-11-22 07:37",
+   "abastecido": "2027-01-02 05:08",
    "wikidata": "Q96072055",
    "times": [
     {
@@ -12730,8 +12744,8 @@
      "credito": "Oscar0123 / Wikimedia Commons, CC BY-SA 4.0",
      "origem": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024.jpg",
      "nota": 4.3,
-     "ultimo_uso": "2026-12-12 05:13",
-     "usos": 2,
+     "ultimo_uso": "2027-01-02 05:07",
+     "usos": 3,
      "adicionada": "2026-11-30 05:13"
     },
     {
@@ -12746,7 +12760,7 @@
      "adicionada": "2026-11-30 05:13"
     }
    ],
-   "abastecido": "2026-11-30 05:13",
+   "abastecido": "2027-01-02 05:07",
    "wikidata": "Q317282",
    "times": [
     {

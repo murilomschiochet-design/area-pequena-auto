@@ -1,0 +1,25 @@
+
+== dia-50: 6 shorts
+ 01 Endrick, *operado* y de tres a cinco meses fuera
+    foto: Endrick/Endrick - Geral - 1.jpg
+    ok
+ 02 Rodrygo vuelve y *Vinicius* ya está en el banquillo
+[ WARN:0@15.245] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@15.335] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+    foto: Rodrygo/Rodrygo - Geral - 1.jpg
+    ok
+ 03 Maresca: "*jugadores* pidan salir" por el caso City
+    foto: Enzo Maresca/Enzo Maresca - Chelsea Football Club - 1.jpg
+    ok
+ 04 Hoeness sobre Musiala: "*Nadie* fue atacado"
+    banco + Jamal Musiala - Geral - 1.jpg
+    foto: Jamal Musiala/Jamal Musiala - Geral - 1.jpg
+    ok
+ 05 El agente de Lukaku: "*No* hemos dado la palabra"
+    foto: Romelu Lukaku/Romelu Lukaku - Geral - 1.jpg
+    ok
+ 06 Derbi: Barça sin *Eric García* y Joan con máscara
+    banco + Hansi Flick - Selección de Alemania - 1.jpg
+    foto: Hansi Flick/Hansi Flick - Geral - 1.jpg
+    ok
+ painel: /home/runner/work/area-pequena-auto/area-pequena-auto/saida/dia-50/painel.html
